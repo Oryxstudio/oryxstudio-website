@@ -1,5 +1,5 @@
 """Baut Texte und Preise der Website. Quellen: tools/texts.json (alle Sprachen) und tools/prices.json.
-Schreibt lang/site-XX.js, lang/pages-XX.js, lang/tools-XX.js, lang/prices-XX.js, den Preisteil von preise.html,
+Schreibt lang/site-XX.js, lang/pages-XX.js, lang/tools-XX.js, lang/prices-XX.js, lang/cat-XX.js, den Preisteil von preise.html,
 danach mit tools/pages.py alle Seiten in allen Sprachen.
 Aufruf: python3 tools/build.py"""
 import html, json, os, re
@@ -31,19 +31,18 @@ def paket(p, cls=''):
     return f'<article{cls}><h3>{t(p["name"])}</h3>{t(p["for"], "p")}<p class="amt">{ab}{e} {per}</p>{dots(p["points"])}<a class="{b}" href="anfrage.html?paket={quote(p["key"])}" data-t="choose"></a></article>\n'
 P = D['packages']; main = '<div class="plans">\n' + ''.join(paket(p, ' class="main"' if p['recommended'] else '') for p in P[:3]) + '</div>\n'
 for p in P[3:]: main += '<div class="plan-wide">' + paket(p) + '</div>\n'
-rows = over = ''
+# Ab-Preis jeder Leistung für Startseite, Leistungen und Formular. Die erste Zeile ist die übliche Leistung
+def plain(o, l, ab): return (T['pxFrom'][l] + ' ' if ab else '') + money(o['price'], l) + (' ' + T['pm'][l] if o['per'] == 'month' else '')
+rows = ''
 for s in D['services']:
-    i = s['key'].lower(); o = s['options'][0]; ab, e, per = amt(o)  # die erste Zeile ist die übliche Leistung
-    ab = w('pxFrom') + ' ' if len(s['options']) > 1 else ab
-    over += f'<li><a href="#p-{i}">{t(s["name"])}<span>{ab}{e}{" " + per if o["per"] == "month" else ""}</span></a></li>'
-    ops = ''
-    for o in s['options']:
-        ab, e, per = amt(o); ops += f'<div><dt>{t(o["name"])}</dt><dd>{ab}{e}{" " + per if o["per"] == "month" else ""}</dd></div>'
-    rows += f'<article class="pr" id="p-{i}"><div><h3>{t(s["name"])}</h3>{dots(s["points"])}<a class="link" href="anfrage.html?leistung={s["key"]}" data-t="askThis"></a></div><dl>{ops}</dl></article>\n'
+    i = s['key'].lower(); o = s['options'][0]; T['fr_' + i] = {l: plain(o, l, len(s['options']) > 1 or o['from']) for l in LANGS}
+    ops = ''.join(f'<li><a href="anfrage.html?leistung={s["key"]}&amp;wahl={n_}">{t(o["name"])}{t({l: plain(o, l, o["from"]) for l in LANGS})}<i></i></a></li>' for n_, o in enumerate(s['options']))
+    rows += f'<details class="pr" id="p-{i}"><summary><h3>{t(s["name"])}</h3><span class="from" data-t="fr_{i}">{T["fr_" + i]["en"]}</span></summary><div class="in">{dots(s["points"])}<ul class="ops">{ops}</ul></div></details>\n'
 einzel = f'''<section class="sec milk on-light" id="einzeln"><div class="wrap">
 <div class="head"><h2 data-t="pxH"></h2><p class="lead" data-t="pxP"></p></div>
-<ul class="over">{over}</ul>
-{rows}{dots(D["notes"], "dots notes")}
+<div class="prs">{rows}</div>
+<div class="acts after"><a class="btn" href="anfrage.html" data-t="pxSum"></a></div>
+{dots(D["notes"], "dots notes")}
 <p class="shootnote">{t(D["shootings"])} <a class="link" href="shootings.html" data-t="shCta"></a></p>
 </div></section>
 '''
@@ -56,6 +55,9 @@ open('preise.html', 'w').write(h)
 # site: Kopf, Fuß und Allgemeines für jede Seite. pages: die Seiten, die dieses Skript baut
 SHARED = re.compile(r'^(nav|foot)|^(skip|imprint|privacy|a_menu|a_lang|a_nav|a_home)$')
 out('site', lambda l: {k: v[l] for k, v in T.items() if SHARED.search(k)}); out('pages', lambda l: {k: v[l] for k, v in T.items() if not SHARED.search(k)})
+# Leistungen und Preise für den Rechner im Anfrageformular
+out('cat', lambda l: {**{k: T[k][l] for k in T if k.startswith('fr_') or k == 'pxFrom'}, 'cat': [{'k': s['key'], 'n': s['name'][l], 'o': [[o['name'][l], o['price'], o['per'] == 'month', o['from']] for o in s['options']]} for s in D['services']],
+    'packs': [{'k': p['key'], 'n': p['name'][l], 'p': p['price'], 'm': p['per'] == 'month'} for p in P]})
 out('tools', lambda l: {'W': S['tools'][l]}); out('prices', lambda l: PX[l])
 pages.write({l: {**{k: v[l] for k, v in T.items()}, **PX[l]} for l in LANGS}, D)
 print(len(T), 'Texte,', n, 'Preistexte,', len(LANGS), 'Sprachen')

@@ -12,19 +12,20 @@ const lines = () => { const h = $('#h1'); if (reduce || h.dataset.lang === ORYX.
   h.setAttribute('aria-label', words.join(' ')); h.innerHTML = rows.map((r, i) => `<span class="rise" style="--i:${i}" aria-hidden="true"><span>${esc(r.join(' '))}</span></span>`).join(''); };
 let rw = innerWidth; addEventListener('resize', () => { if (innerWidth !== rw) { rw = innerWidth; const h = $('#h1'); if (h.dataset.lang) { h.textContent = h.getAttribute('aria-label'); h.removeAttribute('aria-label'); } } });
 
-/* ---------- Vier Bereiche: jedes Ornament zeichnet sich beim Scrollen ---------- */
-const panels = $$('.panel'), ink = new Ink($('#ink'), {word: 'huwiya', ghost: .06}); let cur = 0, prog = 0;
-Ink.preload(panels.map(p => p.dataset.word));
+/* ---------- Leistungen: das Ornament daneben zeichnet sich neu, sobald eine andere Zeile dran ist ---------- */
+const rows = $$('#menu li'), ink = new Ink($('#ink'), {word: rows[0].dataset.word, ghost: .06}); let cur = -1, prog = 0, hand = -1;
+Ink.preload(rows.map(r => r.dataset.word));
+rows.forEach((r, i) => { r.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') hand = i; }); r.addEventListener('focusin', () => hand = i); r.addEventListener('pointerleave', () => hand = -1); r.addEventListener('focusout', () => hand = -1); });
 ORYX.onFrame((dt, now) => {
   const hr = hero.getBoundingClientRect(), v = Math.abs(scrollY - lastY); lastY = scrollY;
   if (cloth.ready) wrote = Math.min(1, wrote + dt / 2.6);
   cloth.progress = 1 - Math.pow(1 - wrote, 1.8); cloth.g = Math.min(1, cloth.g + v * .0016); cloth.tick(dt, now);
   if (cloth2.vis && cloth2.canvas.getBoundingClientRect().top < innerHeight * .55) wrote2 = Math.min(1, wrote2 + dt / 2.4); cloth2.progress = 1 - Math.pow(1 - wrote2, 1.8); cloth2.tick(dt, now);
-  if (hr.bottom > innerHeight * 1.5 || !panels.length) return;
-  const vh = innerHeight, r = panels.map(p => p.getBoundingClientRect().top), line = small.matches ? .72 : .55; let a = 0; r.forEach((y, i) => { if (y < vh * line) a = i; });
-  if (a !== cur) { prog = a > cur ? 0 : 1; cur = a; ink.set(panels[a].dataset.word); }
-  const aim = clamp((vh * line - r[a]) / (vh * (small.matches ? .42 : .48))), next = r[a + 1] ?? 1e9;
-  prog += (aim - prog) * (1 - Math.exp(-dt * 9)); ink.progress = prog; ink.fade = reduce ? 1 : clamp((next - vh * line) / (vh * .14));
+  if (small.matches || !rows.length) return;
+  const box = $('#menu').getBoundingClientRect(); if (box.top > innerHeight || box.bottom < 0) return;
+  const line = innerHeight * .5; let a = hand; if (a < 0) a = Math.max(0, rows.findIndex(r => r.getBoundingClientRect().bottom > line)) || (box.bottom < line ? rows.length - 1 : 0);
+  if (a !== cur) { rows.forEach((r, i) => r.classList.toggle('on', i === a)); cur = a; prog = 0; ink.set(rows[a].dataset.word); }
+  prog = reduce ? 1 : Math.min(1, prog + dt / 1.3); ink.progress = 1 - Math.pow(1 - prog, 2);
 });
 
 document.addEventListener('oryx:lang', () => { const h = $('#h1'); h.removeAttribute('aria-label'); delete h.dataset.lang; if (document.fonts.status === 'loaded') lines(); else document.fonts.ready.then(lines); for (const c of [cloth, cloth2]) if (c.gl) c.draw(); });

@@ -8,7 +8,7 @@ SITE = 'https://oryxstudio.de/'
 SEARCH = False
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
-PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'gratis-dreh', 'werkzeuge']
+PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'gratis-dreh', 'werkzeuge']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
 CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
 esc = lambda s: html.escape(s, False)
@@ -20,7 +20,7 @@ def shoot_words():
     return json.loads(subprocess.run(['node', '-e', js], check=True, capture_output=True, text=True).stdout)
 
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
-LINKS = [('leistungen', 'navServices'), ('shootings', 'navShoots'), ('preise', 'navPrices')]
+LINKS = [('leistungen', 'navServices'), ('preise', 'navPrices'), ('shootings', 'navShoots'), ('free-website', 'navSite')]
 MORE = LINKS + [('gratis-dreh', 'navFree'), ('werkzeuge', 'navTools')]
 
 def frame(p, l, t):
@@ -86,7 +86,7 @@ def write(texts, prices):
         for p in PUBLIC + LEGAL + CLOSED:
             src = open(p + '.html').read()
             # die Seiten rund um Shootings nutzen eigene Schlüssel, die mit denen der anderen Seiten zusammenfallen können
-            w = {**words, **{k: v for k, v in shoot[l].items() if isinstance(v, str)}} if 'data-texts="shoot"' in src else words
+            w = {**words, **{k: v for k, v in shoot[l].items() if isinstance(v, str)}} if re.search('data-texts="shoot( cat)?"', src) else words
             t = w.__getitem__
             h = src.replace('<html lang="en">', f'<html lang="{l}">', 1)
             a, b = frame(p, l, t)
