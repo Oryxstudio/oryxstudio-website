@@ -175,7 +175,8 @@
  .hero .in{gap:14px;padding-bottom:20px}
  .hero.short{height:66svh;min-height:430px}.hero.short h1{font-size:clamp(1.8rem,8.2vw,2.2rem)}
  .services{padding-block:84px 56px}.services .intro{gap:12px}.track{margin-top:36px}.first{padding-top:88px}
- .end .wrap{gap:20px}
+ .sec.end{padding-block:48px}.sec.night.end{padding-bottom:12px}
+ .end .wrap{gap:18px;justify-items:stretch}.end .acts{gap:6px 28px}.end .btn{width:100%}
  /* Vier Bereiche als kurze Liste, Ornament daneben */
  .inkbox{display:none}
  .panels{display:grid;gap:36px}

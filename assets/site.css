@@ -162,11 +162,16 @@ button,input,textarea{font:inherit;color:inherit}
  .chip span{min-height:44px;padding:7px 14px}
  .f input,.f textarea{font-size:1rem;padding:10px 12px}.f input{min-height:48px}.f textarea{min-height:104px}
  .okstate h3{font-size:1.5rem}
- .foot{padding-block:48px 24px}
- .foot .cols{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto 1fr;gap:28px 20px}
- .foot .cols>:first-child{grid-column:1/-1}
- .foot .cols>:nth-child(2){grid-row:2/4}
- .foot .cols img{height:64px;margin-bottom:14px}
- .foot h2{font-size:.9375rem;margin-bottom:4px}
- .foot .end{margin-top:32px;font-size:.8125rem}
+ /* Fuß: alles auf einem Raster aus zwei Spalten, Gruppen durch Linien getrennt */
+ .foot{padding-block:36px 20px}
+ .foot .cols{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:0}
+ .foot .cols>:not(:first-child),.foot ul{display:contents}
+ .foot .cols img{height:46px;margin-bottom:12px}
+ .foot .cols p{max-width:none;font-size:.875rem;line-height:1.5;color:var(--sage);padding-bottom:18px;margin-bottom:8px;border-bottom:1px solid color-mix(in srgb,var(--sand) 16%,transparent)}
+ .foot h2{position:absolute;width:1px;height:1px;margin:0;overflow:hidden;clip-path:inset(50%)}
+ .foot li a{display:block;padding:7px 0}
+ .foot .cols>:nth-child(3) li:last-child{order:1}.foot .cols>:nth-child(3) li:first-child{order:2}
+ .foot .cols>:nth-child(4) li{order:3;margin-top:8px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--sand) 16%,transparent);font-size:.875rem;color:var(--sage)}
+ .foot .cols>:nth-child(4) li:first-child{grid-column:1}
+ .foot .end{margin-top:6px;font-size:.8125rem}
 }
