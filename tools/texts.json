@@ -1,13 +1,5 @@
 {
  "site": {
-  "navWork": {
-   "en": "Projects",
-   "de": "Projekte",
-   "fr": "Projets",
-   "es": "Proyectos",
-   "it": "Progetti",
-   "tr": "Projeler"
-  },
   "navServices": {
    "en": "Services",
    "de": "Leistungen",
@@ -208,14 +200,6 @@
    "it": "I prezzi di ORYX Studio",
    "tr": "ORYX Studio fiyatları"
   },
-  "t_work": {
-   "en": "Projects by ORYX Studio",
-   "de": "Projekte von ORYX Studio",
-   "fr": "Les projets d’ORYX Studio",
-   "es": "Proyectos de ORYX Studio",
-   "it": "I progetti di ORYX Studio",
-   "tr": "ORYX Studio projeleri"
-  },
   "t_free": {
    "en": "Free shoot for shops in Rostock · ORYX Studio",
    "de": "Gratis-Dreh für Geschäfte in Rostock · ORYX Studio",
@@ -279,14 +263,6 @@
    "es": "Ver precios",
    "it": "Vedi i prezzi",
    "tr": "Fiyatları görün"
-  },
-  "seeWork": {
-   "en": "See projects",
-   "de": "Projekte ansehen",
-   "fr": "Voir les projets",
-   "es": "Ver proyectos",
-   "it": "Vedi i progetti",
-   "tr": "Projeleri görün"
   },
   "seeAgent": {
    "en": "Try the agent",
@@ -1016,126 +992,6 @@
    "it": "Ricevi tutti i file finali. Se vuoi, continuiamo a seguirti.",
    "tr": "Tüm bitmiş dosyaları alırsınız. İsterseniz desteğimiz sürer."
   },
-  "wkH": {
-   "en": "Websites you can touch.",
-   "de": "Websites zum Anfassen.",
-   "fr": "Des sites à toucher.",
-   "es": "Webs para tocar.",
-   "it": "Siti da toccare con mano.",
-   "tr": "Dokunabileceğiniz web siteleri."
-  },
-  "wkP": {
-   "en": "Our own concepts for invented companies. They show what we can design and program. Open any of them and try it. Their texts are in German.",
-   "de": "Eigene Konzepte für erfundene Firmen. Sie zeigen, was wir gestalten und programmieren können. Jede Seite lässt sich öffnen und ausprobieren.",
-   "fr": "Nos propres concepts pour des entreprises inventées. Ils montrent ce que nous savons concevoir et programmer. Ouvrez-les et essayez-les. Leurs textes sont en allemand.",
-   "es": "Conceptos propios para empresas inventadas. Muestran lo que sabemos diseñar y programar. Abre cualquiera y pruébala. Los textos están en alemán.",
-   "it": "Concept nostri per aziende inventate. Mostrano che cosa sappiamo progettare e programmare. Aprine uno e provalo. I testi sono in tedesco.",
-   "tr": "Hayali firmalar için kendi konseptlerimiz. Neler tasarlayıp programlayabildiğimizi gösteriyorlar. Dilediğinizi açıp deneyin. İçlerindeki metinler Almancadır."
-  },
-  "wkAll": {
-   "en": "All twelve projects",
-   "de": "Alle zwölf Projekte",
-   "fr": "Les douze projets",
-   "es": "Los doce proyectos",
-   "it": "Tutti i dodici progetti",
-   "tr": "On iki projenin tamamı"
-  },
-  "p_aufriss": {
-   "en": "Architects. A house grows out of the floor plan.",
-   "de": "Architekturbüro. Aus dem Grundriss wächst ein Haus.",
-   "fr": "Architectes. Une maison naît du plan.",
-   "es": "Arquitectos. Una casa crece desde el plano.",
-   "it": "Architetti. Dalla pianta nasce una casa.",
-   "tr": "Mimarlık ofisi. Kat planından bir ev yükseliyor."
-  },
-  "p_bruch": {
-   "en": "Chocolate. Break the bar piece by piece.",
-   "de": "Schokolade. Brechen Sie die Tafel Stück für Stück.",
-   "fr": "Chocolat. Cassez la tablette morceau par morceau.",
-   "es": "Chocolate. Rompe la tableta trozo a trozo.",
-   "it": "Cioccolato. Spezza la tavoletta pezzo per pezzo.",
-   "tr": "Çikolata. Tableti parça parça kırın."
-  },
-  "p_dioptrie": {
-   "en": "Optician. Things only come into focus through the glasses.",
-   "de": "Augenoptik. Scharf wird es erst durch die Brille.",
-   "fr": "Opticien. Tout devient net à travers les lunettes.",
-   "es": "Óptica. Todo se enfoca a través de las gafas.",
-   "it": "Ottico. Tutto diventa nitido solo con gli occhiali.",
-   "tr": "Optik. Her şey ancak gözlükle netleşiyor."
-  },
-  "p_dunst": {
-   "en": "Perfume. Wipe the fogged glass clear.",
-   "de": "Parfum. Wischen Sie das beschlagene Glas frei.",
-   "fr": "Parfum. Essuyez la vitre embuée.",
-   "es": "Perfume. Limpia el cristal empañado.",
-   "it": "Profumo. Pulisci il vetro appannato.",
-   "tr": "Parfüm. Buğulu camı silin."
-  },
-  "p_facette": {
-   "en": "Goldsmith. Turn the ring and engrave it.",
-   "de": "Goldschmiede. Drehen Sie den Ring und gravieren Sie ihn.",
-   "fr": "Orfèvre. Tournez la bague et gravez-la.",
-   "es": "Joyería. Gira el anillo y grábalo.",
-   "it": "Orafo. Gira l’anello e incidilo.",
-   "tr": "Kuyumcu. Yüzüğü çevirin ve üzerine yazı işleyin."
-  },
-  "p_faltenwurf": {
-   "en": "Fashion house. Grab the fabric and let it fly.",
-   "de": "Modehaus. Greifen Sie den Stoff und lassen Sie ihn fliegen.",
-   "fr": "Maison de mode. Attrapez le tissu et laissez-le voler.",
-   "es": "Casa de moda. Agarra la tela y déjala volar.",
-   "it": "Casa di moda. Afferra il tessuto e lascialo volare.",
-   "tr": "Moda evi. Kumaşı tutun ve uçurun."
-  },
-  "p_gangreserve": {
-   "en": "Watch workshop. Wind the watch, then take it apart as you scroll.",
-   "de": "Uhrenwerkstatt. Ziehen Sie die Uhr auf und zerlegen Sie sie beim Scrollen.",
-   "fr": "Atelier d’horlogerie. Remontez la montre, puis démontez-la en faisant défiler.",
-   "es": "Taller de relojes. Da cuerda al reloj y desmóntalo al desplazarte.",
-   "it": "Laboratorio di orologi. Carica l’orologio e smontalo scorrendo.",
-   "tr": "Saat atölyesi. Saati kurun, kaydırdıkça parçalarına ayırın."
-  },
-  "p_resonanz": {
-   "en": "Loudspeakers. Sound draws patterns in the sand.",
-   "de": "Lautsprecher. Der Ton zeichnet Muster in den Sand.",
-   "fr": "Enceintes. Le son dessine des motifs dans le sable.",
-   "es": "Altavoces. El sonido dibuja figuras en la arena.",
-   "it": "Altoparlanti. Il suono disegna motivi nella sabbia.",
-   "tr": "Hoparlör. Ses, kumda desenler çiziyor."
-  },
-  "p_stoppel": {
-   "en": "Barbershop. Shave the home page clean.",
-   "de": "Barbershop. Rasieren Sie die Startseite frei.",
-   "fr": "Barbier. Rasez la page d’accueil.",
-   "es": "Barbería. Afeita la página de inicio.",
-   "it": "Barbiere. Rasa la pagina iniziale.",
-   "tr": "Berber. Ana sayfayı tıraş edin."
-  },
-  "p_tonlage": {
-   "en": "Ceramics studio. Shape a pot on the wheel.",
-   "de": "Keramikstudio. Formen Sie ein Gefäß auf der Drehscheibe.",
-   "fr": "Atelier de céramique. Façonnez un vase sur le tour.",
-   "es": "Taller de cerámica. Da forma a una vasija en el torno.",
-   "it": "Studio di ceramica. Modella un vaso al tornio.",
-   "tr": "Seramik atölyesi. Çarkta bir kap şekillendirin."
-  },
-  "p_wildwuchs": {
-   "en": "Florist. Every click grows a flower.",
-   "de": "Blumenladen. Jeder Klick lässt eine Blume wachsen.",
-   "fr": "Fleuriste. Chaque clic fait pousser une fleur.",
-   "es": "Floristería. Cada clic hace crecer una flor.",
-   "it": "Fioraio. A ogni clic cresce un fiore.",
-   "tr": "Çiçekçi. Her tıklamada bir çiçek açıyor."
-  },
-  "p_windfluechter": {
-   "en": "Hotel on the Baltic Sea. Scrolling turns morning into night.",
-   "de": "Hotel an der Ostsee. Beim Scrollen wird aus Morgen Nacht.",
-   "fr": "Hôtel au bord de la Baltique. En défilant, le matin devient la nuit.",
-   "es": "Hotel en el Báltico. Al desplazarte, la mañana se vuelve noche.",
-   "it": "Hotel sul Baltico. Scorrendo, il mattino diventa notte.",
-   "tr": "Baltık kıyısında otel. Kaydırdıkça sabah geceye dönüyor."
-  },
   "abH": {
    "en": "An ambitious studio for Europe.",
    "de": "Ein ehrgeiziges Studio für Europa.",
@@ -1287,46 +1143,6 @@
    "es": "Conversación de ejemplo. El restaurante es inventado y las respuestas están preparadas.",
    "it": "Conversazione di esempio. Il ristorante è inventato e le risposte sono già scritte.",
    "tr": "Örnek görüşme. Restoran hayalidir, yanıtlar önceden yazılmıştır."
-  },
-  "pjH": {
-   "en": "Twelve websites that do something.",
-   "de": "Zwölf Websites, die etwas tun.",
-   "fr": "Douze sites qui font quelque chose.",
-   "es": "Doce webs que hacen algo.",
-   "it": "Dodici siti che fanno qualcosa.",
-   "tr": "Bir şeyler yapan on iki web sitesi."
-  },
-  "pjP": {
-   "en": "All companies here are invented, but the sites are real. We designed and programmed them ourselves to show what is possible. Open one and touch it. The texts inside are in German.",
-   "de": "Alle Firmen hier sind erfunden, die Seiten sind echt. Wir haben sie selbst gestaltet und programmiert, um zu zeigen, was möglich ist. Öffnen Sie eine und fassen Sie sie an.",
-   "fr": "Toutes ces entreprises sont inventées, mais les sites sont réels. Nous les avons conçus et programmés nous-mêmes pour montrer ce qui est possible. Ouvrez-en un et touchez-le. Les textes sont en allemand.",
-   "es": "Todas las empresas son inventadas, pero las webs son reales. Las diseñamos y programamos nosotros para mostrar lo que es posible. Abre una y tócala. Los textos están en alemán.",
-   "it": "Tutte le aziende sono inventate, ma i siti sono veri. Li abbiamo progettati e programmati noi per mostrare che cosa è possibile. Aprine uno e toccalo. I testi sono in tedesco.",
-   "tr": "Buradaki firmaların hepsi hayali, siteler gerçek. Neyin mümkün olduğunu göstermek için kendimiz tasarlayıp programladık. Birini açın ve dokunun. İçlerindeki metinler Almancadır."
-  },
-  "pjE": {
-   "en": "Your company is not invented. Even better.",
-   "de": "Ihre Firma ist nicht erfunden. Umso besser.",
-   "fr": "Votre entreprise, elle, n’est pas inventée. Tant mieux.",
-   "es": "Tu empresa no es inventada. Mejor todavía.",
-   "it": "La tua azienda non è inventata. Ancora meglio.",
-   "tr": "Sizin firmanız hayali değil. Daha da iyi."
-  },
-  "pjSv": {
-   "en": "What our websites can do",
-   "de": "Was eine Website bei uns kann",
-   "fr": "Ce que nos sites savent faire",
-   "es": "Qué pueden hacer nuestras webs",
-   "it": "Che cosa sanno fare i nostri siti",
-   "tr": "Web sitelerimiz neler yapabilir"
-  },
-  "pjPx": {
-   "en": "Website prices",
-   "de": "Preise für Websites",
-   "fr": "Tarifs des sites web",
-   "es": "Precios de webs",
-   "it": "Prezzi dei siti web",
-   "tr": "Web sitesi fiyatları"
   },
   "pH": {
    "en": "Clear prices. Cancel monthly.",

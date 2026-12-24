@@ -34,7 +34,7 @@ const load = l => loaded[l] || (loaded[l] = Promise.all(urls(l).map(u => new Pro
 const LOGIN = /(^|\.)oryxstudio\.de$/.test(location.hostname) ? '' : 'fotografen-bereich.html';
 const build = () => { const home = page === 'index.html' ? '#top' : 'index.html';
 const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
-const LINKS = [['leistungen.html', 'navServices', 'Services'], ['projekte.html', 'navWork', 'Projects'], ['shootings.html', 'navShoots', 'Shoots'], ['preise.html', 'navPrices', 'Prices']];
+const LINKS = [['leistungen.html', 'navServices', 'Services'], ['shootings.html', 'navShoots', 'Shoots'], ['preise.html', 'navPrices', 'Prices']];
 const globe = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>';
 const langs = `<div class="langs" role="group" aria-label="Language" data-ta="lang">${globe}${LANGS.map(([l, n]) => `<button type="button" data-lang="${l}" lang="${l}">${n}</button>`).join('')}</div>`;
 const pick = `<label class="pick">${globe}<span class="long"></span><span class="short"></span><i></i><select aria-label="Language" data-ta="lang">${LANGS.map(([l, n]) => `<option value="${l}" lang="${l}">${n}</option>`).join('')}</select></label>`;
@@ -46,7 +46,7 @@ const header = `<a class="skip" href="#main" data-t="skip">Skip to content</a>
 <div class="sheet" id="sheet"><div>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Free shoot'], ['werkzeuge.html', 'navTools', 'Free tools'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Photographer login']] : [])].map(l => item(...l)).join('')}</div><a class="btn" href="anfrage.html" data-t="navCta">Request a quote</a>${langs}</div>`;
 const footer = `<footer class="foot"><div class="wrap"><div class="cols">
 <div><img src="assets/logo/oryx-lockup-on-dark.svg" alt="ORYX" width="253" height="112" loading="lazy"><p data-t="footAbout">Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.</p></div>
-<div><h2 data-t="footPages">Pages</h2><ul>${[LINKS[0], LINKS[1], LINKS[2], LINKS[3], ['gratis-dreh.html', 'navFree', 'Free shoot'], ['werkzeuge.html', 'navTools', 'Free tools'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Photographer login']] : [])].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
+<div><h2 data-t="footPages">Pages</h2><ul>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Free shoot'], ['werkzeuge.html', 'navTools', 'Free tools'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Photographer login']] : [])].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
 <div><h2 data-t="footContact">Contact</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="anfrage.html" data-t="navCta">Request a quote</a></li></ul></div>
 <div><h2 data-t="footLegal">Legal</h2><ul><li>${item('impressum.html', 'imprint', 'Legal notice')}</li><li>${item('datenschutz.html', 'privacy', 'Privacy')}</li></ul></div>
 </div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span>${langs}</div></div></footer>`;

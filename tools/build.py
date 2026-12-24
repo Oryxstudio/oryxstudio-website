@@ -6,7 +6,7 @@ import html, json, os, re
 from urllib.parse import quote
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); os.chdir(R)
 LANGS = ['en', 'de', 'fr', 'es', 'it', 'tr']
-PAGES = {'index': 't_home', 'leistungen': 't_services', 'preise': 't_prices', 'projekte': 't_work', 'gratis-dreh': 't_free', 'werkzeuge': 't_tools', 'impressum': 't_imprint', 'datenschutz': 't_privacy'}
+PAGES = {'index': 't_home', 'leistungen': 't_services', 'preise': 't_prices', 'gratis-dreh': 't_free', 'werkzeuge': 't_tools', 'impressum': 't_imprint', 'datenschutz': 't_privacy'}
 S = json.load(open('tools/texts.json')); T = S['site']; D = json.load(open('tools/prices.json')); os.makedirs('lang', exist_ok=True)
 E = lambda s: html.escape(s, False)
 def out(name, get):

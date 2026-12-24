@@ -1,7 +1,6 @@
 /* erzeugt von tools/build.py */
 ORYX.add({
 "tr": {
-"navWork": "Projeler",
 "navServices": "Hizmetler",
 "navShoots": "Çekimler",
 "navPrices": "Fiyatlar",
