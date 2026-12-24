@@ -190,7 +190,7 @@ html:not([lang=de]) [data-only=de],html[lang=de] [data-only=en]{display:none}
  .foot .cols>:nth-child(3) li:last-child{order:1}.foot .cols>:nth-child(3) li:first-child{order:2}
  .foot .cols>:nth-child(4) li{order:3;margin-top:8px;padding-top:6px;border-top:1px solid color-mix(in srgb,var(--sand) 16%,transparent);font-size:.875rem;color:var(--sage)}
  .foot .cols>:nth-child(4) li:first-child{grid-column:1}
- .foot .end{margin-top:6px;padding-top:4px;font-size:.875rem}.foot .langs{order:-1;width:100%}
+ .foot .end{margin-top:6px;padding-top:4px;font-size:.875rem}.foot .langs{order:-1;width:100%;display:grid;grid-template-columns:repeat(3,1fr);justify-items:start;gap:0}.foot .langs svg{display:none}
  .pick{min-height:36px;padding:0 9px;gap:6px;font-size:.9375rem}.pick svg{width:16px;height:16px}
  .langs button{min-height:40px}
 }
