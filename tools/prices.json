@@ -1,0 +1,613 @@
+{
+ "status": "draft: Malek has not approved going live",
+ "currency": "EUR",
+ "updated": "2026-12-24",
+ "packages": [
+  {
+   "key": "Start",
+   "name": {
+    "de": "Start",
+    "en": "Start"
+   },
+   "for": {
+    "de": "Für einen sauberen Neustart",
+    "en": "For a clean fresh start"
+   },
+   "price": 790,
+   "from": false,
+   "per": "once",
+   "points": {
+    "de": [
+     "Markencheck mit Empfehlungen",
+     "Google Profil komplett eingerichtet",
+     "6 Posts und 1 Reel"
+    ],
+    "en": [
+     "Brand check with recommendations",
+     "Google profile fully set up",
+     "6 posts and 1 reel"
+    ]
+   },
+   "recommended": false
+  },
+  {
+   "key": "Content",
+   "name": {
+    "de": "Content",
+    "en": "Content"
+   },
+   "for": {
+    "de": "Für Läden, die jede Woche sichtbar sein wollen",
+    "en": "For shops that want to be seen every week"
+   },
+   "price": 1490,
+   "from": false,
+   "per": "month",
+   "points": {
+    "de": [
+     "1 halber Drehtag vor Ort",
+     "8 Reels, 8 Posts und Stories",
+     "Google Pflege und Monatsbericht",
+     "Monatlich kündbar"
+    ],
+    "en": [
+     "1 half shooting day on site",
+     "8 reels, 8 posts and stories",
+     "Google upkeep and monthly report",
+     "Cancel monthly"
+    ]
+   },
+   "recommended": true
+  },
+  {
+   "key": "Pro",
+   "name": {
+    "de": "Pro",
+    "en": "Pro"
+   },
+   "for": {
+    "de": "Für Wachstum mit Werbung",
+    "en": "For growth with ads"
+   },
+   "price": 2690,
+   "from": false,
+   "per": "month",
+   "points": {
+    "de": [
+     "2 halbe Drehtage vor Ort",
+     "12 Reels, 8 Posts und Stories",
+     "Antworten auf Kommentare und Nachrichten",
+     "Meta Ads mit Betreuung, Werbebudget extra"
+    ],
+    "en": [
+     "2 half shooting days on site",
+     "12 reels, 8 posts and stories",
+     "Replies to comments and messages",
+     "Meta ads managed, ad budget extra"
+    ]
+   },
+   "recommended": false
+  },
+  {
+   "key": "Eröffnung",
+   "name": {
+    "de": "Eröffnung",
+    "en": "Opening"
+   },
+   "for": {
+    "de": "Für neue Läden: alles für den ersten Tag",
+    "en": "For new shops: everything for day one"
+   },
+   "price": 2990,
+   "from": false,
+   "per": "once",
+   "points": {
+    "de": [
+     "Logo in allen Formaten",
+     "Einseitige Website",
+     "Google Profil komplett eingerichtet",
+     "4 Reels an einem halben Drehtag"
+    ],
+    "en": [
+     "Logo in all formats",
+     "One-page website",
+     "Google profile fully set up",
+     "4 reels from one half shooting day"
+    ]
+   },
+   "recommended": false
+  }
+ ],
+ "services": [
+  {
+   "key": "Marke",
+   "name": {
+    "de": "Marke und Logo",
+    "en": "Brand and logo"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Logo",
+      "en": "Logo"
+     },
+     "price": 790,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Visuelle Identität",
+      "en": "Visual identity"
+     },
+     "price": 2490,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Drei Entwürfe, zwei Korrekturrunden",
+     "Alle Formate für Web, Druck und Social Media",
+     "Identität mit Farben, Schriften, Vorlagen und Markenhandbuch"
+    ],
+    "en": [
+     "Three drafts, two rounds of changes",
+     "All formats for web, print and social media",
+     "Identity with colours, fonts, templates and brand guide"
+    ]
+   }
+  },
+  {
+   "key": "Website",
+   "name": {
+    "de": "Websites",
+    "en": "Websites"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Einseiter",
+      "en": "One-page site"
+     },
+     "price": 1490,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Website bis 6 Seiten",
+      "en": "Website up to 6 pages"
+     },
+     "price": 2990,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Website mit Animation und 3D",
+      "en": "Website with animation and 3D"
+     },
+     "price": 4900,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Online-Shop",
+      "en": "Online shop"
+     },
+     "price": 4900,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Pflege und Updates",
+      "en": "Care and updates"
+     },
+     "price": 79,
+     "from": true,
+     "per": "month"
+    }
+   ],
+   "points": {
+    "de": [
+     "Eigenes Design, kein Baukasten",
+     "Schnell auf Handy und Computer",
+     "Kontakt- oder Buchungsformular",
+     "Einweisung nach der Übergabe"
+    ],
+    "en": [
+     "Custom design, no template builder",
+     "Fast on phone and computer",
+     "Contact or booking form",
+     "Walkthrough after handover"
+    ]
+   }
+  },
+  {
+   "key": "App",
+   "name": {
+    "de": "Apps und Software",
+    "en": "Apps and software"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Klickbarer Prototyp",
+      "en": "Clickable prototype"
+     },
+     "price": 1490,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Web-App",
+      "en": "Web app"
+     },
+     "price": 7900,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "App für iPhone und Android",
+      "en": "App for iPhone and Android"
+     },
+     "price": 14900,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Zuerst der Prototyp, dann der Bau",
+     "Buchung, Bestellung, Kundenbereich oder Dashboard",
+     "Zahlung in drei Schritten"
+    ],
+    "en": [
+     "Prototype first, then the build",
+     "Booking, orders, customer area or dashboard",
+     "Payment in three steps"
+    ]
+   }
+  },
+  {
+   "key": "KI-Agent",
+   "name": {
+    "de": "KI-Agenten",
+    "en": "AI agents"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "WhatsApp-Agent, Einrichtung",
+      "en": "WhatsApp agent, setup"
+     },
+     "price": 1490,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "WhatsApp-Agent, Betrieb",
+      "en": "WhatsApp agent, running"
+     },
+     "price": 199,
+     "from": true,
+     "per": "month"
+    },
+    {
+     "name": {
+      "de": "Agent für Website und Instagram, Einrichtung",
+      "en": "Website and Instagram agent, setup"
+     },
+     "price": 990,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Agent für Website und Instagram, Betrieb",
+      "en": "Website and Instagram agent, running"
+     },
+     "price": 129,
+     "from": true,
+     "per": "month"
+    },
+    {
+     "name": {
+      "de": "Automatisierung pro Ablauf",
+      "en": "Automation per workflow"
+     },
+     "price": 690,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "KI-Bilder und Texte für Werbung",
+      "en": "AI images and copy for ads"
+     },
+     "price": 290,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Antwortet rund um die Uhr in mehreren Sprachen",
+     "Nimmt Termine, Reservierungen und Bestellungen auf",
+     "Übergibt an Ihr Team, wenn es persönlich wird",
+     "Bis 1.000 Antworten im Monat enthalten, danach nach Verbrauch"
+    ],
+    "en": [
+     "Replies around the clock in several languages",
+     "Takes appointments, reservations and orders",
+     "Hands over to your team when it gets personal",
+     "Up to 1,000 replies a month included, then by usage"
+    ]
+   }
+  },
+  {
+   "key": "Foto",
+   "name": {
+    "de": "Fotografie",
+    "en": "Photography"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Porträt, 60 Minuten, 10 Bilder",
+      "en": "Portrait, 60 minutes, 10 photos"
+     },
+     "price": 190,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Produkte und Speisen, 15 Bilder",
+      "en": "Products and food, 15 photos"
+     },
+     "price": 390,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Veranstaltung, 3 Stunden",
+      "en": "Event, 3 hours"
+     },
+     "price": 450,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Bei Ihnen vor Ort",
+     "Bearbeitung inklusive",
+     "Bilder für Web und Druck"
+    ],
+    "en": [
+     "At your place",
+     "Editing included",
+     "Photos for web and print"
+    ]
+   }
+  },
+  {
+   "key": "Video",
+   "name": {
+    "de": "Video und Reels",
+    "en": "Video and reels"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Schnitt Ihrer Aufnahmen, pro Reel",
+      "en": "Editing your footage, per reel"
+     },
+     "price": 99,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "4 Reels an einem halben Drehtag",
+      "en": "4 reels from one half shooting day"
+     },
+     "price": 690,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "8 Reels an einem Drehtag",
+      "en": "8 reels from one shooting day"
+     },
+     "price": 1190,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Imagefilm",
+      "en": "Brand film"
+     },
+     "price": 1900,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Dreh bei Ihnen vor Ort",
+     "Schnitt, Untertitel, Musik und Titelbild",
+     "Fertig für Instagram und TikTok"
+    ],
+    "en": [
+     "Filming at your place",
+     "Editing, subtitles, music and cover",
+     "Ready for Instagram and TikTok"
+    ]
+   }
+  },
+  {
+   "key": "Marketing",
+   "name": {
+    "de": "Social Media und Marketing",
+    "en": "Social media and marketing"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Social-Media-Betreuung",
+      "en": "Social media management"
+     },
+     "price": 690,
+     "from": true,
+     "per": "month"
+    },
+    {
+     "name": {
+      "de": "Google Profil einrichten",
+      "en": "Google profile setup"
+     },
+     "price": 349,
+     "from": false,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Google Profil pflegen",
+      "en": "Google profile upkeep"
+     },
+     "price": 149,
+     "from": false,
+     "per": "month"
+    }
+   ],
+   "points": {
+    "de": [
+     "4 Reels und 4 Posts im Monat",
+     "Redaktionsplan zur Freigabe",
+     "Kurzer Monatsbericht"
+    ],
+    "en": [
+     "4 reels and 4 posts a month",
+     "Content plan for your approval",
+     "Short monthly report"
+    ]
+   }
+  },
+  {
+   "key": "Werbung",
+   "name": {
+    "de": "Werbung",
+    "en": "Advertising"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Einrichtung der Kampagne",
+      "en": "Campaign setup"
+     },
+     "price": 490,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Betreuung",
+      "en": "Management"
+     },
+     "price": 490,
+     "from": true,
+     "per": "month"
+    }
+   ],
+   "points": {
+    "de": [
+     "Meta oder Google",
+     "Anzeigenmotive und Texte",
+     "Betreuung bis 3.000 € Werbebudget im Monat, darüber 15 % des Budgets",
+     "Werbebudget immer getrennt"
+    ],
+    "en": [
+     "Meta or Google",
+     "Ad visuals and copy",
+     "Management up to €3,000 ad budget a month, above that 15% of the budget",
+     "Ad budget always separate"
+    ]
+   }
+  },
+  {
+   "key": "Print",
+   "name": {
+    "de": "Print und Verpackung",
+    "en": "Print and packaging"
+   },
+   "options": [
+    {
+     "name": {
+      "de": "Flyer oder Visitenkarte",
+      "en": "Flyer or business card"
+     },
+     "price": 190,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Speisekarte",
+      "en": "Menu"
+     },
+     "price": 390,
+     "from": true,
+     "per": "once"
+    },
+    {
+     "name": {
+      "de": "Etikett oder Verpackung",
+      "en": "Label or packaging"
+     },
+     "price": 590,
+     "from": true,
+     "per": "once"
+    }
+   ],
+   "points": {
+    "de": [
+     "Gestaltung nach Ihrer Marke",
+     "Zwei Korrekturrunden",
+     "Druckfertige Dateien, Druck extra"
+    ],
+    "en": [
+     "Designed to your brand",
+     "Two rounds of changes",
+     "Print-ready files, printing extra"
+    ]
+   }
+  }
+ ],
+ "notes": {
+  "de": [
+   "Alle Preise in Euro. Ab-Preise gelten für den genannten Umfang, den Festpreis bekommen Sie vor dem Start.",
+   "Anfahrt bis 30 km ab Rostock inklusive, darüber 0,50 € pro km.",
+   "Monatliche Leistungen sind monatlich kündbar."
+  ],
+  "en": [
+   "All prices in euros. \"From\" prices cover the scope shown; you get a fixed price before we start.",
+   "Travel up to 30 km from Rostock included, beyond that €0.50 per km.",
+   "Monthly services can be cancelled monthly."
+  ]
+ },
+ "shootings": {
+  "de": "Shooting-Auftrag einstellen: kostenlos. Fotografen zahlen 15 % nach dem Shooting.",
+  "en": "Posting a shoot: free. Photographers pay 15% after the shoot."
+ }
+}
