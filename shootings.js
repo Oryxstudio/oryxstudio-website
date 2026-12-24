@@ -8,7 +8,6 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const MAIL=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
 /* ---------- words ---------- */
-const DE={};
 const T={
 de:{lv:{alle:'Auch für Talente',profi:'Nur Profis'},lvL:'Offen für',crit:[['Talent','Sie haben ein Auge dafür und bauen Ihr Portfolio auf.',['Eigene Kamera, die Sie manuell bedienen','Mindestens 10 eigene Bilder zum Ansehen'],'Freie Shootings und alle Aufträge, die auch für Talente offen sind'],['Profi','Sie arbeiten selbstständig und liefern zuverlässig.',['Mindestens 3 fertige Aufträge','Portfolio im passenden Bereich','Angemeldete Selbstständigkeit, damit Sie Rechnungen stellen können'],'Alle Aufträge']],critG:'Das öffnet Ihnen',critN:'Fehlt noch etwas, schreiben wir Ihnen, was es ist.',eJobs:'Als Profi brauchen Sie mindestens 3 fertige Aufträge. Wählen Sie sonst „Talent“.',eReg:'Als Profi brauchen Sie eine Anmeldung. Wählen Sie sonst „Talent“.',eKinds:'Bitte mindestens einen Bereich wählen.',oDh:'Ihr Profil ist bei ORYX',oDp:'Wir prüfen es und schreiben Ihnen per E-Mail. Mit dieser Profilnummer können Sie sich schon jetzt bewerben:',oGo:'Aufträge ansehen',aProf:'Ihre Profilnummer',aNo:'Noch kein Profil?',aNoL:'Einmal anlegen, dann überall bewerben',eProf:'Die Nummer beginnt mit P- und hat danach 6 Zeichen.',aLev:'Dieser Auftrag ist nur für Profis offen.',
 kinds:{portrait:'Porträt',paar:'Paar',familie:'Familie',event:'Hochzeit oder Event',business:'Business',produkt:'Produkt oder Essen',auto:'Auto',sonstiges:'Etwas anderes'},
@@ -41,8 +40,10 @@ aH:'تقدم لهذا العرض',aName:'اسمك',aMail:'البريد الإل�
 sending:'جارٍ الإرسال …',eReq:'يرجى تعبئة هذا الحقل.',eMail:'عنوان البريد غير مكتمل.',eEur:'اكتب المبلغ باليورو بدون كسور.',eDate:'هذا التاريخ مضى.',eOk:'لا يمكننا التنسيق بدون هذه الموافقة.',fail:'لم يتم الإرسال. بياناتك ما زالت موجودة. حاول مرة أخرى أو اكتب إلى',
 pDh:'وصل عرضك إلى ORYX',pDp:'نقرأه ونراسلك بالبريد قبل أن يظهر على الصفحة. رقمك:',aDh:'وصل طلبك إلى ORYX',aDp:'نراسلك بالبريد عند اتخاذ القرار. رقمك:',sim:'معاينة: لم يتم إرسال أي شيء.',again:'انشر عرضًا آخر',tEx:'عنوانك',
 faq:[['كم يكلف نشر العرض؟','النشر مجاني. تتفق على الأجر مباشرة مع المصور، ويحصل ORYX على 15% منه من جهة المصور.'],['أي عروض يقبلها ORYX؟','يجب أن يكون العرض حقيقيًا وفيه موضوع ومكان وهدف واضح. نرحب بالأفراد والشركات. نرفض التصوير العاري، وصور الأطفال بدون موافقة الأهل، وكل ما يخالف القانون.'],['ما معنى TFP؟','هي اختصار Time for Prints، أي الوقت مقابل الصور. لا أحد يدفع أجرًا، وكل طرف يقدم وقته، ويحق للطرفين استخدام الصور. لا يأخذ ORYX عمولة عليها.'],['من يرى بيانات التواصل الخاصة بي؟','تظهر على الصفحة فقط: الموضوع والمدينة والموعد والميزانية والوصف. بياناتك تصل فقط إلى الشخص الذي تختاره.'],['هل يصور ORYX بنفسه أيضًا؟','نعم. اكتب في الوصف أنك تريد ORYX وسنتواصل معك مباشرة.']]}};
-let L=T[root.lang]?root.lang:'de';
-const t=k=>T[L][k]??DE[k]??T.de[k]??'';
+/* plain texts go to the shared language switch, which also fills every data-t in the page */
+for(const l in T)ORYX.add({[l]:Object.fromEntries(Object.entries(T[l]).filter(([,v])=>typeof v==='string'))});
+let L=ORYX.lang;
+const t=k=>T[L][k]??ORYX.t(k);
 
 /* ---------- compositions: format, ground, line, drawing ---------- */
 const G='#354024',N='#1C2313',O='#CFAC7F',M='#4A5733',S='#F0DFC1',B='#765628';
@@ -72,7 +73,7 @@ function drawFilter(){const ks=Object.keys(KIND).filter(k=>offers.some(o=>kindOf
 function drawWall(){if(state==='load')return;
  const list=offers.filter(o=>(!fk||kindOf(o.kind)===fk)&&(!fc||o.city===fc));
  if(!list.length){const [h,p]=state==='err'?['eLoad','eLoadP']:offers.length?['e1h','e1p']:['e0h','e0p'];
-  $('wall').innerHTML=`<li class="sh-empty" style="flex:1 1 100%"><h3>${esc(t(h))}</h3><p>${esc(t(p))}</p><div style="display:flex;flex-wrap:wrap;gap:12px">${offers.length?`<button type="button" class="sh-btn" data-reset>${esc(t('eAll'))}</button>`:''}<a class="sh-btn" href="#aufgeben">${esc(t('ePost'))}</a></div></li>`;return}
+  $('wall').innerHTML=`<li class="sh-empty" style="flex:1 1 100%"><h3>${esc(t(h))}</h3><p>${esc(t(p))}</p><div style="display:flex;flex-wrap:wrap;gap:12px">${offers.length?`<button type="button" class="btn" data-reset>${esc(t('eAll'))}</button>`:''}<a class="btn" href="#aufgeben">${esc(t('ePost'))}</a></div></li>`;return}
  $('wall').innerHTML=list.map(o=>{const x=o.status==='vergeben';return `<li class="sh-print${x?' taken':''}" style="--r:${KIND[kindOf(o.kind)][0]}"><button type="button" data-open="${esc(o.id)}">${frame(o.kind,x)}<span><h3>${esc(o.title)}</h3>${facts(o)}</span></button></li>`}).join('')}
 $('filter').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){fk=b.dataset.k;drawFilter();drawWall();$('filter').querySelector('[aria-pressed=true]').focus()}});
 $('filter').addEventListener('change',e=>{if(e.target.id==='f-city'){fc=e.target.value;drawWall()}});
@@ -114,9 +115,9 @@ function drawKinds(){$('p-kinds').innerHTML=Object.keys(KIND).map(k=>`<label><in
  const q=$('q-kind').value||kind;$('q-kind').innerHTML=Object.keys(KIND).map(k=>`<option value="${k}" ${k===q?'selected':''}>${esc(t('ask')[k])}</option>`).join('')}
 post.addEventListener('input',()=>{kind=post.elements.kind.value;drawCard()});
 $('ask').addEventListener('submit',e=>{e.preventDefault();kind=$('q-kind').value;$('k-'+kind).checked=true;if($('q-city').value.trim())$('p-city').value=$('q-city').value.trim();drawCard();showForm();
- $('aufgeben').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});$('p-title').focus({preventScroll:true})});
+ ORYX.go('#aufgeben');$('p-title').focus({preventScroll:true})});
 function showForm(){post.hidden=false;$('prev').hidden=false;$('p-done').hidden=true;lastRef=''}
-function showDone(){$('p-done').innerHTML=doneHTML('pDh','pDp',lastRef)+`<button type="button" class="sh-btn" id="p-again">${esc(t('again'))}</button>`;$('p-again').onclick=()=>{showForm();$('p-title').focus()}}
+function showDone(){$('p-done').innerHTML=doneHTML('pDh','pDp',lastRef)+`<button type="button" class="btn" id="p-again">${esc(t('again'))}</button>`;$('p-again').onclick=()=>{showForm();$('p-title').focus()}}
 post.addEventListener('submit',async e=>{e.preventDefault();if(post.elements._honey.value||$('p-send').disabled)return;
  const co=post.elements.who.value==='firma';
  if(!check([['p-firm','e-firm',el=>!co||filled(el),'eReq'],['p-title','e-title',filled,'eReq'],['p-text','e-text',filled,'eReq'],['p-city','e-city',filled,'eReq'],['p-date','e-date',el=>!el.value||el.value>=today(),'eDate'],['p-eur','e-eur',el=>bud()!=='pay'||whole(el),'eEur'],['p-name','e-name',filled,'eReq'],['p-mail','e-mail',el=>MAIL.test(el.value.trim()),'eMail'],['p-ok','e-ok',el=>el.checked,'eOk']]))return;
@@ -131,7 +132,7 @@ const picked=()=>[...$('o-kinds').querySelectorAll('input:checked')].map(i=>i.va
 function drawProf(){const on=picked();
  $('crit').innerHTML=t('crit').map(([h,p,l,g])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p><b>${esc(t('critG'))}:</b> ${esc(g)}</p></div>`).join('')+`<p>${esc(t('critN'))}</p>`;
  $('o-kinds').innerHTML=Object.keys(KIND).map(k=>`<label><input type="checkbox" value="${k}" id="ok-${k}" ${on.includes(k)?'checked':''}><span>${esc(t('kinds')[k])}</span></label>`).join('');
- if(profRef)$('o-done').innerHTML=doneHTML('oDh','oDp',profRef)+`<a class="sh-btn" href="#auftraege">${esc(t('oGo'))}</a>`}
+ if(profRef)$('o-done').innerHTML=doneHTML('oDh','oDp',profRef)+`<a class="btn" href="#auftraege">${esc(t('oGo'))}</a>`}
 prof.addEventListener('change',e=>{if(e.target.name==='level')for(const i of ['o-jobs','o-reg']){$(i).removeAttribute('aria-invalid');$(i+'-e').textContent=''}if(e.target.closest('#o-kinds'))$('o-kinds-e').textContent=''});
 prof.addEventListener('submit',async e=>{e.preventDefault();if($('o-honey').value||$('o-send').disabled)return;const pro=prof.elements.level.value==='profi',ks=picked(),v=i=>$(i).value.trim();
  $('o-kinds-e').textContent=ks.length?'':t('eKinds');
@@ -145,7 +146,7 @@ prof.addEventListener('submit',async e=>{e.preventDefault();if($('o-honey').valu
  prof.reset();drawProf();prof.hidden=true;$('o-done').hidden=false;$('o-done').focus()});
 
 /* ---------- one job and the application ---------- */
-const sheet=$('sheet');let cur=null,curRef='';
+const sheet=$('offer');let cur=null,curRef='';
 const field=(id,label,attr='',err=1)=>`<label class="sh-f"><span>${esc(t(label))}</span><input id="${id}" ${attr}>${err?`<span class="sh-e" id="${id}-e" role="alert"></span>`:''}</label>`;
 function drawSheet(){const o=cur,x=o.status==='vergeben',tfp=o.budget===0;
  const keep={};sheet.querySelectorAll('input,textarea').forEach(i=>keep[i.id]=i.type==='checkbox'?i.checked:i.value);
@@ -159,11 +160,11 @@ function drawSheet(){const o=cur,x=o.status==='vergeben',tfp=o.budget===0;
  <label class="sh-f"><span>${esc(t('aMsg'))}</span><textarea id="a-msg" maxlength="600"></textarea></label>
  <label class="sh-check"><input type="checkbox" id="a-ok"><span>${esc(t(tfp?'aOkF':'aOk'))} <a href="datenschutz.html">${esc(t('ds'))}</a></span><span class="sh-e" id="a-ok-e" role="alert"></span></label>
  <label class="sh-hp" aria-hidden="true">x<input type="text" id="a-honey" tabindex="-1" autocomplete="off"></label>
- <p class="sh-fail" id="a-fail" role="alert" hidden></p><div><button class="sh-btn" id="a-send">${esc(t('aSend'))}</button></div></form>`}</div>`;
+ <p class="sh-fail" id="a-fail" role="alert" hidden></p><div><button class="btn" id="a-send">${esc(t('aSend'))}</button></div></form>`}</div>`;
  for(const [i,v] of Object.entries(keep)){const el=$(i);if(el&&sheet.contains(el))typeof v==='boolean'?el.checked=v:el.value=v}
  $('s-close').onclick=()=>sheet.close();const f=$('apply');if(!f)return;
  const me=mine();if(me)for(const [i,k] of [['a-name','name'],['a-mail','mail'],['a-prof','ref']])if(!$(i).value)$(i).value=String(me[k]||'');
- $('a-new').onclick=e=>{e.preventDefault();sheet.close();$('profil').scrollIntoView();$('o-name').focus({preventScroll:true})};
+ $('a-new').onclick=e=>{e.preventDefault();sheet.close();ORYX.go('#profil',true);$('o-name').focus({preventScroll:true})};
  const fee=()=>{const p=$('a-price');if(!p)return;const n=whole(p)?+p.value:0,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(L==='en'?'en-GB':'de-DE',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('a-fee').textContent=n?t('aPriceH').replace('{f}',q(c)).replace('{n}',q(n-c)):''};
  fee();f.addEventListener('input',fee);f.addEventListener('submit',apply)}
 async function apply(e){e.preventDefault();if($('a-honey').value||$('a-send').disabled)return;const o=cur,tfp=o.budget===0;
@@ -172,22 +173,21 @@ async function apply(e){e.preventDefault();if($('a-honey').value||$('a-send').di
  if(!check(rules))return;const me=mine(),v=i=>$(i).value.trim(),r=ref('F');
  const ok=await send($('a-send'),$('a-fail'),'aSend',()=>deliver('FOTOGRAF-BEWERBUNG','FOTOGRAF',{name:v('a-name'),email:v('a-mail')},{Ref:r,Auftrag:o.id,Auftragstitel:o.title,Profil:v('a-prof').toUpperCase(),...(me&&me.ref===v('a-prof').toUpperCase()?me.rows:{}),Preis:tfp?'0':v('a-price'),Nachricht:v('a-msg'),Sprache:L.toUpperCase()}));
  if(ok&&cur===o){curRef=r;sheet.innerHTML='';drawSheet();$('a-done').focus()}}
-function openOffer(id){const o=offers.find(x=>x.id===id);if(!o)return;cur=o;curRef='';sheet.innerHTML='';drawSheet();if(!sheet.open)sheet.showModal();sheet.scrollTop=0;history.replaceState(null,'','#'+id)}
-sheet.addEventListener('close',()=>{history.replaceState(null,'',location.pathname+location.search);cur=null});
+function openOffer(id){const o=offers.find(x=>x.id===id);if(!o)return;cur=o;curRef='';sheet.innerHTML='';drawSheet();if(!sheet.open){sheet.showModal();if(ORYX.lenis)ORYX.lenis.stop()}sheet.scrollTop=0;history.replaceState(null,'','#'+id)}
+sheet.addEventListener('close',()=>{if(ORYX.lenis)ORYX.lenis.start();history.replaceState(null,'',location.pathname+location.search);cur=null});
 sheet.addEventListener('mousedown',e=>{if(e.target===sheet){const b=sheet.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right)sheet.close()}});
 const fromHash=()=>{const m=location.hash.match(/^#(S-[A-Z0-9]{4,10})$/);if(m&&(!cur||cur.id!==m[1]))openOffer(m[1])};
 addEventListener('hashchange',fromHash);
 
 /* ---------- language: follows <html lang>, whoever changes it ---------- */
-function words(){L=T[root.lang]?root.lang:'de';document.body.dir=L==='ar'?'rtl':'ltr';
- $$('.sh [data-t]').forEach(el=>{const k=el.dataset.t;if(!(k in DE))DE[k]=el.textContent;el.textContent=L==='de'?DE[k]:t(k)});
- $$('.sh [data-tp]').forEach(el=>{const k=el.dataset.tp;if(!(k in DE))DE[k]=el.placeholder;el.placeholder=L==='de'?DE[k]:t(k)});
- $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===L));
+function words(){L=ORYX.lang;
  $('faq').innerHTML=t('faq').map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');
  drawKinds();drawProf();drawCard();drawFilter();drawWall();if(lastRef)showDone();if(cur)drawSheet()}
-$$('.sh-lang [data-lang]').forEach(b=>b.addEventListener('click',()=>{const l=b.dataset.lang;root.lang=l;root.dir=l==='ar'?'rtl':'ltr';try{const s=JSON.parse(localStorage.getItem('oryx')||'{}');s.lang=l;localStorage.setItem('oryx',JSON.stringify(s))}catch(e){}}));
-new MutationObserver(()=>{if(root.lang!==L)words()}).observe(root,{attributes:true,attributeFilter:['lang']});
-$('note').hidden=LIVE;document.body.classList.toggle('sh-preview',!LIVE);$('p-date').min=today();
-words();load();
-if(window.oryxCloth){const place=()=>innerWidth>900?{word:'صورة',x:root.dir==='rtl'?.27:.73,y:.5,size:.44}:{word:'صورة',x:.5,y:.2,size:.8};if(oryxCloth($('cloth'),place))$('word').hidden=true;else $('cloth').hidden=true}
+let started=false;
+document.addEventListener('oryx:lang',()=>{words();if(!started){started=true;load()}});
+$('note').hidden=LIVE;$('p-date').min=today();
+
+/* cloth with the word taswir (photography), written once in gold */
+{const c=new Cloth($('cloth'),{word:'taswir',hem:.92,place:()=>innerWidth<820?[.5,Math.min(.24,190/$('cloth').clientHeight),.8,.34]:ORYX.lang==='ar'?[.27,.42,.44,.6]:[.73,.42,.44,.6]});let p=0;
+ORYX.onFrame((dt,now)=>{if(c.ready)p=Math.min(1,p+dt/2.4);c.progress=1-Math.pow(1-p,2);c.tick(dt,now)});document.addEventListener('oryx:lang',()=>c.gl&&c.draw())}
 }

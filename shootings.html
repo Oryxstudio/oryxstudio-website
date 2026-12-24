@@ -6,51 +6,54 @@
 <title>Shootings: Fotoaufträge finden und vergeben | ORYX Studio</title>
 <meta name="robots" content="noindex, nofollow">
 <meta name="description" content="Beschreiben Sie, was fotografiert werden soll. Fotografinnen und Fotografen bewerben sich darauf. Aufgeben kostet nichts.">
-<script>(function(){var d=document.documentElement,s={};try{s=JSON.parse(localStorage.getItem('oryx')||'{}')}catch(e){}var l=new URLSearchParams(location.search).get('lang')||s.lang||'de';if(!/^(de|en|ar)$/.test(l))l='de';d.lang=l;d.dir=l==='ar'?'rtl':'ltr'})()</script>
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/shootings.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
 <link rel="stylesheet" href="shootings.css">
+<script src="assets/site.js"></script>
 </head>
 <body class="sh">
-<p class="sh-note" id="note" data-t="note" hidden>Vorschau mit Beispielaufträgen. Die Formulare senden hier nichts ab.</p>
-<div data-site="header"><div class="sh-hero"><div class="sh-in sh-top"><a href="index.html"><b>ORYX</b></a><div class="sh-lang" role="group" aria-label="Sprache"><button type="button" data-lang="de">DE</button><button type="button" data-lang="en">EN</button><button type="button" data-lang="ar">AR</button></div></div></div></div>
+<div data-site="header"></div>
 
-<main id="main">
-<section class="sh-hero sh-first">
-<canvas class="sh-cloth" id="cloth" aria-hidden="true"></canvas><div class="sh-word" id="word" lang="ar" aria-hidden="true">صورة</div>
-<div class="sh-in sh-main">
+<main id="main" tabindex="-1">
+<section class="hero short sh-hero" id="top"><div class="stage"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap in">
+<p class="sh-note" id="note" data-t="note" hidden>Vorschau mit Beispielaufträgen. Die Formulare senden hier nichts ab.</p>
 <h1 data-t="h1">Welches Bild fehlt Ihnen?</h1>
-<p class="sh-sub" data-t="sub">Beschreiben Sie, was fotografiert werden soll. Fotografinnen und Fotografen bewerben sich darauf, und ORYX bringt Sie zusammen.</p>
+<p class="lead" data-t="sub">Beschreiben Sie, was fotografiert werden soll. Fotografinnen und Fotografen bewerben sich darauf, und ORYX bringt Sie zusammen.</p>
 <form class="sh-ask" id="ask">
 <label for="q-kind" data-t="q1">Ich suche</label>
 <select id="q-kind"></select>
 <label for="q-city" data-t="q2">in</label>
 <input id="q-city" placeholder="Rostock" maxlength="40" autocomplete="address-level2">
-<button class="sh-btn" data-t="qgo">Auftrag beschreiben</button>
+<button class="btn" data-t="qgo">Auftrag beschreiben</button>
 </form>
-<p class="sh-alt"><a href="#profil" data-t="qalt">Ich fotografiere und suche Aufträge</a></p>
-</div>
-</section>
+<p><a class="link" href="#profil" data-t="qalt">Ich fotografiere und suche Aufträge</a></p>
+</div></div></section>
 
-<section class="sh-board sh-light" id="auftraege">
-<div class="sh-in">
+<section class="sh-board on-light sand" id="auftraege">
+<div class="wrap">
 <div class="sh-bh"><h2 data-t="bh">Diese Bilder warten noch</h2><p data-t="bp">Sie fotografieren? Suchen Sie sich einen Auftrag aus und bewerben Sie sich direkt darauf.</p></div>
 <div class="sh-filter" id="filter"></div>
 <ul class="sh-wall" id="wall" aria-live="polite"></ul>
 </div>
 </section>
 
-<section class="sh-how sh-light" id="ablauf">
-<div class="sh-in">
+<section class="sh-how on-light" id="ablauf">
+<div class="wrap">
 <div><h2 data-t="w1">Sie brauchen Fotos</h2>
 <ol><li data-t="w1a">Sie beschreiben Motiv, Ort und Budget. Das kostet nichts.</li><li data-t="w1b">ORYX liest jeden Auftrag, bevor er hier erscheint. Ihr Name und Ihre Kontaktdaten stehen nie auf der Seite.</li><li data-t="w1c">Wir schicken Ihnen passende Bewerbungen. Sie entscheiden, wer fotografiert.</li></ol>
-<a class="sh-btn" href="#aufgeben" data-t="w1d">Auftrag aufgeben</a></div>
+<a class="btn" href="#aufgeben" data-t="w1d">Auftrag aufgeben</a></div>
 <div><h2 data-t="w2">Sie fotografieren</h2>
 <ol><li data-t="w2a">Sie legen einmal Ihr Profil an. ORYX prüft es nach den Kriterien unten.</li><li data-t="w2x">Sie bewerben sich mit Ihrem Preis auf Aufträge, die zu Ihnen passen.</li><li data-t="w2b">Werden Sie ausgewählt, bekommen Sie den Kontakt und machen den Termin direkt aus.</li><li data-t="w2c">Nach dem Shooting gehen 15 % Ihres Honorars an ORYX. Bei freien Shootings ohne Honorar zahlen Sie nichts.</li></ol>
-<a class="sh-btn" href="#profil" data-t="w2d">Profil anlegen</a></div>
+<a class="btn" href="#profil" data-t="w2d">Profil anlegen</a></div>
 </div>
 </section>
 
 <section class="sh-post" id="aufgeben">
-<div class="sh-in">
+<div class="wrap">
 <div>
 <h2 data-t="ph" id="ph" tabindex="-1">Beschreiben Sie Ihren Auftrag</h2>
 <form class="sh-form" id="post" novalidate>
@@ -82,7 +85,7 @@
 <label class="sh-check"><input type="checkbox" id="p-ok" name="ok"><span><span data-t="pOk">Ich bin mindestens 18 Jahre alt. ORYX darf den Auftrag ohne meine Kontaktdaten veröffentlichen und meinen Kontakt an die Person weitergeben, die ich auswähle.</span> <a href="datenschutz.html" data-t="ds">Datenschutz</a></span><span class="sh-e" id="e-ok" role="alert"></span></label>
 <label class="sh-hp" aria-hidden="true">x<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
 <p class="sh-fail" id="p-fail" role="alert" hidden></p>
-<div><button class="sh-btn" id="p-send" data-t="pSend">Auftrag aufgeben</button></div>
+<div><button class="btn" id="p-send" data-t="pSend">Auftrag aufgeben</button></div>
 </form>
 <div class="sh-done" id="p-done" tabindex="-1" hidden></div>
 </div>
@@ -91,7 +94,7 @@
 </section>
 
 <section class="sh-prof" id="profil">
-<div class="sh-in">
+<div class="wrap">
 <div>
 <h2 data-t="oh">Zeigen Sie, was Sie können</h2>
 <p class="sh-lead" data-t="op">Ob Sie gerade anfangen oder davon leben: Hier bekommen Sie Aufträge, die zu Ihrem Können passen. Deshalb prüft ORYX jedes Profil, bevor ein Auftrag vergeben wird.</p>
@@ -123,22 +126,23 @@
 <label class="sh-check"><input type="checkbox" id="o-ok"><span><span data-t="oOk">Ich bin mindestens 18 Jahre alt und zeige nur eigene Bilder. ORYX darf meine Angaben speichern und prüfen und sie bei einer Bewerbung an die auftraggebende Person weitergeben.</span> <a href="datenschutz.html" data-t="ds">Datenschutz</a></span><span class="sh-e" id="o-ok-e" role="alert"></span></label>
 <label class="sh-hp" aria-hidden="true">x<input type="text" id="o-honey" tabindex="-1" autocomplete="off"></label>
 <p class="sh-fail" id="o-fail" role="alert" hidden></p>
-<div><button class="sh-btn" id="o-send" data-t="oSend">Profil prüfen lassen</button></div>
+<div><button class="btn" id="o-send" data-t="oSend">Profil prüfen lassen</button></div>
 </form>
 <div class="sh-done" id="o-done" tabindex="-1" hidden></div>
 </div>
 </div>
 </section>
 
-<section class="sh-faq sh-light" id="fragen">
-<div class="sh-in"><h2 data-t="qh">Gut zu wissen</h2><div id="faq"></div></div>
+<section class="sh-faq on-light" id="fragen">
+<div class="wrap"><h2 data-t="qh">Gut zu wissen</h2><div id="faq"></div></div>
 </section>
 </main>
 
-<div data-site="footer"><footer class="sh-foot"><div class="sh-in"><span>© 2026 ORYX Studio</span><a href="impressum.html" data-t="imp">Impressum</a><a href="datenschutz.html" data-t="ds">Datenschutz</a></div></footer></div>
+<div data-site="footer"></div>
 
-<dialog id="sheet" aria-labelledby="s-title"></dialog>
-<script src="shootings-cloth.js"></script>
+<dialog id="offer" data-lenis-prevent aria-labelledby="s-title"></dialog>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
 <script src="shootings.js"></script>
 </body>
 </html>
