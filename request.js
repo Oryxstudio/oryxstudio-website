@@ -20,6 +20,10 @@ async function deliver(tag,mark,who,rows){
   if(r.status===400)r=await post({...base,lastname:`${last} [${mark}]`.trim()});
   if(!r.ok)throw 0};
  const done=await Promise.allSettled([toMail(),toHub()]);if(!done.some(x=>x.status==='fulfilled'))throw 0}
+/* the shoot database. The key is made to be public: what it may read is decided by the access rules in db/schema.sql. */
+const DB='https://cbkuzeenaihvlnyzqtzt.supabase.co',KEY='sb_publishable_kvbGLwrzK-3BvkEOQkqCHA_wFSZUse7';
+async function db(path,body,token){const r=await fetch(DB+path,{method:body?'POST':'GET',headers:{apikey:KEY,...(token?{Authorization:'Bearer '+token}:{}),...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
+ const j=await r.json().catch(()=>null);if(!r.ok)throw Object.assign(Error('db'),{status:r.status,info:j||{}});return j}
 /* shared by both forms: shows field errors, blocks double sends, keeps the input on failure */
 function check(rules){let first=null;for(const [id,err,ok,msg] of rules){const el=$(id),good=ok(el);if(good)el.removeAttribute("aria-invalid");else el.setAttribute('aria-invalid','true');$(err).textContent=good?'':t(msg);if(!good)first=first||el}
  if(first)first.focus();return !first}
@@ -34,5 +38,5 @@ const cloth=(word,place)=>{const c=new Cloth($('cloth'),{word,hem:.92,place});le
  ORYX.onFrame((dt,now)=>{if(c.ready)p=Math.min(1,p+dt/2.4);c.progress=1-Math.pow(1-p,2);c.tick(dt,now)});document.addEventListener('oryx:lang',()=>c.gl&&c.draw())};
 const top=()=>innerWidth<820?[1.6,.5,.1,.1]:[.8,.47,.3,.66];
 if($('note'))$('note').hidden=LIVE;
-ORYX.req={LIVE,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top};
+ORYX.req={LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top};
 }
