@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Tonlage Keramikstudio</title>
+<meta name="claude:search" content="Showcase website by ORYX Studio for a fictional ceramics studio. A pot spins on a 3D potter's wheel and the visitor shapes it by dragging its wall, then pours a coloured glaze over it. Below are a rendered collection and a course picker. Terracotta and cobalt, playful pottery simulator.">
+<meta name="description" content="Fiktives Keramikstudio, Website-Konzept von ORYX Studio.">
+<meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Unbounded;src:url(unbounded.woff2);font-weight:200 900;font-display:swap}
+@font-face{font-family:Familjen;src:url(familjen-grotesk.woff2);font-weight:400 700;font-display:swap}
+:root{color-scheme:light;--t:#de6f4d;--k:#2c0e07;--w:#fff1e6;--c:#1b3cc4;--out:cubic-bezier(.16,1,.3,1);--g:max(20px,4.5vw)}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--t);color:var(--k);font:500 18px/1.5 Familjen,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-family:Unbounded,sans-serif;font-weight:500;line-height:1;letter-spacing:-.055em;text-wrap:balance}
+a{color:inherit}:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+header{position:absolute;z-index:4;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px var(--g)}
+header a{text-decoration:none;font-weight:700;padding:10px 0}header>a{font:600 21px/1 Unbounded,sans-serif;letter-spacing:-.05em}nav{display:flex;gap:26px}
+#rad{position:relative;height:100svh;min-height:620px;overflow:clip}
+#gl{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:ew-resize}
+#rad h1{position:absolute;left:var(--g);top:15svh;font-size:clamp(44px,6.7vw,136px);max-width:3.9em;pointer-events:none}
+#say{position:absolute;left:var(--g);bottom:36px;max-width:17em;pointer-events:none;font-size:clamp(18px,1.4vw,23px);line-height:1.4}
+#tools{position:absolute;right:var(--g);bottom:32px;display:grid;gap:18px;justify-items:end;text-align:right}
+fieldset{border:0;padding:0}legend{padding:0 0 8px;font-weight:700;width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+button{font:700 17px/1 Familjen,sans-serif;color:var(--k);background:none;border:2px solid var(--k);border-radius:99px;min-height:48px;padding:0 18px;cursor:pointer;transition:background .25s,color .25s,scale .5s var(--out)}
+button:hover,button[aria-pressed=true]{background:var(--k);color:var(--w)}button:active{scale:.94;transition-duration:.08s}
+.gl{width:52px;height:52px;padding:0;background:var(--b)!important;border-radius:50%;box-shadow:inset 6px 8px 10px #ffffff55,inset -5px -7px 12px #0004}.gl[aria-pressed=true]{outline:3px solid var(--k);outline-offset:4px}
+.band{padding:clamp(80px,9vw,170px) var(--g)}.band h2{font-size:clamp(38px,5.6vw,112px)}
+#regal{background:var(--w)}#regal ul{list-style:none;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:end;margin-top:clamp(30px,4vw,70px);border-bottom:14px solid var(--k)}
+#regal img{display:block;width:100%;aspect-ratio:1/1.35;object-fit:contain;object-position:50% 100%;transition:transform .9s var(--out);transform-origin:50% 100%}#regal li:hover img{transform:scale(1.05)}
+#names{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 20px;margin-top:20px}#names b{display:block;font:500 clamp(18px,1.7vw,30px)/1.15 Unbounded,sans-serif;letter-spacing:-.04em}
+#kurs{background:var(--c);color:var(--w);display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,110px)}
+#kurs label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:20px 0;border-top:2px solid #fff1e650;cursor:pointer}#kurs label:last-of-type{border-bottom:2px solid #fff1e650}
+#kurs input{appearance:none;width:30px;height:30px;border:2px solid var(--w);border-radius:50%;margin:0;transition:background .2s,box-shadow .2s}#kurs input:checked{background:var(--t);box-shadow:inset 0 0 0 5px var(--c)}
+#kurs label b{font-size:clamp(20px,1.7vw,27px);line-height:1.2;display:block}#kurs button{background:var(--t);border-color:var(--t);color:var(--k);min-height:58px;padding:0 28px;margin-top:26px}#kurs button:hover{background:var(--w);border-color:var(--w)}
+#ok{margin-top:14px;font-weight:700;min-height:1.5em}:is(#kurs) :focus-visible{outline-color:var(--w)}
+footer{background:var(--k);color:var(--w);padding:36px var(--g) 44px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:16px}.note{font-size:15px;margin-top:22px}
+@media(max-width:800px){nav a:first-child{display:none}#rad{min-height:660px}#rad h1{top:88px;max-width:none;font-size:12.2vw}#say{left:var(--g);right:var(--g);bottom:176px;max-width:none;font-size:17px;text-align:center}
+ #tools{left:var(--g);right:var(--g);bottom:20px;justify-items:center;text-align:center;gap:12px}.row{justify-content:center;gap:7px}#tools button{padding:0 14px}#tools .gl{padding:0;width:46px;height:46px;min-height:46px}#tools legend{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ #regal ul,#names{grid-template-columns:repeat(2,minmax(0,1fr))}#regal ul{border:0}#regal li{border-bottom:10px solid var(--k);padding-top:26px}#names{gap:18px}#kurs{grid-template-columns:minmax(0,1fr)}.band h2{font-size:10.6vw}}
+</style></head><body>
+<header><a href="#rad">Tonlage</a><nav><a href="#regal">Regal</a><a href="#kurs">Kurse</a></nav></header>
+<main><section id="rad"><canvas id="gl" role="img" aria-label="Tongefäß auf der Drehscheibe, die Wand lässt sich mit dem Finger ziehen"></canvas>
+<h1>Fass mal an</h1><p id="say" aria-live="polite">Zieh die Wand nach innen oder außen. Der Ton macht mit.</p>
+<div id="tools"><fieldset><legend>Anfangen mit</legend><div class="row" id="forms"></div></fieldset><fieldset><legend>Glasur drüber gießen</legend><div class="row" id="glazes"></div></fieldset></div></section>
+<section id="regal" class="band"><h2>Aus dem letzten Brand</h2><ul id="shelf"></ul><div id="names"></div><p class="note">Beispielpreise für dieses Konzept.</p></section>
+<section id="kurs" class="band"><div><h2>Komm an die echte Scheibe</h2><p style="margin-top:24px;max-width:26em">Sechs Scheiben, eine Lehrerin, Schürzen haben wir. Was du drehst, brennen wir und du holst es drei Wochen später ab.</p></div><form id="f"><div id="kl"></div><button>Platz reservieren</button><p id="ok" role="status"></p></form></section></main>
+<footer><p>Tonlage ist ein erfundenes Studio. Idee, Design, 3D und Code: <a href="https://oryxstudio.de">ORYX Studio</a>, Rostock.</p><p>Arbeitsprobe, Dezember 2026</p></footer>
+<script src="../lib/lenis.min.js"></script>
+<script type="module">
+import * as T from '../lib/three.module.min.js';import{$,$$,calm,lerp,cl,ss,damp,onSize,near,loop,studio,rng}from '../lib/kit.js';
+// Formen als Radius über der Höhe (0 Fuß, 1 Rand), h = Höhe
+const FORMS={Klumpen:{h:1.5,r:t=>.98*Math.pow(1-Math.pow(Math.abs(t*1.0-.32)/.95,2.6),.5)+.05},Vase:{h:3.1,r:t=>.55+.62*Math.exp(-Math.pow((t-.36)/.24,2))-.26*Math.exp(-Math.pow((t-.83)/.13,2))+.12*Math.pow(t,8)},Schale:{h:1.45,r:t=>.55+1.15*Math.pow(t,.62)},Krug:{h:2.5,r:t=>.8+.32*Math.sin(Math.PI*Math.min(1,t*1.18))-.17*ss(.7,.95,t)+.1*ss(.93,1,t)}};
+const GL=[['Kobalt','#1b3cc4'],['Seladon','#8fbfae'],['Honig','#d98a1f'],['Ochsenblut','#8a1420'],['Milch','#f4eee2']];
+$('#forms').innerHTML=Object.keys(FORMS).map((n,i)=>`<button type="button" data-f="${n}" aria-pressed="${i===1}">${n}</button>`).join('');
+$('#glazes').innerHTML=GL.map(([n,c],i)=>`<button type="button" class="gl" style="--b:${c}" data-g="${i}" aria-label="Glasur ${n}" aria-pressed="false"></button>`).join('');
+const K=[['Schnupperabend','Freitag, 18 bis 21 Uhr','49 €'],['Vier Mittwoche','Jeweils 18 bis 20:30 Uhr','168 €'],['Zu zweit an einer Scheibe','Samstag, 11 bis 13 Uhr','89 €']];
+$('#kl').innerHTML=K.map(([a,b,c],i)=>`<label for="k${i}"><input type="radio" name="k" id="k${i}" value="${a}" ${i?'':'checked'}><span><b>${a}</b>${b}</span><b>${c}</b></label>`).join('');
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`${$('[name=k]:checked').value}: Platz notiert. In der echten Website käme jetzt die Bestätigung.`});
+
+let R;try{R=new T.WebGLRenderer({canvas:$('#gl'),antialias:true,alpha:true,powerPreference:'high-performance',preserveDrawingBuffer:false})}catch{$('#gl').remove();$('#tools').remove()}
+if(R){R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.12;R.shadowMap.enabled=true;R.shadowMap.type=T.PCFSoftShadowMap;
+const S=new T.Scene(),cam=new T.PerspectiveCamera(24,1,.1,60);S.environment=studio(T,R,0x7a4a3a,[[3.4,7,-6,3,3,7,0xfff3e6],[5,3,2,7,2,4.5],[1,6,6,1,1.5,4.5,0xffe0cc],[6,6,0,1,-7,1,0xff9a78]]);
+const sun=new T.DirectionalLight(0xfff0dd,2.1);sun.position.set(-3.6,6,3.6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);Object.assign(sun.shadow.camera,{left:-4,right:4,top:5,bottom:-3});sun.shadow.radius=7;sun.shadow.normalBias=.03;S.add(sun);
+const NP=110,WALL=.085,SEG=144;// Außenprofil, Innenwand, Umfang
+class Pot{constructor(){this.r=new Float32Array(NP);this.h=2;const rows=NP*2+3,P=this.rows=rows;this.g=new T.BufferGeometry();this.pos=new Float32Array(rows*(SEG+1)*3);this.nor=new Float32Array(rows*(SEG+1)*3);this.side=new Float32Array(rows*(SEG+1));const ix=[];for(let i=0;i<rows-1;i++)for(let j=0;j<SEG;j++){const a=i*(SEG+1)+j,b=a+SEG+1;ix.push(a,b,a+1,b,b+1,a+1)}for(let i=0;i<rows;i++)for(let j=0;j<=SEG;j++)this.side[i*(SEG+1)+j]=i<NP+2?0:1;
+  this.g.setAttribute('position',new T.BufferAttribute(this.pos,3));this.g.setAttribute('normal',new T.BufferAttribute(this.nor,3));this.g.setAttribute('aIn',new T.BufferAttribute(this.side,1));this.g.setIndex(ix);
+  this.u={uG:{value:-1},uC:{value:new T.Color(GL[0][1]).convertSRGBToLinear()},uH:{value:2},uW:{value:1}};
+  this.m=new T.MeshPhysicalMaterial({color:0xe9cdb6,roughness:.55,side:2,clearcoat:0,envMapIntensity:1});
+  this.m.onBeforeCompile=s=>{Object.assign(s.uniforms,this.u);s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nattribute float aIn;varying vec3 vL;varying float vIn;').replace('#include <begin_vertex>','#include <begin_vertex>\nvL=position;vIn=aIn;');
+   s.fragmentShader=s.fragmentShader.replace('#include <common>',`#include <common>
+varying vec3 vL;varying float vIn;uniform float uG,uH,uW;uniform vec3 uC;
+float hh(vec3 p){p=fract(p*.3183+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float nn(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(mix(hh(i),hh(i+vec3(1,0,0)),f.x),mix(hh(i+vec3(0,1,0)),hh(i+vec3(1,1,0)),f.x),f.y),mix(mix(hh(i+vec3(0,0,1)),hh(i+vec3(1,0,1)),f.x),mix(hh(i+vec3(0,1,1)),hh(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float gz;`).replace('#include <color_fragment>',`#include <color_fragment>
+{float a=atan(vL.z,vL.x);vec2 c=vec2(cos(a),sin(a));float drip=nn(vec3(c*3.2,1.))*.55+nn(vec3(c*9.,4.))*.22;float edge=uH*(1.-uG*1.02)+drip*uH*.42*smoothstep(0.,.35,uG)-.05;gz=smoothstep(edge-.012,edge+.012,vL.y+vIn*9.*step(.02,uG));
+float sp=smoothstep(.76,.8,nn(vL*34.))*.20+smoothstep(.62,.7,nn(vL*85.))*.05;vec3 clay=diffuseColor.rgb*(.90+.16*nn(vL*vec3(3.,14.,3.)))*(1.-sp);
+float thick=smoothstep(edge,edge+.20,vL.y);float pool=.5+.5*nn(vL*vec3(5.,1.6,5.));vec3 g=mix(uC*1.35+clay*.16,uC*(.62+.5*pool),thick);g=mix(g,clay*.55+uC*.4,(1.-smoothstep(0.,.055,uH-vL.y))*.75);g*=1.-.35*smoothstep(.83,.86,nn(vL*60.));diffuseColor.rgb=mix(clay,g,gz);}`)
+   .replace('#include <roughnessmap_fragment>','#include <roughnessmap_fragment>\nroughnessFactor=mix(mix(.62,.34,uW)+.12*nn(vL*vec3(4.,30.,4.)),.11,gz);')
+   .replace('#include <normal_fragment_maps>',`#include <normal_fragment_maps>
+{float a=atan(vL.z,vL.x);vec3 up=normalize((viewMatrix*vec4(0.,1.,0.,0.)).xyz);float w=vL.y*58.+a;float k=cos(w)*.10+cos(vL.y*173.+a*2.+nn(vL*4.)*3.)*.05;normal=normalize(normal+up*k*(1.-.72*gz)*(1.-vIn*.4)+(nn(vL*70.)-.5)*.05*(1.-gz));}`)};
+  this.mesh=new T.Mesh(this.g,this.m);this.mesh.castShadow=this.mesh.receiveShadow=true;this.mesh.frustumCulled=false}
+ set(f){this.h=f.h;for(let i=0;i<NP;i++)this.r[i]=f.r(i/(NP-1));this.build()}
+ build(){const pts=[[0.0001,0]];const N=NP,h=this.h;for(let i=0;i<N;i++)pts.push([this.r[i]*(i<3?.94+.02*i:1),i/(N-1)*h]);const top=this.r[N-1];pts.push([top-WALL*.5,h+WALL*.32]);for(let i=N-1;i>=0;i--){const y=i/(N-1)*h;pts.push([Math.max(.0001,(this.r[i]-WALL)*(y<.12?0:1)),Math.max(.12,y)])}pts.push([.0001,.12]);
+  this.u.uH.value=h;let k=0;const co=this._c||(this._c=Array.from({length:SEG+1},(_,j)=>[Math.cos(j/SEG*6.283185),Math.sin(j/SEG*6.283185)]));for(let i=0;i<this.rows;i++){const p=pts[i],a=pts[Math.max(0,i-1)],b=pts[Math.min(this.rows-1,i+1)];let nx=b[1]-a[1],ny=-(b[0]-a[0]);const l=Math.hypot(nx,ny)||1;nx/=l;ny/=l;for(let j=0;j<=SEG;j++){this.pos[k]=p[0]*co[j][0];this.nor[k++]=nx*co[j][0];this.pos[k]=p[1];this.nor[k++]=ny;this.pos[k]=p[0]*co[j][1];this.nor[k++]=nx*co[j][1]}}this.g.attributes.position.needsUpdate=this.g.attributes.normal.needsUpdate=true}
+}
+const pot=new Pot(),table=new T.Group();S.add(table);const spin=new T.Group();table.add(spin);spin.add(pot.mesh);
+// Scheibe mit Rillen und Schlickerspritzern
+{const g=new T.CylinderGeometry(1.72,1.72,.16,160),m=new T.MeshPhysicalMaterial({color:0x6b3a2a,roughness:.42,metalness:.15});m.onBeforeCompile=s=>{s.vertexShader=s.vertexShader.replace('#include <common>','#include <common>\nvarying vec3 vL;').replace('#include <begin_vertex>','#include <begin_vertex>\nvL=position;');s.fragmentShader=s.fragmentShader.replace('#include <common>','#include <common>\nvarying vec3 vL;float q(vec2 p){return fract(sin(dot(floor(p),vec2(12.98,78.2)))*43758.5);}').replace('#include <color_fragment>',`#include <color_fragment>
+{float r=length(vL.xz),a=atan(vL.z,vL.x);float ring=smoothstep(.035,.0,abs(fract(r*4.)-.5)-.44);float wet=smoothstep(1.55,.9,r+.12*sin(a*5.+r*6.)+.08*sin(a*11.));diffuseColor.rgb=mix(diffuseColor.rgb*(1.-.35*ring),vec3(.72,.52,.40)*(.8+.25*sin(r*90.+a)),wet*.8*step(.0,vL.y));}`)};const d=new T.Mesh(g,m);d.position.y=-.08;d.receiveShadow=true;spin.add(d);
+ const f=new T.Mesh(new T.CylinderGeometry(.42,.5,1.6,48),new T.MeshPhysicalMaterial({color:0x3a1a10,roughness:.5}));f.position.y=-.95;table.add(f);const pan=new T.Mesh(new T.LatheGeometry([[.5,-.52],[1.98,-.52],[2.08,-.44],[2.1,-.2],[2.15,-.18],[2.17,-.22],[2.15,-.48],[2.02,-.6],[.5,-.6]].map(a=>new T.Vector2(...a)),160),new T.MeshPhysicalMaterial({color:0xf6ddcc,roughness:.35,side:2}));pan.receiveShadow=pan.castShadow=true;table.add(pan)}
+let target=null,tH=0,glz=-1,cur='Vase',vel=1;
+const choose=(n,now)=>{cur=n;const f=FORMS[n];target=Float32Array.from({length:NP},(_,i)=>f.r(i/(NP-1)));tH=f.h;glz=-1;pot.u.uG.value=0;$$('#forms button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===n));$$('.gl').forEach(b=>b.setAttribute('aria-pressed',false));if(now){pot.set(f);target=null}};
+$('#forms').addEventListener('click',e=>{const b=e.target.closest('button');if(b){choose(b.dataset.f);say('Neuer Ton, neue Runde.')}});const say=s=>$('#say').textContent=s;
+$('#glazes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.g;glz=i;pot.u.uG.value=0;pot.u.uC.value.set(GL[i][1]);$$('.gl').forEach(x=>x.setAttribute('aria-pressed',x===b));say(`${GL[i][0]}. Das käme jetzt bei 1240 Grad in den Ofen.`)});
+let small=false,W=1,H=1;const cy=()=>small?1.15:1.35;
+// Regalbilder: gleiche Töpfe, einmal groß gerendert
+{const SH=[['Schale',3,'Schale Rost','62 €'],['Vase',0,'Vase Nacht','118 €'],['Krug',1,'Krug Bach','84 €'],['Vase',2,'Vase Heide','96 €']];const w=900,h=1215;R.setPixelRatio(1);R.setSize(w,h,false);R.setClearColor(0,0);table.children.forEach(c=>c.visible=c===spin);spin.children[1].visible=false;cam.aspect=w/h;cam.position.set(0,2.2,11);cam.lookAt(0,1.62,0);cam.updateProjectionMatrix();
+ const r=rng(5);SH.forEach(([f,g,n,p],i)=>{const F=FORMS[f],j=i===3?.72:1,b=1+(r()-.5)*.1;pot.set({h:F.h*j,r:t=>F.r(t)*(i===3?1.16-.2*t:b)});pot.u.uC.value.set(GL[g][1]);pot.u.uG.value=.55+r()*.25;spin.rotation.y=i*2;R.render(S,cam);const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(R.domElement,0,0);const li=document.createElement('li'),im=new Image();im.src=c.toDataURL('image/png');im.alt=n;li.append(im);$('#shelf').append(li);const d=document.createElement('div');d.innerHTML=`<b>${n}</b>${p}`;$('#names').append(d)});
+ table.children.forEach(c=>c.visible=true);spin.children[1].visible=true;pot.u.uG.value=0}
+choose('Vase',true);
+const place=()=>{small=W<=800;const d=small?18.5:14;cam.aspect=W/H;cam.fov=small?Math.max(24,24*Math.min(1.25,.62/(W/H))):24;cam.position.set(0,small?4.8:4.2,d);cam.lookAt(0,small?1.15:1.25,0);const vh=2*Math.tan(cam.fov*Math.PI/360)*d,vw=vh*cam.aspect;cam.setViewOffset(W,H,small?0:W*.005,small?H*.1:H*.05,W,H);cam.updateProjectionMatrix()};
+onSize($('#gl'),(w,h,q)=>{W=w;H=h;R.setPixelRatio(q);R.setSize(w,h,false);place()});
+// Formen: Zeiger auf die Ebene durch die Achse projizieren
+const cv=$('#gl'),ray=new T.Raycaster(),pl=new T.Plane(),v=new T.Vector3(),hit=new T.Vector3();let grab=null;
+const at=e=>{const b=cv.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-b.left)/b.width*2-1,y:1-(e.clientY-b.top)/b.height*2},cam);cam.getWorldDirection(v);v.y=0;pl.setFromNormalAndCoplanarPoint(v.normalize(),new T.Vector3());return ray.ray.intersectPlane(pl,hit)?{x:hit.x,y:hit.y}:null};
+cv.addEventListener('pointerdown',e=>{const p=at(e);if(!p||p.y<-.3||p.y>pot.h+.6)return;const y=cl(p.y/pot.h),rr=pot.r[Math.round(y*(NP-1))];if(Math.abs(p.x)>rr+1.1)return;cv.setPointerCapture(e.pointerId);grab={y,x:p.x,s:Math.sign(p.x)||1,r0:rr,to:rr,x0:p.x};target=null;if(glz>=0){glz=-1;pot.u.uG.value=0;$$('.gl').forEach(b=>b.setAttribute('aria-pressed',false))}});
+cv.addEventListener('pointermove',e=>{if(!grab)return;const p=at(e);if(!p)return;grab.y=damp(grab.y,cl(p.y/pot.h),6,.05);grab.to=cl(grab.r0+(p.x-grab.x0)*grab.s,.2,1.72);});
+['pointerup','pointercancel'].forEach(n=>cv.addEventListener(n,()=>{if(grab)say('Schön. Jetzt noch Glasur?');grab=null}));
+if(calm)vel=.15;
+loop((t,dt)=>{if(!near(cv,0))return;
+ if(target){let d=0;for(let i=0;i<NP;i++){const n=damp(pot.r[i],target[i],5.5,dt);d+=Math.abs(n-target[i]);pot.r[i]=n}pot.h=damp(pot.h,tH,5.5,dt);pot.build();if(d<.02)target=null}
+ if(grab){const c=grab.y*(NP-1),sg=NP*.105,now=pot.r[Math.round(c)],k=(grab.to-now)*(1-Math.exp(-9*dt));let v0=0,v1=0;for(let i=0;i<NP;i++){v0+=pot.r[i];const w=Math.exp(-Math.pow((i-c)/sg,2)*.5);pot.r[i]=cl(pot.r[i]+k*w,.17,1.75)}
+  // leicht glätten; enger wird höher
+  for(let i=1;i<NP-1;i++)pot.r[i]+=((pot.r[i-1]+pot.r[i+1])/2-pot.r[i])*.25;for(let i=0;i<NP;i++)v1+=pot.r[i];pot.h=cl(pot.h*Math.pow(v0/v1,.8),1,3.5);pot.build()}
+ if(glz>=0)pot.u.uG.value=damp(pot.u.uG.value,.74,1.5,dt);pot.u.uW.value=glz>=0?0:1;
+ spin.rotation.y-=dt*vel*(glz>=0?1.1:5.2);pot.mesh.position.x=calm?0:Math.sin(t*5.2)*.006;R.render(S,cam)});
+}
+</script></body></html>

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Facette Goldschmiede</title>
+<meta name="claude:search" content="Showcase website by ORYX Studio for a fictional goldsmith. A ray traced gemstone with fire and dispersion sits in a 3D ring that visitors turn by dragging. Scrolling pulls back from the stone, then moves inside the band where typed words appear as an engraving. Stone, cut and metal are switchable.">
+<meta name="description" content="Fiktive Goldschmiede, Website-Konzept von ORYX Studio."><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Imbue;src:url(imbue.woff2);font-weight:100 900;font-display:block}@font-face{font-family:HG;src:url(hanken-grotesk.woff2);font-weight:100 900;font-display:swap}
+:root{--bg:#cfc8e4;--fg:#22123a;--m:max(20px,4.5vw);--out:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box;min-width:0;margin:0}body{color:var(--fg);font:500 18px/1.55 HG,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased;transition:color .9s}
+#bg{position:fixed;inset:0;background:var(--bg);z-index:-2;transition:background 1.1s}#gl{position:fixed;inset:0;width:100%;height:100lvh;z-index:-1}
+h1,h2{font-family:Imbue,Didot,serif;font-weight:350;line-height:.82;letter-spacing:-.03em;text-wrap:balance}a{color:inherit}:focus-visible{outline:2px solid currentColor;outline-offset:5px}
+header{position:absolute;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px var(--m)}header a{text-decoration:none;padding:10px 0;font-weight:600}header>a{font:400 38px/1 Imbue,serif;letter-spacing:-.02em}nav{display:flex;gap:26px}
+#stein,#ring,#gravur{position:relative;touch-action:pan-y;cursor:grab}#stein{height:100svh;min-height:600px}#ring{height:170svh}#gravur{height:170svh}#gravur{cursor:auto}.st{position:sticky;top:0;height:100svh;pointer-events:none}.st>*{pointer-events:auto}
+h1{position:absolute;left:var(--m);bottom:clamp(26px,5svh,60px);font-size:clamp(84px,14.5vw,330px);max-width:4.2em;pointer-events:none}
+#hint{position:absolute;left:var(--m);top:clamp(96px,15svh,150px);max-width:14em;pointer-events:none}
+#opt{position:absolute;left:var(--m);top:50%;transform:translateY(-50%);width:min(480px,38vw)}#opt h2{font-size:clamp(60px,7vw,150px);margin-bottom:30px}
+fieldset{border:0;padding:0;margin:0 0 20px}legend{font-weight:700;padding:0 0 9px}.r{display:flex;flex-wrap:wrap;gap:8px}
+button{font:650 17px/1 HG,sans-serif;color:inherit;background:none;border:1.5px solid currentColor;border-radius:4px;min-height:48px;padding:0 16px;cursor:pointer;transition:background .3s,color .3s,transform .5s var(--out)}button:hover,button[aria-pressed=true]{background:var(--fg);color:var(--bg)}button:active{transform:scale(.96);transition-duration:.08s}
+#grav{position:absolute;left:var(--m);right:var(--m);bottom:clamp(40px,8svh,90px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 60px;align-items:end}#grav h2{font-size:clamp(64px,8.6vw,200px)}label{display:block;font-weight:700;margin-bottom:8px}
+input,select{font:400 clamp(32px,3vw,56px)/1.1 Imbue,serif;color:inherit;background:none;border:0;border-bottom:2px solid currentColor;border-radius:0;width:100%;height:64px;padding:0;outline-offset:8px}select{font:600 19px HG,sans-serif;background:#fff;color:#22123a;padding:0 14px;height:56px;border:0;border-radius:4px;margin-bottom:18px}
+#werk{position:relative;background:var(--fg);color:var(--bg);transition:background 1.1s,color 1.1s;padding:clamp(80px,10vw,190px) var(--m);display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:50px clamp(30px,6vw,120px)}#werk h2{font-size:clamp(68px,10vw,240px)}#sum{font-size:clamp(20px,1.6vw,28px);line-height:1.5;margin:28px 0 0;max-width:22em}#werk button{background:var(--bg);color:var(--fg);border-color:var(--bg);min-height:58px;padding:0 26px}#ok{margin-top:16px;min-height:1.5em;font-weight:600}
+footer{position:relative;background:var(--fg);color:var(--bg);transition:background 1.1s,color 1.1s;border-top:1px solid;padding:30px var(--m) 42px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:16px}
+@media(max-width:800px){nav a:first-child{display:none}#hint{display:none}h1{font-size:25vw}#opt{left:20px;right:20px;top:auto;bottom:20px;transform:none;width:auto}#opt{top:78px!important;bottom:20px!important;display:flex;flex-direction:column;justify-content:flex-end}#opt h2{position:absolute;top:0;font-size:13.5vw;margin:0;left:0}fieldset{margin-bottom:12px}legend{padding-bottom:6px}.r{gap:6px}#opt button{padding:0 12px;min-height:44px;font-size:16px}#grav,#werk{grid-template-columns:minmax(0,1fr)}#grav h2{font-size:18vw}}
+</style></head><body><div id="bg"></div><canvas id="gl" role="img" aria-label="Ring mit geschliffenem Stein, lässt sich durch Ziehen drehen"></canvas>
+<header><a href="#stein">Facette</a><nav><a href="#ring">Ring</a><a href="#gravur">Gravur</a><a href="#werk">Werkstatt</a></nav></header>
+<main><section id="stein"><h1>Dreh ihn ins Licht</h1><p id="hint">Zieh am Stein. Jede Farbe, die du siehst, ist gerade berechnet.</p></section>
+<section id="ring"><div class="st"><div id="opt"><h2>Dein Ring</h2><fieldset><legend>Stein</legend><div class="r" id="s"></div></fieldset><fieldset><legend>Schliff</legend><div class="r" id="c"></div></fieldset><fieldset><legend>Metall</legend><div class="r" id="me"></div></fieldset></div></div></section>
+<section id="gravur"><div class="st"><div id="grav"><h2>Und innen etwas Eigenes</h2><div><label for="tx">Deine Gravur</label><input id="tx" maxlength="22" value="für immer, Lina" autocomplete="off" spellcheck="false"></div></div></div></section>
+<section id="werk"><div><h2>Komm in die Werkstatt</h2><p id="sum"></p></div><form id="f"><label for="wt">Wann passt es dir?</label><select id="wt"></select><button>Termin vormerken</button><p id="ok" role="status"></p></form></section></main>
+<footer><p>Facette ist eine erfundene Goldschmiede. Idee, Design, 3D und Code: <a href="https://oryxstudio.de">ORYX Studio</a>, Rostock.</p><p>Arbeitsprobe, Dezember 2026</p></footer>
+<script src="../lib/lenis.min.js"></script>
+<script type="module">
+import*as T from '../lib/three.module.min.js';import{$,$$,calm,lerp,cl,ss,damp,onSize,near,loop,studio}from '../lib/kit.js';
+const ST={Diamant:['#cfc8e4','#22123a',[.0,.0,.0],2.42,.055],Saphir:['#16266f','#e3e8ff',[1.5,.95,.10],1.77,.035],Smaragd:['#0c4a3a','#d8f5e4',[1.6,.16,.85],1.58,.03],Rubin:['#650c22','#ffdfe2',[.10,1.75,1.25],1.77,.035],Citrin:['#b56a07','#fff3d6',[.03,.42,1.7],1.56,.03]};
+const DE=Math.PI/180;
+// Schliffe als Ebenen: Normale und Abstand
+const pl=(az,el,d)=>[Math.cos(az)*Math.cos(el),Math.sin(el),Math.sin(az)*Math.cos(el),d];
+const CUT={Brillant(){const o=[[0,1,0,.33]];for(let i=0;i<8;i++){const a=i*45*DE,b=a+22.5*DE;o.push(pl(a,90*DE-34*DE,Math.cos(34*DE)*.03+Math.sin(34*DE)*1.0));o.push(pl(b,90*DE-21*DE,Math.cos(21*DE)*.33+Math.sin(21*DE)*.605));for(const q of[-11.25,11.25])o.push(pl(b+q*DE,90*DE-41*DE,Math.cos(41*DE)*.03+Math.sin(41*DE)*.995));o.push(pl(a,-(90-40.8)*DE,Math.sin(40.8*DE)*.985+Math.cos(40.8*DE)*.02));for(const q of[-11.25,11.25])o.push(pl(b+q*DE,-(90-42.2)*DE,Math.sin(42.2*DE)*.995+Math.cos(42.2*DE)*.02))}for(let i=0;i<16;i++)o.push(pl((i*22.5+11.25)*DE,0,.992));return o},
+Smaragd(){const o=[[0,1,0,.3]];const S=[[0,1.08],[180,1.08],[90,.78],[270,.78],[45,1.1],[135,1.1],[225,1.1],[315,1.1]];for(const[a,r]of S){o.push(pl(a*DE,0,r));for(const[el,y,q]of[[44,.02,1],[56,.14,.885],[66,.23,.76]]){o.push(pl(a*DE,el*DE,Math.sin(el*DE)*y+Math.cos(el*DE)*r*q))}for(const[el,y,q]of[[-34,-.03,1],[-44,-.3,.80],[-54,-.52,.52]])o.push(pl(a*DE,el*DE,Math.sin(el*DE)*y+Math.cos(el*DE)*r*q))}return o},
+Kissen(){const o=[[0,1,0,.32]];for(let i=0;i<8;i++){const a=i*45*DE,r=i%2?1.07:.96;o.push(pl(a,0,r));o.push(pl(a,52*DE,Math.sin(52*DE)*.03+Math.cos(52*DE)*r));o.push(pl(a+22.5*DE,0,1.045));o.push(pl(a+22.5*DE,47*DE,Math.cos(47*DE)*1.045+.02));o.push(pl(a+22.5*DE,68*DE,Math.sin(68*DE)*.32+Math.cos(68*DE)*.66));o.push(pl(a,-49*DE,Math.cos(49*DE)*r+.015));o.push(pl(a+22.5*DE,-46*DE,Math.cos(46*DE)*1.045+.015))}return o}};
+const MET={Gelbgold:0xf3c264,Rotgold:0xe59a78,Platin:0xdfe2e6};
+let sel={s:'Diamant',c:'Brillant',m:'Gelbgold'};
+const btn=(id,keys,k,f)=>{$(id).innerHTML=keys.map(n=>`<button type="button" aria-pressed="${n===sel[k]}">${n}</button>`).join('');$(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sel[k]=b.textContent;$$(id+' button').forEach(x=>x.setAttribute('aria-pressed',x===b));f?.();sum()})};
+const theme=()=>{const r=document.documentElement.style;r.setProperty('--bg',ST[sel.s][0]);r.setProperty('--fg',ST[sel.s][1])};
+const sum=()=>$('#sum').textContent=`Mitgebracht hast du schon einen Entwurf: ${sel.s} im ${sel.c==='Brillant'?'Brillantschliff':sel.c==='Smaragd'?'Smaragdschliff':'Kissenschliff'}, gefasst in ${sel.m}${$('#tx').value.trim()?`, innen „${$('#tx').value.trim()}“`:''}.`;
+let chS=()=>{},chC=()=>{},chM=()=>{};btn('#s',Object.keys(ST),'s',()=>{theme();chS()});btn('#c',Object.keys(CUT),'c',()=>chC());btn('#me',Object.keys(MET),'m',()=>chM());theme();sum();
+{const o=[],D=new Date(2026,11,28);while(o.length<7){const k=D.getDate()+'.'+D.getMonth();if(D.getDay()&&!['31.11','1.0'].includes(k))for(const h of['11','16'])o.push(`<option>${D.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'})}, ${h} Uhr</option>`);D.setDate(D.getDate()+1)}$('#wt').innerHTML=o.join('')}
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`Vorgemerkt: ${$('#wt').value}. In der echten Website käme jetzt die Bestätigung.`});
+let R;try{R=new T.WebGLRenderer({canvas:$('#gl'),antialias:true,alpha:true,powerPreference:'high-performance'})}catch{$('#gl').remove()}
+if(R){R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;const S=new T.Scene(),cam=new T.PerspectiveCamera(26,1,.05,60);
+S.environment=studio(T,R,0x9a8f96,[[5,2.2,-4,5,3,9],[1.2,6,6,1,2,7],[4,.8,1,-6,3,5],[3,3,2,3,-7,3],[7,7,0,8,0,2.2]]);
+const MAX=76,U={P:{value:Array.from({length:MAX},()=>new T.Vector4())},N:{value:0},A:{value:new T.Vector3()},I:{value:2.42},D:{value:.055},BG:{value:new T.Color()},uT:{value:0}};
+const V=`varying vec3 o,d;varying vec3 wp;varying mat3 M3;uniform vec3 camL;
+void main(){mat4 W=modelMatrix;
+#ifdef USE_INSTANCING
+W=modelMatrix*instanceMatrix;
+#endif
+mat4 Wi=inverse(W);o=(Wi*vec4(cameraPosition,1.)).xyz;d=position-o;wp=position;float s=length(W[0].xyz);M3=mat3(W)/s;gl_Position=projectionMatrix*viewMatrix*W*vec4(position,1.);}`;
+const F=B=>`#define MAX ${MAX}
+uniform vec4 P[MAX];uniform int N;uniform vec3 A,BG;uniform float I,D,uT;varying vec3 o,d;varying vec3 wp;varying mat3 M3;
+float box(vec3 r,vec3 c,vec2 s,float k){vec3 z=normalize(c),x=normalize(cross(vec3(0.,1.,.01),z)),y=cross(z,x);float h=dot(r,z);if(h<=0.)return 0.;vec2 q=abs(vec2(dot(r,x),dot(r,y))/h)-s;return k*smoothstep(.05,-.05,max(q.x,q.y));}
+vec3 env(vec3 r){r=normalize(M3*r);float y=r.y*.5+.5;vec3 c=mix(BG*.16,BG*1.15+.12,smoothstep(.12,.95,y));float w=box(r,vec3(-4.,5.,3.),vec2(.42,.22),7.)+box(r,vec3(5.,3.,2.),vec2(.10,.55),6.)+box(r,vec3(0.,6.,-3.),vec2(.7,.10),6.)+box(r,vec3(-5.,-1.,-3.),vec2(.12,.5),3.)+box(r,vec3(1.,-2.,6.),vec2(.5,.08),2.4)+box(r,vec3(2.,5.,6.),vec2(.10,.10),16.)+box(r,vec3(-2.,2.,-6.),vec2(.2,.2),5.);c+=w;c*=1.-.92*box(r,vec3(0.,1.2,7.),vec2(.5,.5),1.);return c;}
+float hit(vec3 p,vec3 v,out vec3 n){float t=1e5;n=vec3(0,1,0);for(int i=0;i<MAX;i++){if(i>=N)break;float q=dot(P[i].xyz,v);if(q>1e-5){float k=(P[i].w-dot(P[i].xyz,p))/q;if(k<t){t=k;n=P[i].xyz;}}}return max(t,0.);}
+float fres(float c,float e){float f0=pow((1.-e)/(1.+e),2.);return f0+(1.-f0)*pow(1.-c,5.);}
+void main(){vec3 v=normalize(d);vec3 n=normalize(cross(dFdx(wp),dFdy(wp)));if(dot(n,v)>0.)n=-n;
+ // Facettennormale sauber aus der Ebenenliste
+ float b=1e5;vec3 nn=n;for(int i=0;i<MAX;i++){if(i>=N)break;float q=abs(dot(P[i].xyz,wp)-P[i].w);if(q<b){b=q;nn=P[i].xyz;}}n=nn;
+ float c=max(dot(-v,n),0.),f=fres(c,I);vec3 col=env(reflect(v,n))*f;vec3 r=refract(v,n,1./I),p=wp;vec3 th=vec3(1.-f);float len=0.;
+ for(int i=0;i<${B};i++){vec3 m;float t=hit(p,r,m);p+=r*t;len+=t;vec3 ab=exp(-A*len);float ci=dot(r,m);vec3 oR=refract(r,-m,I-D),oG=refract(r,-m,I),oB=refract(r,-m,I+D);vec3 T3=vec3(0.),e=vec3(0.);
+  if(dot(oR,oR)>0.){T3.r=1.-fres(dot(oR,m),I);e.r=env(oR).r;}if(dot(oG,oG)>0.){T3.g=1.-fres(dot(oG,m),I);e.g=env(oG).g;}if(dot(oB,oB)>0.){T3.b=1.-fres(dot(oB,m),I);e.b=env(oB).b;}
+  col+=th*T3*e*ab;th*=1.-T3;r=reflect(r,m);if(max(th.r,max(th.g,th.b))<.02)break;}
+ col+=th*exp(-A*len)*(BG*.5+.08);gl_FragColor=vec4(col,1.);
+#include <tonemapping_fragment>
+#include <colorspace_fragment>
+}`;
+const gm=new T.ShaderMaterial({uniforms:U,vertexShader:V,fragmentShader:F(7)}),gs=new T.ShaderMaterial({uniforms:{...U,P:{value:Array.from({length:MAX},()=>new T.Vector4())},N:{value:0}},vertexShader:V,fragmentShader:F(4)});
+// Netz aus den Ebenen schneiden
+const solid=P=>{const F2=P.map(()=>[]),n=P.length,v=[];for(let a=0;a<n;a++)for(let b=a+1;b<n;b++)for(let c=b+1;c<n;c++){const[A,B,C]=[P[a],P[b],P[c]];const bx=B[1]*C[2]-B[2]*C[1],by=B[2]*C[0]-B[0]*C[2],bz=B[0]*C[1]-B[1]*C[0],det=A[0]*bx+A[1]*by+A[2]*bz;if(Math.abs(det)<1e-6)continue;const cx=C[1]*A[2]-C[2]*A[1],cy=C[2]*A[0]-C[0]*A[2],cz=C[0]*A[1]-C[1]*A[0],ax=A[1]*B[2]-A[2]*B[1],ay=A[2]*B[0]-A[0]*B[2],az=A[0]*B[1]-A[1]*B[0];const x=(A[3]*bx+B[3]*cx+C[3]*ax)/det,y=(A[3]*by+B[3]*cy+C[3]*ay)/det,z=(A[3]*bz+B[3]*cz+C[3]*az)/det;let ok=true;for(const q of P)if(q[0]*x+q[1]*y+q[2]*z>q[3]+1e-4){ok=false;break}if(ok)for(const i of[a,b,c])F2[i].push([x,y,z])}
+ const pos=[];P.forEach((p,i)=>{const f=[];F2[i].forEach(q=>f.some(w=>Math.hypot(w[0]-q[0],w[1]-q[1],w[2]-q[2])<1e-3)||f.push(q));if(f.length<3)return;const c=[0,1,2].map(k=>f.reduce((s,q)=>s+q[k],0)/f.length),N=new T.Vector3(p[0],p[1],p[2]),X=new T.Vector3(f[0][0]-c[0],f[0][1]-c[1],f[0][2]-c[2]).normalize(),Y=new T.Vector3().crossVectors(N,X);const an=q=>{const w=new T.Vector3(q[0]-c[0],q[1]-c[1],q[2]-c[2]);return Math.atan2(w.dot(Y),w.dot(X))};f.sort((q,w)=>an(q)-an(w));for(let k=1;k<f.length-1;k++)pos.push(...f[0],...f[k],...f[k+1])});const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(pos,3));return g};
+const cache={},cutG=n=>cache[n]||(cache[n]=(()=>{const P=CUT[n]();return{P,g:solid(P)}})()),load=(u,P)=>{P.forEach((p,i)=>u.P.value[i].set(...p));u.N.value=P.length};
+const obj=new T.Group();S.add(obj);const gem=new T.Mesh(cutG('Brillant').g,gm);load(U,cutG('Brillant').P);gem.position.y=2.46;obj.add(gem);
+const gold=new T.MeshPhysicalMaterial({color:MET.Gelbgold,metalness:1,roughness:.13,envMapIntensity:1.2}),goldIn=gold.clone();
+// Schiene: Radius 1.55 innen, bombiert außen, oben schmaler
+{const seg=360,PR=[[-1,0],[-.97,.06],[-.75,.135],[-.4,.18],[0,.195],[.4,.18],[.75,.135],[.97,.06],[1,0]],prof=new T.SplineCurve(PR.map(p=>new T.Vector2(...p))).getPoints(40);const P=[],I=[],m=prof.length;for(let j=0;j<=seg;j++){const a=j/seg*Math.PI*2,top=Math.pow(Math.max(0,Math.sin(a)),6),w=lerp(.3,.2,top),th=1-.1*top;prof.forEach(q=>{const r=1.5+.05+q.y*th;P.push(Math.cos(a)*r,Math.sin(a)*r,q.x*w)})}for(let j=0;j<seg;j++)for(let i=0;i<m-1;i++){const a=j*m+i,b=a+m;I.push(a,b,a+1,b,b+1,a+1)}const g=new T.BufferGeometry();g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setIndex(I);g.computeVertexNormals();gold.side=2;obj.add(new T.Mesh(g,gold));
+ // Innenfläche mit eigener Abwicklung für die Gravur
+ const P2=[],N2=[],UV=[],I2=[];for(let j=0;j<=seg;j++){const a=j/seg*Math.PI*2,w=lerp(.3,.2,Math.pow(Math.max(0,Math.sin(a)),6));for(let i=0;i<=8;i++){const z=(i/8*2-1);P2.push(Math.cos(a)*(1.55-.045*(1-z*z)),Math.sin(a)*(1.55-.045*(1-z*z)),z*w);const n=new T.Vector3(-Math.cos(a),-Math.sin(a),z*.35).normalize();N2.push(n.x,n.y,n.z);UV.push(((a/Math.PI/2)+.75)%1.0000001,1-i/8)}}for(let j=0;j<seg;j++)for(let i=0;i<8;i++){const a=j*9+i,b=a+9;I2.push(a,a+1,b,b,a+1,b+1)}const h=new T.BufferGeometry();h.setAttribute('position',new T.Float32BufferAttribute(P2,3));h.setAttribute('normal',new T.Float32BufferAttribute(N2,3));
+ // UV: Mitte der Gravur liegt unten im Ring
+ const uv=[];for(let j=0;j<=seg;j++){const a=j/seg*Math.PI*2;for(let i=0;i<=8;i++){let q=(a-Math.PI*1.5)/(Math.PI*2);if(q<-.5)q+=1;uv.push(q*1+.5,1-i/8)}}h.setAttribute('uv',new T.Float32BufferAttribute(uv,2));h.setIndex(I2.filter((_,k)=>true));obj.add(new T.Mesh(h,goldIn));goldIn.side=2}
+const ec=document.createElement('canvas');ec.width=8192;ec.height=512;if(R.capabilities.maxTextureSize<8192)ec.width=4096;const et=new T.CanvasTexture(ec),bt=new T.CanvasTexture(ec);et.colorSpace=T.SRGBColorSpace;et.anisotropy=bt.anisotropy=R.capabilities.getMaxAnisotropy();goldIn.map=et;goldIn.bumpMap=bt;goldIn.bumpScale=2.5;goldIn.roughness=.2;
+const engrave=()=>{const x=ec.getContext('2d'),W=ec.width,H=512;x.fillStyle='#fff';x.fillRect(0,0,W,H);const t=$('#tx').value;x.save();x.translate(W/2,H*.5);let px=330*W/8192;x.font=`400 ${px}px Imbue`;x.scale(1,8192/W);const w=x.measureText(t).width;if(w>W*.34){px*=W*.34/w;x.font=`400 ${px}px Imbue`}x.textAlign='center';x.textBaseline='middle';x.lineJoin='round';x.strokeStyle='#948d85';x.lineWidth=px*.03;x.fillStyle='#5c5650';x.strokeText(t,0,0);x.fillText(t,0,px*.0);x.restore();
+ x.font=`600 ${70*W/8192}px HG`;x.fillStyle='#8a6a4a';x.fillText('750   Facette',W*.72,H*.56);et.needsUpdate=bt.needsUpdate=true};
+document.fonts.load('400 100px Imbue').then(engrave);$('#tx').addEventListener('input',()=>{engrave();sum()});
+// Fassung: Krappen und Galerie, passend zum Schliff
+const set=new T.Group();obj.add(set);const tube=(pts,r,seg=40,closed=false)=>new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p=>new T.Vector3(...p)),closed),seg,r,18,closed),gold);
+const claws=c=>{set.clear();const E=c==='Smaragd',A=E?[[.93,.6],[-.93,.6],[-.93,-.6],[.93,-.6]]:c==='Kissen'?[45,135,225,315].map(a=>[Math.cos(a*DE)*1.05,Math.sin(a*DE)*1.05]):[30,90,150,210,270,330].map(a=>[Math.cos(a*DE)*1.0,Math.sin(a*DE)*1.0]);A.forEach(([x,z])=>{const l=Math.hypot(x,z),ux=x/l,uz=z/l,q=(k,y)=>[x+ux*k,2.46+y,z+uz*k],pt=[[x*.2,1.64,z*.17],[x*.52,1.92,z*.52],q(-.02,-.26),q(.065,-.02),q(.04,.1),q(-.07,.165)];set.add(tube(pt,.062,60));const s=new T.Mesh(new T.SphereGeometry(.064,24,18),gold);s.position.set(...pt[5]);set.add(s)});
+ for(const[y,k]of[[1.9,.49],[2.17,.76]]){const pts=[];for(let i=0;i<48;i++){const a=i/48*Math.PI*2;let x=Math.cos(a),z=Math.sin(a);if(E){const u=Math.pow(Math.pow(Math.abs(x/1.05),4)+Math.pow(Math.abs(z/.76),4),-.25);x*=u;z*=u}pts.push([x*k,y,z*k])}set.add(tube(pts,.036,160,true))}};claws('Brillant');
+// Kleine Steine auf den Schultern
+{const g=cutG('Brillant');load(gs.uniforms,g.P);const n=11,im=new T.InstancedMesh(g.g,gs,n*2),d=new T.Object3D();gs.uniforms.A={value:new T.Vector3()};gs.uniforms.I={value:2.42};gs.uniforms.D={value:.055};for(let i=0;i<n*2;i++){const s=i<n?1:-1,k=i%n,a=Math.PI/2+s*(.36+k*.098);d.position.set(Math.cos(a)*1.735,Math.sin(a)*1.735,0);d.rotation.set(0,0,a-Math.PI/2);const q=.082;d.scale.set(q,q,q);d.updateMatrix();im.setMatrixAt(i,d.matrix);for(const z of[-1,1]){const b=new T.Mesh(new T.SphereGeometry(.018,12,10),gold),e=a+s*.049;b.position.set(Math.cos(e)*1.745,Math.sin(e)*1.745,z*.062);obj.add(b)}}im.frustumCulled=false;obj.add(im)}
+let sw=1,want='Brillant',cur='Brillant';const tgt={A:new T.Vector3(),BG:new T.Color(),I:2.42,D:.055,m:new T.Color(MET.Gelbgold)};chS=()=>{const s=ST[sel.s];tgt.A.set(...s[2]);tgt.BG.set(s[0]);tgt.I=s[3]<1.7?1.72:s[3]<2?1.9:s[3];tgt.D=s[4]};chC=()=>{want=sel.c;sw=0};chM=()=>tgt.m.set(MET[sel.m]);chS();U.BG.value.copy(tgt.BG);
+let W=1,H=1,mob=false;onSize($('#gl'),(w,h,q)=>{W=w;H=h;mob=w<=800;R.setPixelRatio(q);R.setSize(w,h,false)});
+let ry=.5,vy=0,drag=null,rx=0;const move=e=>{if(drag===null)return;const dx=e.clientX-drag;drag=e.clientX;vy=dx*.35;ry+=dx*.006};for(const q of['#stein','#ring'])$(q).addEventListener('pointerdown',e=>{if(e.target.closest('button'))return;drag=e.clientX});addEventListener('pointermove',move);['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>drag=null));
+const el1=$('#stein'),el2=$('#ring'),el3=$('#gravur'),pg=(e,a,b)=>{const y=e.getBoundingClientRect().top/innerHeight;return ss(a,b,y)};
+// Kamerastationen: Position, Ziel, seitlicher Versatz
+const K=()=>mob?[[[0,5.6,6.6],[0,1.95,0],0,-.02],[[0,6,22],[0,.55,0],0,.145],[[0,2.4,7.4],[0,-1.45,-.02],0,.14]]:[[[0,5.35,5.1],[0,2.25,0],.15,.02],[[0,3.3,9.9],[0,.62,0],.2,0],[[0,1.15,3.1],[0,-1.42,0],0,.17]];const L3=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
+loop((t,dt)=>{if($('#werk').getBoundingClientRect().top<0)return;const a=1-pg(el2,.02,.95),b=1-pg(el3,.02,.98),k=K();let c=[0,1,2,3].map(i=>i<2?L3(L3(k[0][i],k[1][i],a),k[2][i],b):lerp(lerp(k[0][i],k[1][i],a),k[2][i],b));
+ cam.fov=26;cam.aspect=W/H;const f=mob?cl(.5/(W/H),.9,1.3):1;cam.position.set(c[0][0],c[0][1],c[0][2]*(b>.5?1:f));cam.lookAt(...c[1]);cam.setViewOffset(W,H,-W*c[2],H*c[3],W,H);cam.updateProjectionMatrix();
+ if(drag===null){vy=damp(vy,calm?0:.22,1.6,dt);ry+=vy*dt}rx=damp(rx,calm?0:Math.sin(t*.5)*.05,2,dt);const near0=Math.round(ry/Math.PI/2)*Math.PI*2;obj.rotation.y=lerp(ry,near0+Math.sin(t*.4)*.12,b);obj.rotation.x=rx*(1-b);
+ sw=Math.min(1,sw+dt*1.7);if(sw>.5&&cur!==want){cur=want;const g=cutG(cur);gem.geometry=g.g;load(U,g.P);claws(cur)}const s=cur===want&&sw>=1?1:Math.abs(sw-.5)*2;gem.scale.setScalar(Math.max(.02,s*s*(3-2*s)));gem.rotation.y=(1-s)*2.4*(sw<.5?1:-1);
+ U.A.value.lerp(tgt.A,1-Math.exp(-4*dt));U.BG.value.lerp(tgt.BG,1-Math.exp(-4*dt));U.I.value=damp(U.I.value,tgt.I,4,dt);U.D.value=damp(U.D.value,tgt.D,4,dt);gold.color.lerp(tgt.m,1-Math.exp(-4*dt));goldIn.color.copy(gold.color);R.render(S,cam)});
+}
+</script></body></html>
