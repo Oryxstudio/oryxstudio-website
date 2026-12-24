@@ -23,8 +23,9 @@ add({
 });
 
 const base = new URL('..', document.currentScript.src).href, page = location.pathname.split('/').pop() || 'index.html';
-/* Bereich für angenommene Fotografen: Dateiname eintragen, sobald die Seite da ist. Leer = kein Eintrag im Menü */
-const LOGIN = '';
+/* Bereich für angenommene Fotografen. Auf oryxstudio.de bleibt der Eintrag aus, bis die Datenbank dahinter getestet ist;
+   danach nur noch: const LOGIN = 'fotografen-bereich.html'; */
+const LOGIN = /(^|\.)oryxstudio\.de$/.test(location.hostname) ? '' : 'fotografen-bereich.html';
 const build = () => { const home = page === 'index.html' ? '#top' : 'index.html';
 const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
 const LINKS = [['leistungen.html', 'navServices', 'Leistungen'], ['projekte.html', 'navWork', 'Projekte'], ['shootings.html', 'navShoots', 'Shootings'], ['preise.html', 'navPrices', 'Preise']];
