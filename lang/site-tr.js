@@ -1,0 +1,25 @@
+/* erzeugt von tools/build.py */
+ORYX.add({
+"tr": {
+"navWork": "Projeler",
+"navServices": "Hizmetler",
+"navShoots": "Çekimler",
+"navPrices": "Fiyatlar",
+"navTools": "Ücretsiz araçlar",
+"navCta": "Teklif isteyin",
+"navFree": "Ücretsiz çekim",
+"navLogin": "Giriş",
+"navLoginL": "Fotoğrafçı girişi",
+"skip": "İçeriğe geç",
+"footAbout": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Merkezimiz Almanya’nın Rostock kentinde, tüm Avrupa için çalışıyoruz.",
+"footPages": "Sayfalar",
+"footContact": "İletişim",
+"footLegal": "Yasal",
+"imprint": "Künye",
+"privacy": "Gizlilik",
+"a_menu": "Menü",
+"a_lang": "Dil",
+"a_nav": "Ana menü",
+"a_home": "ORYX, ana sayfa"
+}
+});

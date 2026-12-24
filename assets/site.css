@@ -4,6 +4,9 @@
 @font-face{font-family:"Alexandria";src:url("fonts/alexandria-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
 @font-face{font-family:"Alexandria";src:url("fonts/alexandria-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF}
 
+@font-face{font-family:"El Messiri";src:url("fonts/el-messiri-latin-ext-wght-normal.woff2") format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
+@font-face{font-family:"Alexandria";src:url("fonts/alexandria-latin-ext-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+1E00-1EFF,U+20A0-20AB,U+20AD-20CF}
+
 :root{
   --night:#1C2313;--green:#354024;--moss:#4A5733;--sage:#A9B08A;
   --gold:#CFAC7F;--bronze:#765628;--sand:#F0DFC1;--milk:#FBF5E9;--madder:#7D2F22;
@@ -28,6 +31,8 @@ button,input,textarea{font:inherit;color:inherit}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
 .on-light :focus-visible,.on-light:focus-visible{outline-color:var(--bronze)}
 [hidden]{display:none!important}
+/* Rechtstexte: Deutsch gilt, alle anderen Sprachen sehen die englische Fassung */
+html:not([lang=de]) [data-only=de],html[lang=de] [data-only=en]{display:none}
 .wrap{max-width:var(--max);margin-inline:auto;padding-inline:var(--gut)}
 .lead{font-size:clamp(1.05rem,1.25vw,1.2rem);line-height:1.55;font-weight:300}
 .skip{position:fixed;inset-inline-start:12px;top:-80px;z-index:99;background:var(--sand);color:var(--night);padding:12px 18px}

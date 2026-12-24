@@ -1,0 +1,2932 @@
+{
+ "site": {
+  "navWork": {
+   "en": "Projects",
+   "de": "Projekte",
+   "fr": "Projets",
+   "es": "Proyectos",
+   "it": "Progetti",
+   "tr": "Projeler"
+  },
+  "navServices": {
+   "en": "Services",
+   "de": "Leistungen",
+   "fr": "Services",
+   "es": "Servicios",
+   "it": "Servizi",
+   "tr": "Hizmetler"
+  },
+  "navShoots": {
+   "en": "Shoots",
+   "de": "Shootings",
+   "fr": "Shootings",
+   "es": "Sesiones",
+   "it": "Shooting",
+   "tr": "Çekimler"
+  },
+  "navPrices": {
+   "en": "Prices",
+   "de": "Preise",
+   "fr": "Tarifs",
+   "es": "Precios",
+   "it": "Prezzi",
+   "tr": "Fiyatlar"
+  },
+  "navTools": {
+   "en": "Free tools",
+   "de": "Gratis-Werkzeuge",
+   "fr": "Outils gratuits",
+   "es": "Herramientas gratis",
+   "it": "Strumenti gratuiti",
+   "tr": "Ücretsiz araçlar"
+  },
+  "navCta": {
+   "en": "Request a quote",
+   "de": "Angebot anfragen",
+   "fr": "Demander un devis",
+   "es": "Pedir presupuesto",
+   "it": "Richiedi un preventivo",
+   "tr": "Teklif isteyin"
+  },
+  "navFree": {
+   "en": "Free shoot",
+   "de": "Gratis-Dreh",
+   "fr": "Tournage gratuit",
+   "es": "Grabación gratis",
+   "it": "Riprese gratuite",
+   "tr": "Ücretsiz çekim"
+  },
+  "navLogin": {
+   "en": "Login",
+   "de": "Login",
+   "fr": "Connexion",
+   "es": "Acceso",
+   "it": "Accedi",
+   "tr": "Giriş"
+  },
+  "navLoginL": {
+   "en": "Photographer login",
+   "de": "Fotografen-Login",
+   "fr": "Espace photographes",
+   "es": "Acceso para fotógrafos",
+   "it": "Area fotografi",
+   "tr": "Fotoğrafçı girişi"
+  },
+  "skip": {
+   "en": "Skip to content",
+   "de": "Zum Inhalt springen",
+   "fr": "Aller au contenu",
+   "es": "Ir al contenido",
+   "it": "Vai al contenuto",
+   "tr": "İçeriğe geç"
+  },
+  "footAbout": {
+   "en": "Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.",
+   "de": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Zu Hause in Rostock, im Einsatz in ganz Europa.",
+   "fr": "Studio de marque, sites web, applications, photo, vidéo et publicité. Basé à Rostock, en Allemagne, actif dans toute l’Europe.",
+   "es": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Con base en Rostock, Alemania, y trabajo en toda Europa.",
+   "it": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Con sede a Rostock, in Germania, al lavoro in tutta Europa.",
+   "tr": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Merkezimiz Almanya’nın Rostock kentinde, tüm Avrupa için çalışıyoruz."
+  },
+  "footPages": {
+   "en": "Pages",
+   "de": "Seiten",
+   "fr": "Pages",
+   "es": "Páginas",
+   "it": "Pagine",
+   "tr": "Sayfalar"
+  },
+  "footContact": {
+   "en": "Contact",
+   "de": "Kontakt",
+   "fr": "Contact",
+   "es": "Contacto",
+   "it": "Contatti",
+   "tr": "İletişim"
+  },
+  "footLegal": {
+   "en": "Legal",
+   "de": "Rechtliches",
+   "fr": "Mentions",
+   "es": "Legal",
+   "it": "Note legali",
+   "tr": "Yasal"
+  },
+  "imprint": {
+   "en": "Legal notice",
+   "de": "Impressum",
+   "fr": "Mentions légales",
+   "es": "Aviso legal",
+   "it": "Note legali",
+   "tr": "Künye"
+  },
+  "privacy": {
+   "en": "Privacy",
+   "de": "Datenschutz",
+   "fr": "Confidentialité",
+   "es": "Privacidad",
+   "it": "Privacy",
+   "tr": "Gizlilik"
+  },
+  "a_menu": {
+   "en": "Menu",
+   "de": "Menü",
+   "fr": "Menu",
+   "es": "Menú",
+   "it": "Menu",
+   "tr": "Menü"
+  },
+  "a_lang": {
+   "en": "Language",
+   "de": "Sprache",
+   "fr": "Langue",
+   "es": "Idioma",
+   "it": "Lingua",
+   "tr": "Dil"
+  },
+  "a_nav": {
+   "en": "Main navigation",
+   "de": "Hauptnavigation",
+   "fr": "Navigation principale",
+   "es": "Navegación principal",
+   "it": "Navigazione principale",
+   "tr": "Ana menü"
+  },
+  "a_home": {
+   "en": "ORYX, home page",
+   "de": "ORYX, Startseite",
+   "fr": "ORYX, page d’accueil",
+   "es": "ORYX, página de inicio",
+   "it": "ORYX, pagina iniziale",
+   "tr": "ORYX, ana sayfa"
+  },
+  "a_jump": {
+   "en": "Overview of services",
+   "de": "Übersicht der Leistungen",
+   "fr": "Aperçu des services",
+   "es": "Resumen de servicios",
+   "it": "Panoramica dei servizi",
+   "tr": "Hizmetlere genel bakış"
+  },
+  "a_agLang": {
+   "en": "Conversation language",
+   "de": "Sprache des Gesprächs",
+   "fr": "Langue de la conversation",
+   "es": "Idioma de la conversación",
+   "it": "Lingua della conversazione",
+   "tr": "Görüşme dili"
+  },
+  "a_agLog": {
+   "en": "Chat history",
+   "de": "Chatverlauf",
+   "fr": "Fil de la conversation",
+   "es": "Historial del chat",
+   "it": "Cronologia della chat",
+   "tr": "Sohbet geçmişi"
+  },
+  "t_home": {
+   "en": "ORYX Studio: branding, websites, apps, AI agents and photography across Europe",
+   "de": "ORYX Studio: Marken, Websites, Apps, KI-Agenten und Fotografie in ganz Europa",
+   "fr": "ORYX Studio : marques, sites web, applications, agents IA et photo dans toute l’Europe",
+   "es": "ORYX Studio: marcas, webs, apps, agentes de IA y fotografía en toda Europa",
+   "it": "ORYX Studio: marchi, siti web, app, agenti IA e fotografia in tutta Europa",
+   "tr": "ORYX Studio: tüm Avrupa için marka, web sitesi, uygulama, yapay zekâ asistanı ve fotoğraf"
+  },
+  "t_services": {
+   "en": "Services by ORYX Studio",
+   "de": "Leistungen von ORYX Studio",
+   "fr": "Les services d’ORYX Studio",
+   "es": "Servicios de ORYX Studio",
+   "it": "I servizi di ORYX Studio",
+   "tr": "ORYX Studio hizmetleri"
+  },
+  "t_prices": {
+   "en": "Prices at ORYX Studio",
+   "de": "Preise von ORYX Studio",
+   "fr": "Les tarifs d’ORYX Studio",
+   "es": "Precios de ORYX Studio",
+   "it": "I prezzi di ORYX Studio",
+   "tr": "ORYX Studio fiyatları"
+  },
+  "t_work": {
+   "en": "Projects by ORYX Studio",
+   "de": "Projekte von ORYX Studio",
+   "fr": "Les projets d’ORYX Studio",
+   "es": "Proyectos de ORYX Studio",
+   "it": "I progetti di ORYX Studio",
+   "tr": "ORYX Studio projeleri"
+  },
+  "t_free": {
+   "en": "Free shoot for shops in Rostock · ORYX Studio",
+   "de": "Gratis-Dreh für Geschäfte in Rostock · ORYX Studio",
+   "fr": "Tournage gratuit pour les commerces de Rostock · ORYX Studio",
+   "es": "Grabación gratis para negocios de Rostock · ORYX Studio",
+   "it": "Riprese gratuite per i negozi di Rostock · ORYX Studio",
+   "tr": "Rostock’taki işletmelere ücretsiz çekim · ORYX Studio"
+  },
+  "t_tools": {
+   "en": "Free tools by ORYX Studio",
+   "de": "Gratis-Werkzeuge von ORYX Studio",
+   "fr": "Outils gratuits d’ORYX Studio",
+   "es": "Herramientas gratis de ORYX Studio",
+   "it": "Strumenti gratuiti di ORYX Studio",
+   "tr": "ORYX Studio’dan ücretsiz araçlar"
+  },
+  "t_imprint": {
+   "en": "Legal notice · ORYX Studio",
+   "de": "Impressum · ORYX Studio",
+   "fr": "Mentions légales · ORYX Studio",
+   "es": "Aviso legal · ORYX Studio",
+   "it": "Note legali · ORYX Studio",
+   "tr": "Künye · ORYX Studio"
+  },
+  "t_privacy": {
+   "en": "Privacy · ORYX Studio",
+   "de": "Datenschutz · ORYX Studio",
+   "fr": "Confidentialité · ORYX Studio",
+   "es": "Privacidad · ORYX Studio",
+   "it": "Privacy · ORYX Studio",
+   "tr": "Gizlilik · ORYX Studio"
+  },
+  "h1": {
+   "en": "We build brands, from the logo to the AI agent.",
+   "de": "Wir bauen Marken, vom Logo bis zum KI-Agenten.",
+   "fr": "Nous créons des marques, du logo à l’agent IA.",
+   "es": "Creamos marcas, del logo al agente de IA.",
+   "it": "Creiamo marchi, dal logo all’agente IA.",
+   "tr": "Logodan yapay zekâ asistanına marka yaratıyoruz."
+  },
+  "heroP": {
+   "en": "For shops, cafés and small companies across Europe. Design, websites, apps, AI, photography and advertising, all from one team.",
+   "de": "Für Läden, Cafés und kleine Firmen in ganz Europa. Design, Websites, Apps, KI, Fotografie und Werbung kommen bei uns aus einer Hand.",
+   "fr": "Pour les commerces, les cafés et les petites entreprises de toute l’Europe. Design, sites web, applications, IA, photo et publicité : une seule équipe s’occupe de tout.",
+   "es": "Para tiendas, cafeterías y pequeñas empresas de toda Europa. Diseño, webs, apps, IA, fotografía y publicidad, todo con un mismo equipo.",
+   "it": "Per negozi, bar e piccole aziende di tutta Europa. Design, siti web, app, IA, fotografia e pubblicità, tutto da un unico team.",
+   "tr": "Avrupa’nın her yerindeki dükkânlar, kafeler ve küçük işletmeler için. Tasarım, web sitesi, uygulama, yapay zekâ, fotoğraf ve reklam tek bir ekipten."
+  },
+  "seeServices": {
+   "en": "See services",
+   "de": "Leistungen ansehen",
+   "fr": "Voir les services",
+   "es": "Ver servicios",
+   "it": "Vedi i servizi",
+   "tr": "Hizmetleri görün"
+  },
+  "seePrices": {
+   "en": "See prices",
+   "de": "Preise ansehen",
+   "fr": "Voir les tarifs",
+   "es": "Ver precios",
+   "it": "Vedi i prezzi",
+   "tr": "Fiyatları görün"
+  },
+  "seeWork": {
+   "en": "See projects",
+   "de": "Projekte ansehen",
+   "fr": "Voir les projets",
+   "es": "Ver proyectos",
+   "it": "Vedi i progetti",
+   "tr": "Projeleri görün"
+  },
+  "seeAgent": {
+   "en": "Try the agent",
+   "de": "Agent ausprobieren",
+   "fr": "Essayer l’agent",
+   "es": "Probar el agente",
+   "it": "Prova l’agente",
+   "tr": "Asistanı deneyin"
+  },
+  "wyH": {
+   "en": "What do you need?",
+   "de": "Was brauchen Sie?",
+   "fr": "De quoi avez-vous besoin ?",
+   "es": "¿Qué necesitas?",
+   "it": "Di cosa hai bisogno?",
+   "tr": "Neye ihtiyacınız var?"
+  },
+  "wyP": {
+   "en": "Pick what fits best. It takes you straight there.",
+   "de": "Wählen Sie, was am besten passt. Von dort geht es direkt weiter.",
+   "fr": "Choisissez ce qui vous correspond le mieux. Vous y arrivez directement.",
+   "es": "Elige lo que mejor encaje. Te lleva directo.",
+   "it": "Scegli la voce più adatta. Ti porta subito lì.",
+   "tr": "Size en uygun olanı seçin, doğrudan oraya geçin."
+  },
+  "wy1": {
+   "en": "My business should look better",
+   "de": "Mein Geschäft soll besser aussehen",
+   "fr": "Je veux une meilleure image pour mon entreprise",
+   "es": "Quiero que mi negocio se vea mejor",
+   "it": "Voglio che la mia attività si presenti meglio",
+   "tr": "İşletmem daha iyi görünsün"
+  },
+  "wy1p": {
+   "en": "Logo, website, app, posts and advertising: all nine services at a glance.",
+   "de": "Logo, Website, App, Posts und Werbung: alle neun Leistungen im Überblick.",
+   "fr": "Logo, site, application, posts et publicité : les neuf services en un coup d’œil.",
+   "es": "Logo, web, app, publicaciones y publicidad: los nueve servicios de un vistazo.",
+   "it": "Logo, sito, app, post e pubblicità: tutti i nove servizi in uno sguardo.",
+   "tr": "Logo, web sitesi, uygulama, gönderi ve reklam: dokuz hizmetin tamamı bir bakışta."
+  },
+  "wy2": {
+   "en": "I want to know what it costs",
+   "de": "Ich will wissen, was es kostet",
+   "fr": "Je veux savoir combien ça coûte",
+   "es": "Quiero saber cuánto cuesta",
+   "it": "Voglio sapere quanto costa",
+   "tr": "Ne kadar tuttuğunu öğrenmek istiyorum"
+  },
+  "wy2p": {
+   "en": "Monthly packages and a price for every single service.",
+   "de": "Monatspakete und Preise für jede einzelne Leistung.",
+   "fr": "Des forfaits mensuels et un prix pour chaque service.",
+   "es": "Paquetes mensuales y un precio para cada servicio.",
+   "it": "Pacchetti mensili e un prezzo per ogni singolo servizio.",
+   "tr": "Aylık paketler ve her hizmet için ayrı fiyat."
+  },
+  "wy3": {
+   "en": "I need someone with a camera",
+   "de": "Ich suche jemanden mit Kamera",
+   "fr": "Je cherche quelqu’un avec un appareil photo",
+   "es": "Busco a alguien con cámara",
+   "it": "Cerco qualcuno con la macchina fotografica",
+   "tr": "Fotoğraf çekecek birini arıyorum"
+  },
+  "wy3p": {
+   "en": "Post your shoot for free. Photographers apply for it.",
+   "de": "Stellen Sie Ihr Shooting kostenlos ein. Fotografen bewerben sich darauf.",
+   "fr": "Publiez votre shooting gratuitement. Les photographes y répondent.",
+   "es": "Publica tu sesión gratis. Los fotógrafos se presentan.",
+   "it": "Pubblica gratis il tuo shooting. I fotografi si candidano.",
+   "tr": "Çekiminizi ücretsiz yayınlayın. Fotoğrafçılar başvursun."
+  },
+  "wy4": {
+   "en": "I take photos myself",
+   "de": "Ich fotografiere selbst",
+   "fr": "Je fais de la photo",
+   "es": "Yo hago fotos",
+   "it": "Io fotografo",
+   "tr": "Ben fotoğraf çekiyorum"
+  },
+  "wy4p": {
+   "en": "Apply and find jobs that suit you.",
+   "de": "Bewerben Sie sich und finden Sie Aufträge, die zu Ihnen passen.",
+   "fr": "Présentez votre candidature et trouvez des missions qui vous conviennent.",
+   "es": "Preséntate y encuentra trabajos que vayan contigo.",
+   "it": "Candidati e trova lavori adatti a te.",
+   "tr": "Başvurun ve size uygun işler bulun."
+  },
+  "wy5": {
+   "en": "I already know what I want",
+   "de": "Ich weiß schon, was ich will",
+   "fr": "Je sais déjà ce que je veux",
+   "es": "Ya sé lo que quiero",
+   "it": "So già cosa voglio",
+   "tr": "Ne istediğimi biliyorum"
+  },
+  "wy5p": {
+   "en": "Describe it briefly. You get a fixed price and a schedule.",
+   "de": "Beschreiben Sie es kurz. Sie bekommen einen Festpreis und einen Zeitplan.",
+   "fr": "Décrivez-le en quelques mots. Vous recevez un prix fixe et un calendrier.",
+   "es": "Descríbelo en pocas palabras. Recibes un precio fijo y un calendario.",
+   "it": "Descrivilo in breve. Ricevi un prezzo fisso e un calendario.",
+   "tr": "Kısaca anlatın. Size sabit bir fiyat ve bir takvim gönderelim."
+  },
+  "whH": {
+   "en": "Four things we do for you.",
+   "de": "Vier Dinge, die wir für Sie tun.",
+   "fr": "Quatre choses que nous faisons pour vous.",
+   "es": "Cuatro cosas que hacemos por ti.",
+   "it": "Quattro cose che facciamo per te.",
+   "tr": "Sizin için yaptığımız dört şey."
+  },
+  "whP": {
+   "en": "You can come to us with one of them or with everything at once.",
+   "de": "Sie können mit einer Sache zu uns kommen oder mit allem auf einmal.",
+   "fr": "Venez nous voir pour une seule d’entre elles ou pour tout à la fois.",
+   "es": "Puedes venir con una sola o con todas a la vez.",
+   "it": "Puoi affidarci una sola cosa o tutto insieme.",
+   "tr": "Yalnızca biri için de hepsi için de bize gelebilirsiniz."
+  },
+  "gr1": {
+   "en": "Design",
+   "de": "Gestalten",
+   "fr": "Concevoir",
+   "es": "Diseñar",
+   "it": "Progettare",
+   "tr": "Tasarlamak"
+  },
+  "gr1p": {
+   "en": "We give your business a face: a logo, clear colours and everything people hold in print.",
+   "de": "Wir geben Ihrem Geschäft ein Gesicht: ein Logo, klare Farben und alles, was man gedruckt in die Hand nimmt.",
+   "fr": "Nous donnons un visage à votre entreprise : un logo, des couleurs claires et tout ce que l’on tient en main une fois imprimé.",
+   "es": "Damos una cara a tu negocio: un logo, colores claros y todo lo que se tiene en la mano impreso.",
+   "it": "Diamo un volto alla tua attività: un logo, colori chiari e tutto ciò che si tiene in mano stampato.",
+   "tr": "İşletmenize bir yüz veriyoruz: logo, net renkler ve elde tutulan tüm basılı işler."
+  },
+  "gr2": {
+   "en": "Develop",
+   "de": "Programmieren",
+   "fr": "Développer",
+   "es": "Programar",
+   "it": "Sviluppare",
+   "tr": "Geliştirmek"
+  },
+  "gr2p": {
+   "en": "We build what your customers use: the website, the app and the AI agent that answers on WhatsApp.",
+   "de": "Wir bauen, womit Ihre Kunden zu tun haben: die Website, die App und den KI-Agenten, der auf WhatsApp antwortet.",
+   "fr": "Nous construisons ce que vos clients utilisent : le site, l’application et l’agent IA qui répond sur WhatsApp.",
+   "es": "Construimos lo que usan tus clientes: la web, la app y el agente de IA que responde en WhatsApp.",
+   "it": "Costruiamo ciò che usano i tuoi clienti: il sito, l’app e l’agente IA che risponde su WhatsApp.",
+   "tr": "Müşterilerinizin kullandığı her şeyi kuruyoruz: web sitesi, uygulama ve WhatsApp’ta yanıt veren yapay zekâ asistanı."
+  },
+  "gr3": {
+   "en": "Photograph and film",
+   "de": "Fotografieren und filmen",
+   "fr": "Photographier et filmer",
+   "es": "Fotografiar y grabar",
+   "it": "Fotografare e filmare",
+   "tr": "Fotoğraf ve video çekmek"
+  },
+  "gr3p": {
+   "en": "We come to you with the camera and deliver finished pictures and clips. The cost of the trip is in your quote.",
+   "de": "Wir kommen mit der Kamera zu Ihnen und liefern fertige Bilder und Clips. Was die Anreise kostet, steht im Angebot.",
+   "fr": "Nous venons chez vous avec la caméra et livrons des images et des clips terminés. Le coût du voyage figure dans le devis.",
+   "es": "Vamos con la cámara y entregamos fotos y clips terminados. El coste del viaje aparece en el presupuesto.",
+   "it": "Veniamo da te con la macchina fotografica e consegniamo foto e clip finiti. Il costo del viaggio è nel preventivo.",
+   "tr": "Kameramızla size geliyor, fotoğraf ve klipleri hazır teslim ediyoruz. Yol masrafı teklifinizde yazar."
+  },
+  "gr4": {
+   "en": "Get you seen",
+   "de": "Bekannt machen",
+   "fr": "Faire connaître",
+   "es": "Dar a conocer",
+   "it": "Far conoscere",
+   "tr": "Tanıtmak"
+  },
+  "gr4p": {
+   "en": "We plan your posts, run your ads and show you clearly every month what they achieved.",
+   "de": "Wir planen Ihre Posts, schalten Anzeigen und zeigen Ihnen jeden Monat verständlich, was sie gebracht haben.",
+   "fr": "Nous planifions vos posts, gérons vos annonces et vous montrons clairement chaque mois ce qu’elles ont apporté.",
+   "es": "Planificamos tus publicaciones, gestionamos tus anuncios y cada mes te mostramos con claridad qué han logrado.",
+   "it": "Pianifichiamo i tuoi post, gestiamo gli annunci e ogni mese ti mostriamo con chiarezza che cosa hanno portato.",
+   "tr": "Gönderilerinizi planlıyor, reklamlarınızı yönetiyor ve ne kazandırdıklarını her ay anlaşılır biçimde gösteriyoruz."
+  },
+  "sv_huwiya": {
+   "en": "Brand and logo",
+   "de": "Marke und Logo",
+   "fr": "Marque et logo",
+   "es": "Marca y logo",
+   "it": "Marchio e logo",
+   "tr": "Marka ve logo"
+  },
+  "sv_huwiya_p": {
+   "en": "A mark people recognise, and clear rules for colour, type and images.",
+   "de": "Ein Zeichen, das man wiedererkennt, und klare Regeln für Farben, Schrift und Bild.",
+   "fr": "Un signe que l’on reconnaît et des règles claires pour les couleurs, la typographie et les images.",
+   "es": "Un signo que se reconoce y reglas claras para colores, tipografía e imágenes.",
+   "it": "Un segno che si riconosce e regole chiare per colori, caratteri e immagini.",
+   "tr": "Tanınan bir işaret ve renk, yazı ve görsel için net kurallar."
+  },
+  "sv_huwiya_0": {
+   "en": "Logo in every file format",
+   "de": "Logo in allen Dateiformaten",
+   "fr": "Logo dans tous les formats",
+   "es": "Logo en todos los formatos",
+   "it": "Logo in tutti i formati",
+   "tr": "Tüm dosya biçimlerinde logo"
+  },
+  "sv_huwiya_1": {
+   "en": "Colours, typefaces, image style",
+   "de": "Farben, Schriften, Bildstil",
+   "fr": "Couleurs, typographies, style d’image",
+   "es": "Colores, tipografías, estilo de imagen",
+   "it": "Colori, caratteri, stile delle immagini",
+   "tr": "Renkler, yazı tipleri, görsel dil"
+  },
+  "sv_huwiya_2": {
+   "en": "Templates for posts and documents",
+   "de": "Vorlagen für Posts und Dokumente",
+   "fr": "Modèles pour posts et documents",
+   "es": "Plantillas para publicaciones y documentos",
+   "it": "Modelli per post e documenti",
+   "tr": "Gönderi ve belge şablonları"
+  },
+  "sv_huwiya_3": {
+   "en": "Brand guide",
+   "de": "Markenhandbuch",
+   "fr": "Charte graphique",
+   "es": "Manual de marca",
+   "it": "Manuale del marchio",
+   "tr": "Marka kılavuzu"
+  },
+  "sv_tibaa": {
+   "en": "Print and packaging",
+   "de": "Print und Verpackung",
+   "fr": "Impression et emballage",
+   "es": "Impresos y envases",
+   "it": "Stampa e packaging",
+   "tr": "Baskı ve ambalaj"
+  },
+  "sv_tibaa_p": {
+   "en": "What people hold in their hands should look as good as your feed.",
+   "de": "Was man in die Hand nimmt, soll genauso gut aussehen wie Ihr Feed.",
+   "fr": "Ce que l’on tient en main doit être aussi beau que votre feed.",
+   "es": "Lo que se tiene en la mano debe verse tan bien como tu feed.",
+   "it": "Ciò che si tiene in mano deve essere bello quanto il tuo feed.",
+   "tr": "Elde tutulan şey, sosyal medya akışınız kadar iyi görünmeli."
+  },
+  "sv_tibaa_0": {
+   "en": "Menus and flyers",
+   "de": "Speisekarten und Flyer",
+   "fr": "Menus et flyers",
+   "es": "Cartas y folletos",
+   "it": "Menu e volantini",
+   "tr": "Menüler ve el ilanları"
+  },
+  "sv_tibaa_1": {
+   "en": "Business cards",
+   "de": "Visitenkarten",
+   "fr": "Cartes de visite",
+   "es": "Tarjetas de visita",
+   "it": "Biglietti da visita",
+   "tr": "Kartvizitler"
+  },
+  "sv_tibaa_2": {
+   "en": "Signs and shop windows",
+   "de": "Schilder und Schaufenster",
+   "fr": "Enseignes et vitrines",
+   "es": "Rótulos y escaparates",
+   "it": "Insegne e vetrine",
+   "tr": "Tabela ve vitrinler"
+  },
+  "sv_tibaa_3": {
+   "en": "Labels and packaging",
+   "de": "Etiketten und Verpackungen",
+   "fr": "Étiquettes et emballages",
+   "es": "Etiquetas y envases",
+   "it": "Etichette e confezioni",
+   "tr": "Etiket ve ambalajlar"
+  },
+  "sv_mawqi": {
+   "en": "Websites",
+   "de": "Websites",
+   "fr": "Sites web",
+   "es": "Páginas web",
+   "it": "Siti web",
+   "tr": "Web siteleri"
+  },
+  "sv_mawqi_p": {
+   "en": "Pages that feel alive and get to the point quickly, from a single page to a shop.",
+   "de": "Seiten, die sich lebendig anfühlen und schnell zum Punkt kommen, vom Einseiter bis zum Shop.",
+   "fr": "Des pages vivantes qui vont vite à l’essentiel, de la page unique à la boutique.",
+   "es": "Páginas con vida que van rápido al grano, desde una sola página hasta una tienda.",
+   "it": "Pagine vive che arrivano subito al punto, dalla pagina singola al negozio online.",
+   "tr": "Canlı duran ve hemen konuya giren siteler, tek sayfadan mağazaya kadar."
+  },
+  "sv_mawqi_0": {
+   "en": "Company sites and landing pages",
+   "de": "Firmenseiten und Landingpages",
+   "fr": "Sites d’entreprise et landing pages",
+   "es": "Webs de empresa y landing pages",
+   "it": "Siti aziendali e landing page",
+   "tr": "Kurumsal siteler ve açılış sayfaları"
+  },
+  "sv_mawqi_1": {
+   "en": "Online shops",
+   "de": "Online-Shops",
+   "fr": "Boutiques en ligne",
+   "es": "Tiendas online",
+   "it": "Negozi online",
+   "tr": "Online mağazalar"
+  },
+  "sv_mawqi_2": {
+   "en": "Animation and 3D",
+   "de": "Animation und 3D",
+   "fr": "Animation et 3D",
+   "es": "Animación y 3D",
+   "it": "Animazione e 3D",
+   "tr": "Animasyon ve 3D"
+  },
+  "sv_mawqi_3": {
+   "en": "Several languages for customers from all over Europe",
+   "de": "Mehrere Sprachen für Kunden aus ganz Europa",
+   "fr": "Plusieurs langues pour des clients de toute l’Europe",
+   "es": "Varios idiomas para clientes de toda Europa",
+   "it": "Più lingue per clienti da tutta Europa",
+   "tr": "Avrupa’nın her yerinden müşteriler için birden çok dil"
+  },
+  "sv_tatbiq": {
+   "en": "Apps and software",
+   "de": "Apps und Software",
+   "fr": "Applications et logiciels",
+   "es": "Apps y software",
+   "it": "App e software",
+   "tr": "Uygulama ve yazılım"
+  },
+  "sv_tatbiq_p": {
+   "en": "We program tools that make your day easier, for phone and browser.",
+   "de": "Wir programmieren Werkzeuge, die Ihren Alltag leichter machen, für Handy und Browser.",
+   "fr": "Nous programmons des outils qui simplifient votre quotidien, sur téléphone et navigateur.",
+   "es": "Programamos herramientas que te facilitan el día a día, en el móvil y en el navegador.",
+   "it": "Programmiamo strumenti che ti semplificano la giornata, su telefono e browser.",
+   "tr": "Telefon ve tarayıcı için günlük işinizi kolaylaştıran araçlar yazıyoruz."
+  },
+  "sv_tatbiq_0": {
+   "en": "Booking and ordering",
+   "de": "Buchung und Bestellung",
+   "fr": "Réservations et commandes",
+   "es": "Reservas y pedidos",
+   "it": "Prenotazioni e ordini",
+   "tr": "Rezervasyon ve sipariş"
+  },
+  "sv_tatbiq_1": {
+   "en": "Customer areas",
+   "de": "Kundenbereiche",
+   "fr": "Espaces clients",
+   "es": "Áreas de clientes",
+   "it": "Aree clienti",
+   "tr": "Müşteri alanları"
+  },
+  "sv_tatbiq_2": {
+   "en": "Dashboards for your team",
+   "de": "Dashboards für Ihr Team",
+   "fr": "Tableaux de bord pour votre équipe",
+   "es": "Paneles para tu equipo",
+   "it": "Dashboard per il tuo team",
+   "tr": "Ekibiniz için yönetim panelleri"
+  },
+  "sv_tatbiq_3": {
+   "en": "Clickable prototype before we build",
+   "de": "Klickbarer Prototyp vor dem Bau",
+   "fr": "Prototype cliquable avant la réalisation",
+   "es": "Prototipo navegable antes de construir",
+   "it": "Prototipo cliccabile prima dello sviluppo",
+   "tr": "Geliştirmeden önce tıklanabilir prototip"
+  },
+  "sv_dhaka": {
+   "en": "AI agents",
+   "de": "KI-Agenten",
+   "fr": "Agents IA",
+   "es": "Agentes de IA",
+   "it": "Agenti IA",
+   "tr": "Yapay zekâ asistanları"
+  },
+  "sv_dhaka_p": {
+   "en": "An assistant that answers your customers on WhatsApp, Instagram and your website, at night too and in their language.",
+   "de": "Ein Assistent, der Ihren Kunden auf WhatsApp, Instagram und der Website antwortet, auch nachts und in ihrer Sprache.",
+   "fr": "Un assistant qui répond à vos clients sur WhatsApp, Instagram et votre site, même la nuit et dans leur langue.",
+   "es": "Un asistente que responde a tus clientes en WhatsApp, Instagram y tu web, también de noche y en su idioma.",
+   "it": "Un assistente che risponde ai tuoi clienti su WhatsApp, Instagram e sul sito, anche di notte e nella loro lingua.",
+   "tr": "Müşterilerinize WhatsApp’ta, Instagram’da ve sitenizde gece de kendi dillerinde yanıt veren bir asistan."
+  },
+  "sv_dhaka_0": {
+   "en": "Answers to common questions",
+   "de": "Antworten auf häufige Fragen",
+   "fr": "Réponses aux questions fréquentes",
+   "es": "Respuestas a preguntas frecuentes",
+   "it": "Risposte alle domande frequenti",
+   "tr": "Sık sorulan sorulara yanıt"
+  },
+  "sv_dhaka_1": {
+   "en": "Appointments and reservations",
+   "de": "Termine und Reservierungen",
+   "fr": "Rendez-vous et réservations",
+   "es": "Citas y reservas",
+   "it": "Appuntamenti e prenotazioni",
+   "tr": "Randevu ve rezervasyon"
+  },
+  "sv_dhaka_2": {
+   "en": "Automating office routines",
+   "de": "Abläufe im Büro automatisieren",
+   "fr": "Automatisation des tâches de bureau",
+   "es": "Automatización de tareas de oficina",
+   "it": "Automazione del lavoro d’ufficio",
+   "tr": "Ofis işlerinin otomasyonu"
+  },
+  "sv_dhaka_3": {
+   "en": "Hands over to your team when it gets personal",
+   "de": "Übergabe an Ihr Team, wenn es persönlich wird",
+   "fr": "Passe la main à votre équipe quand le sujet devient personnel",
+   "es": "Pasa la conversación a tu equipo cuando es algo personal",
+   "it": "Passa la parola al tuo team quando la questione è personale",
+   "tr": "Konu kişiselleşince ekibinize devreder"
+  },
+  "sv_taswir": {
+   "en": "Photography",
+   "de": "Fotografie",
+   "fr": "Photographie",
+   "es": "Fotografía",
+   "it": "Fotografia",
+   "tr": "Fotoğraf"
+  },
+  "sv_taswir_p": {
+   "en": "Pictures of people, products and rooms, taken at your place and fully edited. We travel from Rostock and quote the trip in advance.",
+   "de": "Bilder von Menschen, Produkten und Räumen, bei Ihnen vor Ort aufgenommen und fertig bearbeitet. Wir reisen aus Rostock an und nennen die Anfahrt vorab.",
+   "fr": "Des images de personnes, de produits et de lieux, prises chez vous et entièrement retouchées. Nous partons de Rostock et chiffrons le voyage à l’avance.",
+   "es": "Imágenes de personas, productos y espacios, hechas en tu local y editadas. Viajamos desde Rostock y te damos el coste del viaje por adelantado.",
+   "it": "Immagini di persone, prodotti e spazi, scattate da te e già ritoccate. Partiamo da Rostock e ti diciamo prima il costo del viaggio.",
+   "tr": "İnsan, ürün ve mekân fotoğrafları; sizin yerinizde çekilir, düzenlenmiş teslim edilir. Rostock’tan geliyoruz, yol masrafını önceden bildiriyoruz."
+  },
+  "sv_taswir_0": {
+   "en": "Portraits and teams",
+   "de": "Porträts und Teams",
+   "fr": "Portraits et équipes",
+   "es": "Retratos y equipos",
+   "it": "Ritratti e team",
+   "tr": "Portre ve ekip"
+  },
+  "sv_taswir_1": {
+   "en": "Products and food",
+   "de": "Produkte und Speisen",
+   "fr": "Produits et plats",
+   "es": "Productos y platos",
+   "it": "Prodotti e piatti",
+   "tr": "Ürün ve yemek"
+  },
+  "sv_taswir_2": {
+   "en": "Rooms and events",
+   "de": "Räume und Veranstaltungen",
+   "fr": "Lieux et événements",
+   "es": "Espacios y eventos",
+   "it": "Spazi ed eventi",
+   "tr": "Mekân ve etkinlik"
+  },
+  "sv_taswir_3": {
+   "en": "Editing included",
+   "de": "Bearbeitung inklusive",
+   "fr": "Retouche comprise",
+   "es": "Edición incluida",
+   "it": "Ritocco incluso",
+   "tr": "Düzenleme dahil"
+  },
+  "sv_mashhad": {
+   "en": "Video and reels",
+   "de": "Video und Reels",
+   "fr": "Vidéo et reels",
+   "es": "Vídeo y reels",
+   "it": "Video e reel",
+   "tr": "Video ve reels"
+  },
+  "sv_mashhad_p": {
+   "en": "We film in your shop and deliver finished clips. Or we edit your own footage.",
+   "de": "Wir drehen in Ihrem Laden und liefern fertig geschnittene Clips. Oder wir schneiden Ihr eigenes Material.",
+   "fr": "Nous filmons chez vous et livrons des clips montés. Ou nous montons vos propres images.",
+   "es": "Grabamos en tu local y entregamos clips editados. O editamos tu propio material.",
+   "it": "Filmiamo da te e consegniamo clip montati. Oppure montiamo il tuo materiale.",
+   "tr": "İşletmenizde çekiyor, kurgulanmış klipler teslim ediyoruz. Ya da kendi görüntülerinizi kurguluyoruz."
+  },
+  "sv_mashhad_0": {
+   "en": "Reels for Instagram and TikTok",
+   "de": "Reels für Instagram und TikTok",
+   "fr": "Reels pour Instagram et TikTok",
+   "es": "Reels para Instagram y TikTok",
+   "it": "Reel per Instagram e TikTok",
+   "tr": "Instagram ve TikTok için reels"
+  },
+  "sv_mashhad_1": {
+   "en": "Commercials and company films",
+   "de": "Werbe- und Imagefilme",
+   "fr": "Films publicitaires et d’entreprise",
+   "es": "Anuncios y vídeos de empresa",
+   "it": "Spot e video aziendali",
+   "tr": "Reklam ve tanıtım filmleri"
+  },
+  "sv_mashhad_2": {
+   "en": "Subtitles and music",
+   "de": "Untertitel und Musik",
+   "fr": "Sous-titres et musique",
+   "es": "Subtítulos y música",
+   "it": "Sottotitoli e musica",
+   "tr": "Altyazı ve müzik"
+  },
+  "sv_mashhad_3": {
+   "en": "Editing your footage",
+   "de": "Schnitt Ihrer Aufnahmen",
+   "fr": "Montage de vos images",
+   "es": "Edición de tu material",
+   "it": "Montaggio delle tue riprese",
+   "tr": "Kendi çekimlerinizin kurgusu"
+  },
+  "sv_taswiq": {
+   "en": "Social media and marketing",
+   "de": "Social Media und Marketing",
+   "fr": "Réseaux sociaux et marketing",
+   "es": "Redes sociales y marketing",
+   "it": "Social media e marketing",
+   "tr": "Sosyal medya ve pazarlama"
+  },
+  "sv_taswiq_p": {
+   "en": "One plan for the whole month. You approve, we publish.",
+   "de": "Ein Plan für den ganzen Monat. Sie geben frei, wir veröffentlichen.",
+   "fr": "Un plan pour tout le mois. Vous validez, nous publions.",
+   "es": "Un plan para todo el mes. Tú apruebas, nosotros publicamos.",
+   "it": "Un piano per tutto il mese. Tu approvi, noi pubblichiamo.",
+   "tr": "Tüm ay için tek plan. Siz onaylayın, biz yayınlayalım."
+  },
+  "sv_taswiq_0": {
+   "en": "Content calendar",
+   "de": "Redaktionsplan",
+   "fr": "Calendrier éditorial",
+   "es": "Calendario de contenidos",
+   "it": "Piano editoriale",
+   "tr": "İçerik takvimi"
+  },
+  "sv_taswiq_1": {
+   "en": "Posts and stories",
+   "de": "Posts und Stories",
+   "fr": "Posts et stories",
+   "es": "Publicaciones e historias",
+   "it": "Post e storie",
+   "tr": "Gönderi ve hikâyeler"
+  },
+  "sv_taswiq_2": {
+   "en": "Google profile and reviews",
+   "de": "Google Profil und Bewertungen",
+   "fr": "Fiche Google et avis",
+   "es": "Perfil de Google y reseñas",
+   "it": "Profilo Google e recensioni",
+   "tr": "Google profili ve yorumlar"
+  },
+  "sv_taswiq_3": {
+   "en": "Short monthly report",
+   "de": "Kurzer Monatsbericht",
+   "fr": "Court rapport mensuel",
+   "es": "Breve informe mensual",
+   "it": "Breve report mensile",
+   "tr": "Kısa aylık rapor"
+  },
+  "sv_ilan": {
+   "en": "Advertising",
+   "de": "Werbung",
+   "fr": "Publicité",
+   "es": "Publicidad",
+   "it": "Pubblicità",
+   "tr": "Reklam"
+  },
+  "sv_ilan_p": {
+   "en": "Ads that show why people should come to you, on Meta and Google.",
+   "de": "Anzeigen, die zeigen, warum man zu Ihnen kommen soll, bei Meta und Google.",
+   "fr": "Des annonces qui montrent pourquoi venir chez vous, sur Meta et Google.",
+   "es": "Anuncios que muestran por qué ir a tu negocio, en Meta y Google.",
+   "it": "Annunci che mostrano perché venire da te, su Meta e Google.",
+   "tr": "Neden size gelinmesi gerektiğini gösteren reklamlar, Meta ve Google’da."
+  },
+  "sv_ilan_0": {
+   "en": "Campaign idea and ads",
+   "de": "Kampagnenidee und Anzeigen",
+   "fr": "Idée de campagne et annonces",
+   "es": "Idea de campaña y anuncios",
+   "it": "Idea della campagna e annunci",
+   "tr": "Kampanya fikri ve reklamlar"
+  },
+  "sv_ilan_1": {
+   "en": "Setup and management",
+   "de": "Einrichtung und Betreuung",
+   "fr": "Mise en place et suivi",
+   "es": "Configuración y gestión",
+   "it": "Configurazione e gestione",
+   "tr": "Kurulum ve yönetim"
+  },
+  "sv_ilan_2": {
+   "en": "Results you can understand",
+   "de": "Verständliche Auswertung",
+   "fr": "Des résultats compréhensibles",
+   "es": "Resultados fáciles de entender",
+   "it": "Risultati comprensibili",
+   "tr": "Anlaşılır sonuçlar"
+  },
+  "sv_ilan_3": {
+   "en": "Ad budget always listed separately",
+   "de": "Werbebudget immer getrennt ausgewiesen",
+   "fr": "Budget publicitaire toujours indiqué à part",
+   "es": "Presupuesto de anuncios siempre aparte",
+   "it": "Budget pubblicitario sempre indicato a parte",
+   "tr": "Reklam bütçesi her zaman ayrı gösterilir"
+  },
+  "svH": {
+   "en": "Nine crafts, one studio.",
+   "de": "Neun Fächer, ein Studio.",
+   "fr": "Neuf métiers, un studio.",
+   "es": "Nueve oficios, un estudio.",
+   "it": "Nove mestieri, uno studio.",
+   "tr": "Dokuz uzmanlık, tek stüdyo."
+  },
+  "svHp": {
+   "en": "From the first sketch to the finished app. Every service is available on its own or combined.",
+   "de": "Von der ersten Skizze bis zur fertigen App. Jede Leistung gibt es einzeln oder zusammen.",
+   "fr": "Du premier croquis à l’application terminée. Chaque service existe seul ou combiné.",
+   "es": "Del primer boceto a la app terminada. Cada servicio, solo o combinado.",
+   "it": "Dal primo schizzo all’app finita. Ogni servizio da solo o combinato.",
+   "tr": "İlk eskizden bitmiş uygulamaya. Her hizmeti tek başına ya da birlikte alabilirsiniz."
+  },
+  "svPrice": {
+   "en": "Prices",
+   "de": "Preise",
+   "fr": "Tarifs",
+   "es": "Precios",
+   "it": "Prezzi",
+   "tr": "Fiyatlar"
+  },
+  "svE": {
+   "en": "Nothing fits exactly? Tell us about it.",
+   "de": "Nichts davon passt genau? Beschreiben Sie es uns.",
+   "fr": "Rien ne correspond exactement ? Racontez-nous.",
+   "es": "¿Nada encaja del todo? Cuéntanoslo.",
+   "it": "Niente fa proprio al caso tuo? Raccontacelo.",
+   "tr": "Tam uyan bir şey yok mu? Bize anlatın."
+  },
+  "askThis": {
+   "en": "Ask about this",
+   "de": "Dafür anfragen",
+   "fr": "Demander un devis",
+   "es": "Consultar",
+   "it": "Chiedi informazioni",
+   "tr": "Bunun için sorun"
+  },
+  "hwH": {
+   "en": "This is how it works.",
+   "de": "So läuft es ab.",
+   "fr": "Comment ça se passe.",
+   "es": "Así funciona.",
+   "it": "Ecco come funziona.",
+   "tr": "Süreç böyle işliyor."
+  },
+  "st1h": {
+   "en": "Talk",
+   "de": "Gespräch",
+   "fr": "Échange",
+   "es": "Conversación",
+   "it": "Colloquio",
+   "tr": "Görüşme"
+  },
+  "st1p": {
+   "en": "You write to us what you are planning. We get back to you within 48 hours.",
+   "de": "Sie schreiben uns, was Sie vorhaben. Wir melden uns innerhalb von 48 Stunden.",
+   "fr": "Vous nous écrivez ce que vous préparez. Nous répondons sous 48 heures.",
+   "es": "Nos escribes lo que tienes en mente. Respondemos en 48 horas.",
+   "it": "Ci scrivi che cosa hai in mente. Rispondiamo entro 48 ore.",
+   "tr": "Ne planladığınızı bize yazın. 48 saat içinde dönüş yapıyoruz."
+  },
+  "st2h": {
+   "en": "Offer",
+   "de": "Angebot",
+   "fr": "Devis",
+   "es": "Presupuesto",
+   "it": "Preventivo",
+   "tr": "Teklif"
+  },
+  "st2p": {
+   "en": "You get a fixed price and a schedule. You decide only after that.",
+   "de": "Sie bekommen einen Festpreis und einen Zeitplan. Erst danach entscheiden Sie.",
+   "fr": "Vous recevez un prix fixe et un calendrier. Vous décidez seulement ensuite.",
+   "es": "Recibes un precio fijo y un calendario. Solo después decides.",
+   "it": "Ricevi un prezzo fisso e un calendario. Decidi solo dopo.",
+   "tr": "Sabit bir fiyat ve takvim alırsınız. Kararı ancak ondan sonra verirsiniz."
+  },
+  "st3h": {
+   "en": "Draft",
+   "de": "Entwurf",
+   "fr": "Maquette",
+   "es": "Diseño",
+   "it": "Bozza",
+   "tr": "Taslak"
+  },
+  "st3p": {
+   "en": "You see early where it is going. Nothing goes online without your okay.",
+   "de": "Sie sehen früh, wohin es geht. Nichts geht ohne Ihr Okay online.",
+   "fr": "Vous voyez tôt la direction prise. Rien ne part en ligne sans votre accord.",
+   "es": "Ves pronto hacia dónde va. Nada se publica sin tu visto bueno.",
+   "it": "Vedi presto la direzione. Niente va online senza il tuo ok.",
+   "tr": "Gidişatı erkenden görürsünüz. Onayınız olmadan hiçbir şey yayına girmez."
+  },
+  "st4h": {
+   "en": "Handover",
+   "de": "Übergabe",
+   "fr": "Livraison",
+   "es": "Entrega",
+   "it": "Consegna",
+   "tr": "Teslim"
+  },
+  "st4p": {
+   "en": "You receive all finished files. If you like, we keep looking after them.",
+   "de": "Sie erhalten alle fertigen Dateien. Auf Wunsch betreuen wir weiter.",
+   "fr": "Vous recevez tous les fichiers finaux. Si vous le souhaitez, nous assurons le suivi.",
+   "es": "Recibes todos los archivos finales. Si quieres, seguimos a tu lado.",
+   "it": "Ricevi tutti i file finali. Se vuoi, continuiamo a seguirti.",
+   "tr": "Tüm bitmiş dosyaları alırsınız. İsterseniz desteğimiz sürer."
+  },
+  "wkH": {
+   "en": "Websites you can touch.",
+   "de": "Websites zum Anfassen.",
+   "fr": "Des sites à toucher.",
+   "es": "Webs para tocar.",
+   "it": "Siti da toccare con mano.",
+   "tr": "Dokunabileceğiniz web siteleri."
+  },
+  "wkP": {
+   "en": "Our own concepts for invented companies. They show what we can design and program. Open any of them and try it. Their texts are in German.",
+   "de": "Eigene Konzepte für erfundene Firmen. Sie zeigen, was wir gestalten und programmieren können. Jede Seite lässt sich öffnen und ausprobieren.",
+   "fr": "Nos propres concepts pour des entreprises inventées. Ils montrent ce que nous savons concevoir et programmer. Ouvrez-les et essayez-les. Leurs textes sont en allemand.",
+   "es": "Conceptos propios para empresas inventadas. Muestran lo que sabemos diseñar y programar. Abre cualquiera y pruébala. Los textos están en alemán.",
+   "it": "Concept nostri per aziende inventate. Mostrano che cosa sappiamo progettare e programmare. Aprine uno e provalo. I testi sono in tedesco.",
+   "tr": "Hayali firmalar için kendi konseptlerimiz. Neler tasarlayıp programlayabildiğimizi gösteriyorlar. Dilediğinizi açıp deneyin. İçlerindeki metinler Almancadır."
+  },
+  "wkAll": {
+   "en": "All twelve projects",
+   "de": "Alle zwölf Projekte",
+   "fr": "Les douze projets",
+   "es": "Los doce proyectos",
+   "it": "Tutti i dodici progetti",
+   "tr": "On iki projenin tamamı"
+  },
+  "p_aufriss": {
+   "en": "Architects. A house grows out of the floor plan.",
+   "de": "Architekturbüro. Aus dem Grundriss wächst ein Haus.",
+   "fr": "Architectes. Une maison naît du plan.",
+   "es": "Arquitectos. Una casa crece desde el plano.",
+   "it": "Architetti. Dalla pianta nasce una casa.",
+   "tr": "Mimarlık ofisi. Kat planından bir ev yükseliyor."
+  },
+  "p_bruch": {
+   "en": "Chocolate. Break the bar piece by piece.",
+   "de": "Schokolade. Brechen Sie die Tafel Stück für Stück.",
+   "fr": "Chocolat. Cassez la tablette morceau par morceau.",
+   "es": "Chocolate. Rompe la tableta trozo a trozo.",
+   "it": "Cioccolato. Spezza la tavoletta pezzo per pezzo.",
+   "tr": "Çikolata. Tableti parça parça kırın."
+  },
+  "p_dioptrie": {
+   "en": "Optician. Things only come into focus through the glasses.",
+   "de": "Augenoptik. Scharf wird es erst durch die Brille.",
+   "fr": "Opticien. Tout devient net à travers les lunettes.",
+   "es": "Óptica. Todo se enfoca a través de las gafas.",
+   "it": "Ottico. Tutto diventa nitido solo con gli occhiali.",
+   "tr": "Optik. Her şey ancak gözlükle netleşiyor."
+  },
+  "p_dunst": {
+   "en": "Perfume. Wipe the fogged glass clear.",
+   "de": "Parfum. Wischen Sie das beschlagene Glas frei.",
+   "fr": "Parfum. Essuyez la vitre embuée.",
+   "es": "Perfume. Limpia el cristal empañado.",
+   "it": "Profumo. Pulisci il vetro appannato.",
+   "tr": "Parfüm. Buğulu camı silin."
+  },
+  "p_facette": {
+   "en": "Goldsmith. Turn the ring and engrave it.",
+   "de": "Goldschmiede. Drehen Sie den Ring und gravieren Sie ihn.",
+   "fr": "Orfèvre. Tournez la bague et gravez-la.",
+   "es": "Joyería. Gira el anillo y grábalo.",
+   "it": "Orafo. Gira l’anello e incidilo.",
+   "tr": "Kuyumcu. Yüzüğü çevirin ve üzerine yazı işleyin."
+  },
+  "p_faltenwurf": {
+   "en": "Fashion house. Grab the fabric and let it fly.",
+   "de": "Modehaus. Greifen Sie den Stoff und lassen Sie ihn fliegen.",
+   "fr": "Maison de mode. Attrapez le tissu et laissez-le voler.",
+   "es": "Casa de moda. Agarra la tela y déjala volar.",
+   "it": "Casa di moda. Afferra il tessuto e lascialo volare.",
+   "tr": "Moda evi. Kumaşı tutun ve uçurun."
+  },
+  "p_gangreserve": {
+   "en": "Watch workshop. Wind the watch, then take it apart as you scroll.",
+   "de": "Uhrenwerkstatt. Ziehen Sie die Uhr auf und zerlegen Sie sie beim Scrollen.",
+   "fr": "Atelier d’horlogerie. Remontez la montre, puis démontez-la en faisant défiler.",
+   "es": "Taller de relojes. Da cuerda al reloj y desmóntalo al desplazarte.",
+   "it": "Laboratorio di orologi. Carica l’orologio e smontalo scorrendo.",
+   "tr": "Saat atölyesi. Saati kurun, kaydırdıkça parçalarına ayırın."
+  },
+  "p_resonanz": {
+   "en": "Loudspeakers. Sound draws patterns in the sand.",
+   "de": "Lautsprecher. Der Ton zeichnet Muster in den Sand.",
+   "fr": "Enceintes. Le son dessine des motifs dans le sable.",
+   "es": "Altavoces. El sonido dibuja figuras en la arena.",
+   "it": "Altoparlanti. Il suono disegna motivi nella sabbia.",
+   "tr": "Hoparlör. Ses, kumda desenler çiziyor."
+  },
+  "p_stoppel": {
+   "en": "Barbershop. Shave the home page clean.",
+   "de": "Barbershop. Rasieren Sie die Startseite frei.",
+   "fr": "Barbier. Rasez la page d’accueil.",
+   "es": "Barbería. Afeita la página de inicio.",
+   "it": "Barbiere. Rasa la pagina iniziale.",
+   "tr": "Berber. Ana sayfayı tıraş edin."
+  },
+  "p_tonlage": {
+   "en": "Ceramics studio. Shape a pot on the wheel.",
+   "de": "Keramikstudio. Formen Sie ein Gefäß auf der Drehscheibe.",
+   "fr": "Atelier de céramique. Façonnez un vase sur le tour.",
+   "es": "Taller de cerámica. Da forma a una vasija en el torno.",
+   "it": "Studio di ceramica. Modella un vaso al tornio.",
+   "tr": "Seramik atölyesi. Çarkta bir kap şekillendirin."
+  },
+  "p_wildwuchs": {
+   "en": "Florist. Every click grows a flower.",
+   "de": "Blumenladen. Jeder Klick lässt eine Blume wachsen.",
+   "fr": "Fleuriste. Chaque clic fait pousser une fleur.",
+   "es": "Floristería. Cada clic hace crecer una flor.",
+   "it": "Fioraio. A ogni clic cresce un fiore.",
+   "tr": "Çiçekçi. Her tıklamada bir çiçek açıyor."
+  },
+  "p_windfluechter": {
+   "en": "Hotel on the Baltic Sea. Scrolling turns morning into night.",
+   "de": "Hotel an der Ostsee. Beim Scrollen wird aus Morgen Nacht.",
+   "fr": "Hôtel au bord de la Baltique. En défilant, le matin devient la nuit.",
+   "es": "Hotel en el Báltico. Al desplazarte, la mañana se vuelve noche.",
+   "it": "Hotel sul Baltico. Scorrendo, il mattino diventa notte.",
+   "tr": "Baltık kıyısında otel. Kaydırdıkça sabah geceye dönüyor."
+  },
+  "abH": {
+   "en": "An ambitious studio for Europe.",
+   "de": "Ein ehrgeiziges Studio für Europa.",
+   "fr": "Un studio ambitieux pour l’Europe.",
+   "es": "Un estudio ambicioso para Europa.",
+   "it": "Uno studio ambizioso per l’Europa.",
+   "tr": "Avrupa için iddialı bir stüdyo."
+  },
+  "abP": {
+   "en": "ORYX is young and has big plans. Design, code and camera come from one place here, so everything fits together in the end.",
+   "de": "ORYX ist jung und hat große Pläne. Gestaltung, Technik und Kamera kommen bei uns aus einer Hand, damit am Ende alles zusammenpasst.",
+   "fr": "ORYX est jeune et voit grand. Design, code et caméra viennent du même endroit, pour que tout s’accorde à la fin.",
+   "es": "ORYX es joven y tiene grandes planes. Diseño, código y cámara salen de un mismo lugar para que al final todo encaje.",
+   "it": "ORYX è giovane e ha grandi progetti. Design, codice e riprese nascono nello stesso posto, così alla fine tutto si accorda.",
+   "tr": "ORYX genç ve büyük planları var. Tasarım, yazılım ve kamera aynı elden çıkıyor, böylece sonunda her şey birbirine uyuyor."
+  },
+  "abP2": {
+   "en": "We are based in Rostock, on the Baltic Sea in Germany. Design, code and advertising work remotely, wherever you are in Europe. To film and take photos we travel to you.",
+   "de": "Wir sitzen in Rostock an der Ostsee. Gestaltung, Technik und Werbung gehen aus der Ferne, egal wo in Europa Sie sind. Zum Drehen und Fotografieren reisen wir zu Ihnen.",
+   "fr": "Nous sommes basés à Rostock, au bord de la mer Baltique, en Allemagne. Le design, le code et la publicité se font à distance, où que vous soyez en Europe. Pour filmer et photographier, nous venons chez vous.",
+   "es": "Estamos en Rostock, a orillas del Báltico, en Alemania. El diseño, el código y la publicidad se hacen a distancia, estés donde estés en Europa. Para grabar y hacer fotos viajamos hasta ti.",
+   "it": "Siamo a Rostock, sul Mar Baltico, in Germania. Design, codice e pubblicità funzionano a distanza, ovunque tu sia in Europa. Per filmare e fotografare veniamo da te.",
+   "tr": "Merkezimiz Almanya’da, Baltık kıyısındaki Rostock’ta. Tasarım, yazılım ve reklamı Avrupa’nın neresinde olursanız olun uzaktan yapıyoruz. Video ve fotoğraf çekimi için size geliyoruz."
+  },
+  "abP3": {
+   "en": "The oryx is an antelope of the Arabian desert. It finds its way where others see only sand. That is why it is our name and our logo.",
+   "de": "Die Oryx ist eine Antilope der arabischen Wüste. Sie findet ihren Weg, wo andere nur Sand sehen. Deshalb ist sie unser Name und unser Logo.",
+   "fr": "L’oryx est une antilope du désert d’Arabie. Il trouve son chemin là où d’autres ne voient que du sable. C’est pourquoi il est notre nom et notre logo.",
+   "es": "El órix es un antílope del desierto de Arabia. Encuentra su camino donde otros solo ven arena. Por eso es nuestro nombre y nuestro logo.",
+   "it": "L’orice è un’antilope del deserto arabico. Trova la strada dove altri vedono solo sabbia. Per questo è il nostro nome e il nostro logo.",
+   "tr": "Oriks, Arabistan çölünde yaşayan bir antiloptur. Başkalarının yalnızca kum gördüğü yerde yolunu bulur. Bu yüzden adımız ve logomuz odur."
+  },
+  "shH": {
+   "en": "People who need photos meet people who can take them.",
+   "de": "Wer etwas fotografiert haben will, trifft hier, wer es kann.",
+   "fr": "Ceux qui ont besoin de photos rencontrent ceux qui savent les faire.",
+   "es": "Quien necesita fotos encuentra a quien sabe hacerlas.",
+   "it": "Chi ha bisogno di foto incontra chi le sa fare.",
+   "tr": "Fotoğrafa ihtiyacı olanlar, çekmeyi bilenlerle burada buluşuyor."
+  },
+  "sh1H": {
+   "en": "You need pictures",
+   "de": "Sie suchen Bilder",
+   "fr": "Vous cherchez des images",
+   "es": "Necesitas fotos",
+   "it": "Ti servono immagini",
+   "tr": "Fotoğrafa ihtiyacınız var"
+  },
+  "sh1P": {
+   "en": "Post your offer for free: what, where and when. We check it before it goes online.",
+   "de": "Stellen Sie Ihr Angebot kostenlos ein: was, wo und wann. Wir prüfen es, bevor es online geht.",
+   "fr": "Publiez votre offre gratuitement : quoi, où et quand. Nous la vérifions avant sa mise en ligne.",
+   "es": "Publica tu oferta gratis: qué, dónde y cuándo. La revisamos antes de publicarla.",
+   "it": "Pubblica gratis la tua offerta: cosa, dove e quando. La controlliamo prima che vada online.",
+   "tr": "İlanınızı ücretsiz verin: ne, nerede, ne zaman. Yayına girmeden önce kontrol ediyoruz."
+  },
+  "sh2H": {
+   "en": "You take pictures",
+   "de": "Sie fotografieren",
+   "fr": "Vous photographiez",
+   "es": "Haces fotos",
+   "it": "Fotografi",
+   "tr": "Fotoğraf çekiyorsunuz"
+  },
+  "sh2P": {
+   "en": "Whether you are a new talent or self-employed, apply with your work. We make sure that job and skills match.",
+   "de": "Ob Talent am Anfang oder selbstständig: Bewerben Sie sich mit Ihren Arbeiten. Wir achten darauf, dass Auftrag und Können zusammenpassen.",
+   "fr": "Jeune talent ou indépendant : présentez votre travail. Nous veillons à ce que la mission corresponde au niveau.",
+   "es": "Seas un talento que empieza o trabajes por tu cuenta, preséntate con tus trabajos. Cuidamos que el encargo encaje con tu nivel.",
+   "it": "Talento agli inizi o libero professionista: candidati con i tuoi lavori. Facciamo in modo che incarico e capacità combacino.",
+   "tr": "Yeni başlayan bir yetenek ya da serbest çalışan olun, işlerinizle başvurun. İşin ve becerinin birbirine uymasına dikkat ediyoruz."
+  },
+  "shCta": {
+   "en": "Go to the shoots",
+   "de": "Zu den Shootings",
+   "fr": "Vers les shootings",
+   "es": "Ir a las sesiones",
+   "it": "Vai agli shooting",
+   "tr": "Çekimlere gidin"
+  },
+  "enH": {
+   "en": "What are you planning?",
+   "de": "Was haben Sie vor?",
+   "fr": "Quel est votre projet ?",
+   "es": "¿Qué tienes en mente?",
+   "it": "Che cosa hai in mente?",
+   "tr": "Ne planlıyorsunuz?"
+  },
+  "agH": {
+   "en": "Ask the agent yourself.",
+   "de": "Fragen Sie den Agenten selbst.",
+   "fr": "Interrogez l’agent vous-même.",
+   "es": "Pregunta tú al agente.",
+   "it": "Fai una domanda all’agente.",
+   "tr": "Asistana kendiniz sorun."
+  },
+  "agP": {
+   "en": "This is how an AI agent could answer on WhatsApp for a restaurant. Choose a language and tap a question.",
+   "de": "So kann ein KI-Agent auf WhatsApp für ein Restaurant antworten. Wählen Sie eine Sprache und tippen Sie auf eine Frage.",
+   "fr": "Voici comment un agent IA pourrait répondre sur WhatsApp pour un restaurant. Choisissez une langue et touchez une question.",
+   "es": "Así podría responder un agente de IA en WhatsApp para un restaurante. Elige un idioma y toca una pregunta.",
+   "it": "Così potrebbe rispondere un agente IA su WhatsApp per un ristorante. Scegli una lingua e tocca una domanda.",
+   "tr": "Bir yapay zekâ asistanı bir restoran adına WhatsApp’ta böyle yanıt verebilir. Bir dil seçin ve bir soruya dokunun."
+  },
+  "ag1": {
+   "en": "Knows your prices, hours and rules, because we set it up with your information",
+   "de": "Kennt Ihre Preise, Zeiten und Regeln, weil wir ihn mit Ihren Angaben einrichten",
+   "fr": "Connaît vos prix, vos horaires et vos règles, car nous le configurons avec vos informations",
+   "es": "Conoce tus precios, horarios y normas porque lo configuramos con tus datos",
+   "it": "Conosce prezzi, orari e regole perché lo configuriamo con le tue informazioni",
+   "tr": "Fiyatlarınızı, saatlerinizi ve kurallarınızı bilir, çünkü onu sizin bilgilerinizle kuruyoruz"
+  },
+  "ag2": {
+   "en": "Says openly that it is an AI",
+   "de": "Sagt offen, dass er eine KI ist",
+   "fr": "Dit ouvertement qu’il est une IA",
+   "es": "Dice abiertamente que es una IA",
+   "it": "Dice apertamente di essere un’IA",
+   "tr": "Yapay zekâ olduğunu açıkça söyler"
+  },
+  "ag3": {
+   "en": "Brings in a person when it does not know the answer",
+   "de": "Holt einen Menschen dazu, wenn er nicht weiterweiß",
+   "fr": "Fait appel à une personne quand il ne sait pas répondre",
+   "es": "Llama a una persona cuando no sabe la respuesta",
+   "it": "Chiama una persona quando non sa rispondere",
+   "tr": "Yanıtı bilmediğinde bir insanı devreye sokar"
+  },
+  "agBot": {
+   "en": "AI assistant",
+   "de": "KI-Assistent",
+   "fr": "Assistant IA",
+   "es": "Asistente de IA",
+   "it": "Assistente IA",
+   "tr": "Yapay zekâ asistanı"
+  },
+  "agCta": {
+   "en": "An agent for my business",
+   "de": "Agenten für mein Geschäft",
+   "fr": "Un agent pour mon commerce",
+   "es": "Un agente para mi negocio",
+   "it": "Un agente per la mia attività",
+   "tr": "İşletmem için bir asistan"
+  },
+  "agNote": {
+   "en": "Example conversation. The restaurant is invented and the answers are scripted.",
+   "de": "Beispielgespräch. Das Restaurant ist erfunden, die Antworten sind vorgeschrieben.",
+   "fr": "Conversation d’exemple. Le restaurant est inventé et les réponses sont écrites à l’avance.",
+   "es": "Conversación de ejemplo. El restaurante es inventado y las respuestas están preparadas.",
+   "it": "Conversazione di esempio. Il ristorante è inventato e le risposte sono già scritte.",
+   "tr": "Örnek görüşme. Restoran hayalidir, yanıtlar önceden yazılmıştır."
+  },
+  "pjH": {
+   "en": "Twelve websites that do something.",
+   "de": "Zwölf Websites, die etwas tun.",
+   "fr": "Douze sites qui font quelque chose.",
+   "es": "Doce webs que hacen algo.",
+   "it": "Dodici siti che fanno qualcosa.",
+   "tr": "Bir şeyler yapan on iki web sitesi."
+  },
+  "pjP": {
+   "en": "All companies here are invented, but the sites are real. We designed and programmed them ourselves to show what is possible. Open one and touch it. The texts inside are in German.",
+   "de": "Alle Firmen hier sind erfunden, die Seiten sind echt. Wir haben sie selbst gestaltet und programmiert, um zu zeigen, was möglich ist. Öffnen Sie eine und fassen Sie sie an.",
+   "fr": "Toutes ces entreprises sont inventées, mais les sites sont réels. Nous les avons conçus et programmés nous-mêmes pour montrer ce qui est possible. Ouvrez-en un et touchez-le. Les textes sont en allemand.",
+   "es": "Todas las empresas son inventadas, pero las webs son reales. Las diseñamos y programamos nosotros para mostrar lo que es posible. Abre una y tócala. Los textos están en alemán.",
+   "it": "Tutte le aziende sono inventate, ma i siti sono veri. Li abbiamo progettati e programmati noi per mostrare che cosa è possibile. Aprine uno e toccalo. I testi sono in tedesco.",
+   "tr": "Buradaki firmaların hepsi hayali, siteler gerçek. Neyin mümkün olduğunu göstermek için kendimiz tasarlayıp programladık. Birini açın ve dokunun. İçlerindeki metinler Almancadır."
+  },
+  "pjE": {
+   "en": "Your company is not invented. Even better.",
+   "de": "Ihre Firma ist nicht erfunden. Umso besser.",
+   "fr": "Votre entreprise, elle, n’est pas inventée. Tant mieux.",
+   "es": "Tu empresa no es inventada. Mejor todavía.",
+   "it": "La tua azienda non è inventata. Ancora meglio.",
+   "tr": "Sizin firmanız hayali değil. Daha da iyi."
+  },
+  "pjSv": {
+   "en": "What our websites can do",
+   "de": "Was eine Website bei uns kann",
+   "fr": "Ce que nos sites savent faire",
+   "es": "Qué pueden hacer nuestras webs",
+   "it": "Che cosa sanno fare i nostri siti",
+   "tr": "Web sitelerimiz neler yapabilir"
+  },
+  "pjPx": {
+   "en": "Website prices",
+   "de": "Preise für Websites",
+   "fr": "Tarifs des sites web",
+   "es": "Precios de webs",
+   "it": "Prezzi dei siti web",
+   "tr": "Web sitesi fiyatları"
+  },
+  "pH": {
+   "en": "Clear prices. Cancel monthly.",
+   "de": "Klare Preise. Monatlich kündbar.",
+   "fr": "Des prix clairs. Résiliable chaque mois.",
+   "es": "Precios claros. Cancelación mensual.",
+   "it": "Prezzi chiari. Disdici ogni mese.",
+   "tr": "Net fiyatlar. Her ay iptal edilebilir."
+  },
+  "pkP": {
+   "en": "Packages for regular content and a price for every single service.",
+   "de": "Pakete für laufenden Content und ein Preis für jede einzelne Leistung.",
+   "fr": "Des forfaits pour du contenu régulier et un prix pour chaque service.",
+   "es": "Paquetes para contenido continuo y un precio para cada servicio.",
+   "it": "Pacchetti per contenuti regolari e un prezzo per ogni servizio.",
+   "tr": "Düzenli içerik için paketler ve her hizmet için ayrı fiyat."
+  },
+  "toPk": {
+   "en": "Packages",
+   "de": "Pakete",
+   "fr": "Forfaits",
+   "es": "Paquetes",
+   "it": "Pacchetti",
+   "tr": "Paketler"
+  },
+  "toPx": {
+   "en": "Single services",
+   "de": "Einzelne Leistungen",
+   "fr": "Services à l’unité",
+   "es": "Servicios sueltos",
+   "it": "Singoli servizi",
+   "tr": "Tek tek hizmetler"
+  },
+  "prE": {
+   "en": "You tell us what you need. We tell you what it costs.",
+   "de": "Sie sagen uns, was Sie brauchen. Wir sagen Ihnen, was es kostet.",
+   "fr": "Vous nous dites ce qu’il vous faut. Nous vous disons ce que cela coûte.",
+   "es": "Tú nos dices qué necesitas. Nosotros te decimos cuánto cuesta.",
+   "it": "Tu ci dici che cosa ti serve. Noi ti diciamo quanto costa.",
+   "tr": "Siz neye ihtiyacınız olduğunu söyleyin, biz fiyatını söyleyelim."
+  },
+  "pxFrom": {
+   "en": "from",
+   "de": "ab",
+   "fr": "dès",
+   "es": "desde",
+   "it": "da",
+   "tr": "başlangıç"
+  },
+  "pxH": {
+   "en": "Every service on its own.",
+   "de": "Jede Leistung einzeln.",
+   "fr": "Chaque service à l’unité.",
+   "es": "Cada servicio por separado.",
+   "it": "Ogni servizio da solo.",
+   "tr": "Her hizmet tek başına."
+  },
+  "pxP": {
+   "en": "You get the exact fixed price after a short talk, before we start.",
+   "de": "Den genauen Festpreis bekommen Sie nach einem kurzen Gespräch, bevor wir anfangen.",
+   "fr": "Vous recevez le prix fixe exact après un court échange, avant que nous commencions.",
+   "es": "El precio fijo exacto lo recibes tras una breve conversación, antes de empezar.",
+   "it": "Il prezzo fisso esatto arriva dopo un breve colloquio, prima di iniziare.",
+   "tr": "Kesin sabit fiyatı kısa bir görüşmeden sonra, işe başlamadan önce alırsınız."
+  },
+  "choose": {
+   "en": "Choose",
+   "de": "Auswählen",
+   "fr": "Choisir",
+   "es": "Elegir",
+   "it": "Scegli",
+   "tr": "Seçin"
+  },
+  "once": {
+   "en": "one-time",
+   "de": "einmalig",
+   "fr": "une fois",
+   "es": "pago único",
+   "it": "una tantum",
+   "tr": "tek seferlik"
+  },
+  "pm": {
+   "en": "per month",
+   "de": "pro Monat",
+   "fr": "par mois",
+   "es": "al mes",
+   "it": "al mese",
+   "tr": "aylık"
+  },
+  "consent": {
+   "en": "By sending you agree that we use your details to handle your request.",
+   "de": "Mit dem Absenden stimmen Sie zu, dass wir Ihre Angaben zur Bearbeitung der Anfrage verwenden.",
+   "fr": "En envoyant ce formulaire, vous acceptez que nous utilisions vos données pour traiter votre demande.",
+   "es": "Al enviar aceptas que usemos tus datos para atender tu solicitud.",
+   "it": "Inviando accetti che usiamo i tuoi dati per gestire la richiesta.",
+   "tr": "Göndererek bilgilerinizi talebinizi işlemek için kullanmamızı kabul edersiniz."
+  },
+  "dsLink": {
+   "en": "Privacy",
+   "de": "Datenschutz",
+   "fr": "Confidentialité",
+   "es": "Privacidad",
+   "it": "Privacy",
+   "tr": "Gizlilik"
+  },
+  "gH": {
+   "en": "Your shop, filmed for free.",
+   "de": "Ihr Laden, gratis gefilmt.",
+   "fr": "Votre commerce, filmé gratuitement.",
+   "es": "Tu negocio, grabado gratis.",
+   "it": "Il tuo negozio, filmato gratis.",
+   "tr": "İşletmeniz ücretsiz filme alınsın."
+  },
+  "gP": {
+   "en": "For the first 20 businesses in Rostock we shoot a finished reel. Free and without a contract.",
+   "de": "Für die ersten 20 Geschäfte in Rostock drehen wir ein fertiges Reel. Kostenlos und ohne Vertrag.",
+   "fr": "Pour les 20 premiers commerces de Rostock, nous tournons un reel prêt à publier. Gratuit et sans contrat.",
+   "es": "Para los primeros 20 negocios de Rostock grabamos un reel terminado. Gratis y sin contrato.",
+   "it": "Per i primi 20 negozi di Rostock giriamo un reel finito. Gratis e senza contratto.",
+   "tr": "Rostock’taki ilk 20 işletme için hazır bir reels çekiyoruz. Ücretsiz ve sözleşmesiz."
+  },
+  "gLeft": {
+   "en": "of 20 places free",
+   "de": "von 20 Plätzen frei",
+   "fr": "places libres sur 20",
+   "es": "de 20 plazas libres",
+   "it": "di 20 posti liberi",
+   "tr": "/ 20 boş yer"
+  },
+  "gNote": {
+   "en": "First come, first filmed.",
+   "de": "Wer zuerst kommt, wird zuerst gefilmt.",
+   "fr": "Premier arrivé, premier filmé.",
+   "es": "Se graba por orden de llegada.",
+   "it": "Chi arriva prima, viene filmato prima.",
+   "tr": "İlk gelen ilk çekilir."
+  },
+  "gL1": {
+   "en": "Shot right in your shop, about one hour",
+   "de": "Dreh direkt bei Ihnen im Laden, etwa eine Stunde",
+   "fr": "Tournage dans votre commerce, environ une heure",
+   "es": "Grabación en tu local, más o menos una hora",
+   "it": "Riprese nel tuo negozio, circa un’ora",
+   "tr": "Doğrudan işletmenizde çekim, yaklaşık bir saat"
+  },
+  "gL2": {
+   "en": "One fully edited reel with music and subtitles",
+   "de": "Ein fertig geschnittenes Reel mit Musik und Untertiteln",
+   "fr": "Un reel monté avec musique et sous-titres",
+   "es": "Un reel editado con música y subtítulos",
+   "it": "Un reel montato con musica e sottotitoli",
+   "tr": "Müzikli ve altyazılı, kurgulanmış bir reels"
+  },
+  "gL3": {
+   "en": "For Instagram and TikTok, free for you to use",
+   "de": "Für Instagram und TikTok, Sie dürfen es frei nutzen",
+   "fr": "Pour Instagram et TikTok, utilisation libre",
+   "es": "Para Instagram y TikTok, úsalo libremente",
+   "it": "Per Instagram e TikTok, lo usi liberamente",
+   "tr": "Instagram ve TikTok için, serbestçe kullanabilirsiniz"
+  },
+  "gL4": {
+   "en": "No contract, no subscription, no hidden costs",
+   "de": "Kein Vertrag, kein Abo, keine versteckten Kosten",
+   "fr": "Sans contrat, sans abonnement, sans frais cachés",
+   "es": "Sin contrato, sin suscripción, sin costes ocultos",
+   "it": "Nessun contratto, nessun abbonamento, nessun costo nascosto",
+   "tr": "Sözleşme yok, abonelik yok, gizli masraf yok"
+  },
+  "gS1": {
+   "en": "Your business",
+   "de": "Ihr Geschäft",
+   "fr": "Votre commerce",
+   "es": "Tu negocio",
+   "it": "La tua attività",
+   "tr": "İşletmeniz"
+  },
+  "gS2": {
+   "en": "What should we show?",
+   "de": "Was sollen wir zeigen?",
+   "fr": "Que devons-nous montrer ?",
+   "es": "¿Qué debemos mostrar?",
+   "it": "Che cosa dobbiamo mostrare?",
+   "tr": "Neyi gösterelim?"
+  },
+  "gS3": {
+   "en": "Contact",
+   "de": "Kontakt",
+   "fr": "Contact",
+   "es": "Contacto",
+   "it": "Contatti",
+   "tr": "İletişim"
+  },
+  "gT1": {
+   "en": "Café",
+   "de": "Café",
+   "fr": "Café",
+   "es": "Cafetería",
+   "it": "Bar o caffè",
+   "tr": "Kafe"
+  },
+  "gT2": {
+   "en": "Restaurant",
+   "de": "Restaurant",
+   "fr": "Restaurant",
+   "es": "Restaurante",
+   "it": "Ristorante",
+   "tr": "Restoran"
+  },
+  "gT3": {
+   "en": "Hairdresser or barber",
+   "de": "Friseur oder Barber",
+   "fr": "Coiffeur ou barbier",
+   "es": "Peluquería o barbería",
+   "it": "Parrucchiere o barbiere",
+   "tr": "Kuaför veya berber"
+  },
+  "gT4": {
+   "en": "Beauty or nails",
+   "de": "Beauty oder Nails",
+   "fr": "Beauté ou ongles",
+   "es": "Belleza o uñas",
+   "it": "Estetica o unghie",
+   "tr": "Güzellik veya tırnak"
+  },
+  "gT5": {
+   "en": "Shop",
+   "de": "Laden",
+   "fr": "Boutique",
+   "es": "Tienda",
+   "it": "Negozio",
+   "tr": "Mağaza"
+  },
+  "gT6": {
+   "en": "Other",
+   "de": "Sonstiges",
+   "fr": "Autre",
+   "es": "Otro",
+   "it": "Altro",
+   "tr": "Diğer"
+  },
+  "gShop": {
+   "en": "Business name",
+   "de": "Name des Geschäfts",
+   "fr": "Nom du commerce",
+   "es": "Nombre del negocio",
+   "it": "Nome dell’attività",
+   "tr": "İşletme adı"
+  },
+  "gAdr": {
+   "en": "Address in Rostock",
+   "de": "Adresse in Rostock",
+   "fr": "Adresse à Rostock",
+   "es": "Dirección en Rostock",
+   "it": "Indirizzo a Rostock",
+   "tr": "Rostock’taki adres"
+  },
+  "gWish": {
+   "en": "Your idea, optional",
+   "de": "Ihre Idee, optional",
+   "fr": "Votre idée, facultatif",
+   "es": "Tu idea, opcional",
+   "it": "La tua idea, facoltativo",
+   "tr": "Fikriniz, isteğe bağlı"
+  },
+  "gWishPh": {
+   "en": "Our breakfast, the team, the evening atmosphere …",
+   "de": "Unser Frühstück, das Team, die Atmosphäre am Abend …",
+   "fr": "Notre petit-déjeuner, l’équipe, l’ambiance du soir …",
+   "es": "Nuestro desayuno, el equipo, el ambiente de la noche …",
+   "it": "La nostra colazione, il team, l’atmosfera della sera …",
+   "tr": "Kahvaltımız, ekip, akşam atmosferi …"
+  },
+  "gWhen": {
+   "en": "Best time to film:",
+   "de": "Beste Drehzeit:",
+   "fr": "Meilleur moment pour filmer :",
+   "es": "Mejor momento para grabar:",
+   "it": "Momento migliore per filmare:",
+   "tr": "Çekim için en uygun zaman:"
+  },
+  "am": {
+   "en": "Morning",
+   "de": "Vormittag",
+   "fr": "Matin",
+   "es": "Mañana",
+   "it": "Mattina",
+   "tr": "Sabah"
+  },
+  "pmS": {
+   "en": "Afternoon",
+   "de": "Nachmittag",
+   "fr": "Après-midi",
+   "es": "Tarde",
+   "it": "Pomeriggio",
+   "tr": "Öğleden sonra"
+  },
+  "gEve": {
+   "en": "Evening",
+   "de": "Abend",
+   "fr": "Soir",
+   "es": "Noche",
+   "it": "Sera",
+   "tr": "Akşam"
+  },
+  "lName": {
+   "en": "Name",
+   "de": "Name",
+   "fr": "Nom",
+   "es": "Nombre",
+   "it": "Nome",
+   "tr": "Ad"
+  },
+  "gMail": {
+   "en": "Email",
+   "de": "Mail",
+   "fr": "E-mail",
+   "es": "E-mail",
+   "it": "E-mail",
+   "tr": "E-posta"
+  },
+  "gTel": {
+   "en": "Phone or WhatsApp, optional",
+   "de": "Telefon oder WhatsApp, optional",
+   "fr": "Téléphone ou WhatsApp, facultatif",
+   "es": "Teléfono o WhatsApp, opcional",
+   "it": "Telefono o WhatsApp, facoltativo",
+   "tr": "Telefon veya WhatsApp, isteğe bağlı"
+  },
+  "gIg": {
+   "en": "Instagram, optional",
+   "de": "Instagram, optional",
+   "fr": "Instagram, facultatif",
+   "es": "Instagram, opcional",
+   "it": "Instagram, facoltativo",
+   "tr": "Instagram, isteğe bağlı"
+  },
+  "gSend": {
+   "en": "Claim my free spot",
+   "de": "Gratis-Platz sichern",
+   "fr": "Réserver ma place gratuite",
+   "es": "Reservar mi plaza gratis",
+   "it": "Prenota il mio posto gratis",
+   "tr": "Ücretsiz yerimi ayırt"
+  },
+  "gWait": {
+   "en": "Join the waiting list",
+   "de": "Auf die Warteliste",
+   "fr": "S’inscrire sur la liste d’attente",
+   "es": "Entrar en la lista de espera",
+   "it": "Iscriviti alla lista d’attesa",
+   "tr": "Bekleme listesine yazıl"
+  },
+  "gFull": {
+   "en": "All 20 spots are taken. Leave your details and we put you on the waiting list.",
+   "de": "Alle 20 Plätze sind vergeben. Tragen Sie sich trotzdem ein, dann kommen Sie auf die Warteliste.",
+   "fr": "Les 20 places sont prises. Laissez vos coordonnées et nous vous mettons sur la liste d’attente.",
+   "es": "Las 20 plazas están ocupadas. Deja tus datos y te ponemos en la lista de espera.",
+   "it": "Tutti i 20 posti sono presi. Lascia i tuoi dati e ti mettiamo in lista d’attesa.",
+   "tr": "20 yerin tamamı doldu. Bilgilerinizi bırakın, sizi bekleme listesine alalım."
+  },
+  "gOkH": {
+   "en": "Thank you. Your spot is requested.",
+   "de": "Danke. Ihr Platz ist angefragt.",
+   "fr": "Merci. Votre place est demandée.",
+   "es": "Gracias. Tu plaza está solicitada.",
+   "it": "Grazie. Il tuo posto è richiesto.",
+   "tr": "Teşekkürler. Yeriniz için talebiniz alındı."
+  },
+  "gOkName": {
+   "en": "Thank you, %s. Your spot is requested.",
+   "de": "Danke, %s. Ihr Platz ist angefragt.",
+   "fr": "Merci, %s. Votre place est demandée.",
+   "es": "Gracias, %s. Tu plaza está solicitada.",
+   "it": "Grazie, %s. Il tuo posto è richiesto.",
+   "tr": "Teşekkürler, %s. Yeriniz için talebiniz alındı."
+  },
+  "gOkP": {
+   "en": "We will get back to you within 48 hours to set a shoot date.",
+   "de": "Wir melden uns innerhalb von 48 Stunden und machen einen Drehtermin aus.",
+   "fr": "Nous revenons vers vous sous 48 heures pour fixer une date.",
+   "es": "Te escribimos en 48 horas para fijar la fecha.",
+   "it": "Ti scriviamo entro 48 ore per fissare una data.",
+   "tr": "48 saat içinde size dönüp çekim günü belirliyoruz."
+  },
+  "geShop": {
+   "en": "Please enter your business name.",
+   "de": "Bitte nennen Sie den Namen Ihres Geschäfts.",
+   "fr": "Veuillez indiquer le nom de votre commerce.",
+   "es": "Escribe el nombre de tu negocio.",
+   "it": "Inserisci il nome della tua attività.",
+   "tr": "Lütfen işletmenizin adını yazın."
+  },
+  "geAdr": {
+   "en": "Please enter the address of your business.",
+   "de": "Bitte geben Sie die Adresse Ihres Geschäfts an.",
+   "fr": "Veuillez indiquer l’adresse de votre commerce.",
+   "es": "Escribe la dirección de tu negocio.",
+   "it": "Inserisci l’indirizzo della tua attività.",
+   "tr": "Lütfen işletmenizin adresini yazın."
+  },
+  "eName": {
+   "en": "Please enter your name.",
+   "de": "Bitte geben Sie Ihren Namen ein.",
+   "fr": "Veuillez indiquer votre nom.",
+   "es": "Escribe tu nombre.",
+   "it": "Inserisci il tuo nome.",
+   "tr": "Lütfen adınızı yazın."
+  },
+  "eMail": {
+   "en": "Please check the email address, for example name@shop.com.",
+   "de": "Bitte prüfen Sie die Mailadresse, zum Beispiel name@laden.de.",
+   "fr": "Veuillez vérifier l’adresse e-mail, par exemple nom@boutique.com.",
+   "es": "Revisa el e-mail, por ejemplo nombre@tienda.com.",
+   "it": "Controlla l’indirizzo e-mail, per esempio nome@negozio.com.",
+   "tr": "Lütfen e-posta adresini kontrol edin, örneğin ad@magaza.com."
+  },
+  "sending": {
+   "en": "Sending",
+   "de": "Wird gesendet",
+   "fr": "Envoi en cours",
+   "es": "Enviando",
+   "it": "Invio in corso",
+   "tr": "Gönderiliyor"
+  },
+  "fail": {
+   "en": "Sending did not work. Please write directly to",
+   "de": "Senden hat nicht geklappt. Bitte schreiben Sie direkt an",
+   "fr": "L’envoi n’a pas fonctionné. Écrivez-nous directement à",
+   "es": "No se pudo enviar. Escribe directamente a",
+   "it": "Invio non riuscito. Scrivi direttamente a",
+   "tr": "Gönderilemedi. Lütfen doğrudan şu adrese yazın:"
+  },
+  "wzH": {
+   "en": "Free tools for your profile.",
+   "de": "Gratis-Werkzeuge für Ihren Auftritt.",
+   "fr": "Des outils gratuits pour votre profil.",
+   "es": "Herramientas gratis para tu perfil.",
+   "it": "Strumenti gratuiti per il tuo profilo.",
+   "tr": "Profiliniz için ücretsiz araçlar."
+  },
+  "wzP": {
+   "en": "Test your profile, collect reel ideas, write your bio. No sign-up, and nothing is sent.",
+   "de": "Testen Sie Ihr Profil, sammeln Sie Reel-Ideen, schreiben Sie Ihre Bio. Ohne Anmeldung, und nichts wird gesendet.",
+   "fr": "Testez votre profil, trouvez des idées de reels, écrivez votre bio. Sans inscription, et rien n’est envoyé.",
+   "es": "Prueba tu perfil, reúne ideas para reels, escribe tu bio. Sin registro, y no se envía nada.",
+   "it": "Metti alla prova il profilo, raccogli idee per i reel, scrivi la bio. Senza registrazione, e non viene inviato nulla.",
+   "tr": "Profilinizi test edin, reels fikirleri toplayın, biyografinizi yazın. Kayıt yok ve hiçbir şey gönderilmiyor."
+  },
+  "fsH": {
+   "en": "How strong is your presence?",
+   "de": "Wie stark ist Ihr Auftritt?",
+   "fr": "Votre présence est-elle forte ?",
+   "es": "¿Qué fuerza tiene tu presencia?",
+   "it": "Quanto è forte la tua presenza?",
+   "tr": "Görünürlüğünüz ne kadar güçlü?"
+  },
+  "fsP": {
+   "en": "Six short questions, a result in seconds. Nothing is stored or sent.",
+   "de": "Sechs kurze Fragen, ein Ergebnis in Sekunden. Nichts wird gespeichert oder gesendet.",
+   "fr": "Six courtes questions, un résultat en quelques secondes. Rien n’est enregistré ni envoyé.",
+   "es": "Seis preguntas cortas, un resultado en segundos. No se guarda ni se envía nada.",
+   "it": "Sei brevi domande, un risultato in pochi secondi. Nulla viene salvato o inviato.",
+   "tr": "Altı kısa soru, saniyeler içinde sonuç. Hiçbir şey kaydedilmez veya gönderilmez."
+  },
+  "fsHint": {
+   "en": "Self-assessment, not an automatic scan",
+   "de": "Selbsteinschätzung, kein automatischer Scan",
+   "fr": "Auto-évaluation, pas d’analyse automatique",
+   "es": "Autoevaluación, no un análisis automático",
+   "it": "Autovalutazione, non un’analisi automatica",
+   "tr": "Kendi değerlendirmeniz, otomatik tarama değil"
+  },
+  "q1": {
+   "en": "Do you post at least once a week?",
+   "de": "Posten Sie mindestens einmal pro Woche?",
+   "fr": "Publiez-vous au moins une fois par semaine ?",
+   "es": "¿Publicas al menos una vez por semana?",
+   "it": "Pubblichi almeno una volta a settimana?",
+   "tr": "Haftada en az bir kez paylaşım yapıyor musunuz?"
+  },
+  "q1s": {
+   "en": "Consistency beats perfection",
+   "de": "Regelmäßigkeit zählt mehr als Perfektion",
+   "fr": "La régularité compte plus que la perfection",
+   "es": "La constancia vale más que la perfección",
+   "it": "La costanza conta più della perfezione",
+   "tr": "Düzen, kusursuzluktan önemlidir"
+  },
+  "q2": {
+   "en": "Was there a reel in the last 30 days?",
+   "de": "Gab es in den letzten 30 Tagen ein Reel?",
+   "fr": "Y a-t-il eu un reel ces 30 derniers jours ?",
+   "es": "¿Hubo un reel en los últimos 30 días?",
+   "it": "C’è stato un reel negli ultimi 30 giorni?",
+   "tr": "Son 30 günde bir reels paylaştınız mı?"
+  },
+  "q2s": {
+   "en": "Videos reach the most new people",
+   "de": "Videos erreichen die meisten neuen Leute",
+   "fr": "Les vidéos touchent le plus de nouvelles personnes",
+   "es": "Los vídeos llegan a más gente nueva",
+   "it": "I video raggiungono più persone nuove",
+   "tr": "En çok yeni kişiye videolar ulaşır"
+  },
+  "q3": {
+   "en": "Are location and opening hours in your bio?",
+   "de": "Stehen Ort und Öffnungszeiten in Ihrer Bio?",
+   "fr": "Le lieu et les horaires figurent-ils dans votre bio ?",
+   "es": "¿Tu bio incluye dirección y horario?",
+   "it": "Nella bio ci sono luogo e orari?",
+   "tr": "Biyografinizde yer ve çalışma saatleri var mı?"
+  },
+  "q3s": {
+   "en": "Guests want to know where and when right away",
+   "de": "Gäste wollen sofort wissen, wo und wann",
+   "fr": "Les clients veulent savoir tout de suite où et quand",
+   "es": "Los clientes quieren saber enseguida dónde y cuándo",
+   "it": "I clienti vogliono sapere subito dove e quando",
+   "tr": "Müşteriler nerede ve ne zaman olduğunu hemen bilmek ister"
+  },
+  "q4": {
+   "en": "Do you reply to Google reviews?",
+   "de": "Antworten Sie auf Google Bewertungen?",
+   "fr": "Répondez-vous aux avis Google ?",
+   "es": "¿Respondes a las reseñas de Google?",
+   "it": "Rispondi alle recensioni su Google?",
+   "tr": "Google yorumlarına yanıt veriyor musunuz?"
+  },
+  "q4s": {
+   "en": "Replies show that guests matter to you",
+   "de": "Antworten zeigen, dass Ihnen Gäste wichtig sind",
+   "fr": "Répondre montre que vos clients comptent",
+   "es": "Responder demuestra que tus clientes te importan",
+   "it": "Rispondere mostra che i clienti contano",
+   "tr": "Yanıtlar, müşterilerinize değer verdiğinizi gösterir"
+  },
+  "q5": {
+   "en": "Are your Google photos less than three months old?",
+   "de": "Sind Ihre Google Fotos jünger als drei Monate?",
+   "fr": "Vos photos Google ont-elles moins de trois mois ?",
+   "es": "¿Tus fotos de Google tienen menos de tres meses?",
+   "it": "Le tue foto su Google hanno meno di tre mesi?",
+   "tr": "Google fotoğraflarınız üç aydan yeni mi?"
+  },
+  "q5s": {
+   "en": "Old photos make a shop look old",
+   "de": "Alte Fotos wirken wie ein alter Laden",
+   "fr": "De vieilles photos vieillissent un commerce",
+   "es": "Las fotos viejas envejecen el negocio",
+   "it": "Le foto vecchie fanno sembrare vecchio il negozio",
+   "tr": "Eski fotoğraflar işletmeyi eski gösterir"
+  },
+  "q6": {
+   "en": "Does your feed have a consistent look?",
+   "de": "Hat Ihr Feed einen einheitlichen Look?",
+   "fr": "Votre feed a-t-il un style cohérent ?",
+   "es": "¿Tu feed tiene un estilo coherente?",
+   "it": "Il tuo feed ha uno stile coerente?",
+   "tr": "Akışınızın tutarlı bir görünümü var mı?"
+  },
+  "q6s": {
+   "en": "Colours and type people recognise",
+   "de": "Farben und Schrift, die man wiedererkennt",
+   "fr": "Des couleurs et une typographie que l’on reconnaît",
+   "es": "Colores y tipografía que se reconocen",
+   "it": "Colori e caratteri che si riconoscono",
+   "tr": "Tanınan renkler ve yazı tipi"
+  },
+  "yes": {
+   "en": "Yes",
+   "de": "Ja",
+   "fr": "Oui",
+   "es": "Sí",
+   "it": "Sì",
+   "tr": "Evet"
+  },
+  "no": {
+   "en": "No",
+   "de": "Nein",
+   "fr": "Non",
+   "es": "No",
+   "it": "No",
+   "tr": "Hayır"
+  },
+  "of": {
+   "en": "of 100",
+   "de": "von 100",
+   "fr": "sur 100",
+   "es": "de 100",
+   "it": "su 100",
+   "tr": "/ 100"
+  },
+  "v0": {
+   "en": "Answer the questions",
+   "de": "Beantworten Sie die Fragen",
+   "fr": "Répondez aux questions",
+   "es": "Responde a las preguntas",
+   "it": "Rispondi alle domande",
+   "tr": "Soruları yanıtlayın"
+  },
+  "v1": {
+   "en": "Lots of potential here",
+   "de": "Da steckt viel Potenzial drin",
+   "fr": "Il y a beaucoup de potentiel",
+   "es": "Aquí hay mucho potencial",
+   "it": "Qui c’è molto potenziale",
+   "tr": "Burada büyük potansiyel var"
+  },
+  "v2": {
+   "en": "Good start, room to grow",
+   "de": "Guter Start, mit Luft nach oben",
+   "fr": "Bon début, avec de la marge",
+   "es": "Buen comienzo, con margen de mejora",
+   "it": "Buon inizio, con margine di crescita",
+   "tr": "İyi başlangıç, gelişmeye açık"
+  },
+  "v3": {
+   "en": "Strong. Keep it going",
+   "de": "Stark. Jetzt dranbleiben",
+   "fr": "Très bien. Continuez ainsi",
+   "es": "Muy bien. Sigue así",
+   "it": "Ottimo. Continua così",
+   "tr": "Çok iyi. Böyle devam"
+  },
+  "vPart": {
+   "en": "A few questions left",
+   "de": "Noch ein paar Fragen offen",
+   "fr": "Encore quelques questions",
+   "es": "Quedan algunas preguntas",
+   "it": "Ancora qualche domanda",
+   "tr": "Birkaç soru kaldı"
+  },
+  "tip1": {
+   "en": "A fixed posting rhythm, at least once a week",
+   "de": "Ein fester Posting-Rhythmus, mindestens einmal pro Woche",
+   "fr": "Un rythme de publication fixe, au moins une fois par semaine",
+   "es": "Un ritmo fijo de publicación, al menos una vez por semana",
+   "it": "Un ritmo fisso di pubblicazione, almeno una volta a settimana",
+   "tr": "Düzenli paylaşım, haftada en az bir kez"
+  },
+  "tip2": {
+   "en": "Plan reels, they reach the most new people",
+   "de": "Reels einplanen, sie erreichen die meisten neuen Leute",
+   "fr": "Prévoyez des reels, ils touchent le plus de nouvelles personnes",
+   "es": "Planifica reels, son los que llegan a más gente nueva",
+   "it": "Prevedi dei reel, raggiungono più persone nuove",
+   "tr": "Reels planlayın, en çok yeni kişiye onlar ulaşır"
+  },
+  "tip3": {
+   "en": "Put location and opening hours in your bio",
+   "de": "Ort und Öffnungszeiten in die Bio schreiben",
+   "fr": "Indiquez le lieu et les horaires dans la bio",
+   "es": "Pon la dirección y el horario en la bio",
+   "it": "Scrivi luogo e orari nella bio",
+   "tr": "Yeri ve çalışma saatlerini biyografiye yazın"
+  },
+  "tip4": {
+   "en": "Reply briefly to every Google review",
+   "de": "Auf jede Google Bewertung kurz antworten",
+   "fr": "Répondez brièvement à chaque avis Google",
+   "es": "Responde brevemente a cada reseña de Google",
+   "it": "Rispondi in breve a ogni recensione su Google",
+   "tr": "Her Google yorumuna kısaca yanıt verin"
+  },
+  "tip5": {
+   "en": "Upload new photos to your Google profile",
+   "de": "Neue Fotos im Google Profil hochladen",
+   "fr": "Ajoutez de nouvelles photos à la fiche Google",
+   "es": "Sube fotos nuevas al perfil de Google",
+   "it": "Carica nuove foto sul profilo Google",
+   "tr": "Google profiline yeni fotoğraflar yükleyin"
+  },
+  "tip6": {
+   "en": "One consistent look with fixed colours and fonts",
+   "de": "Ein einheitlicher Look mit festen Farben und Schriften",
+   "fr": "Un style unique avec des couleurs et des polices fixes",
+   "es": "Un estilo único con colores y tipografías fijos",
+   "it": "Uno stile unico con colori e caratteri fissi",
+   "tr": "Sabit renk ve yazı tipleriyle tek bir görünüm"
+  },
+  "scta": {
+   "en": "Discuss my result",
+   "de": "Ergebnis besprechen",
+   "fr": "Parler de mon résultat",
+   "es": "Comentar mi resultado",
+   "it": "Parliamo del risultato",
+   "tr": "Sonucumu konuşalım"
+  },
+  "scoreMsg": {
+   "en": "My feed score: %s. I would like to discuss the result.",
+   "de": "Mein Feed-Score: %s. Ich möchte das Ergebnis besprechen.",
+   "fr": "Mon score : %s. J’aimerais parler du résultat.",
+   "es": "Mi puntuación: %s. Me gustaría comentar el resultado.",
+   "it": "Il mio punteggio: %s. Vorrei parlare del risultato.",
+   "tr": "Akış puanım: %s. Sonucu konuşmak istiyorum."
+  },
+  "w_t1": {
+   "en": "Reel ideas",
+   "de": "Reel-Ideen",
+   "fr": "Idées de reels",
+   "es": "Ideas para reels",
+   "it": "Idee per reel",
+   "tr": "Reels fikirleri"
+  },
+  "w_t2": {
+   "en": "Bio generator",
+   "de": "Bio-Generator",
+   "fr": "Générateur de bio",
+   "es": "Generador de bio",
+   "it": "Generatore di bio",
+   "tr": "Biyografi oluşturucu"
+  },
+  "w_t3": {
+   "en": "Feed preview",
+   "de": "Feed-Vorschau",
+   "fr": "Aperçu du feed",
+   "es": "Vista previa del feed",
+   "it": "Anteprima del feed",
+   "tr": "Akış önizlemesi"
+  },
+  "w_type": {
+   "en": "Your business",
+   "de": "Ihr Geschäft",
+   "fr": "Votre commerce",
+   "es": "Tu negocio",
+   "it": "La tua attività",
+   "tr": "İşletmeniz"
+  },
+  "w_gen": {
+   "en": "New ideas",
+   "de": "Neue Ideen",
+   "fr": "Nouvelles idées",
+   "es": "Más ideas",
+   "it": "Nuove idee",
+   "tr": "Yeni fikirler"
+  },
+  "w_send": {
+   "en": "Make these ideas with us",
+   "de": "Diese Ideen mit uns umsetzen",
+   "fr": "Réaliser ces idées avec nous",
+   "es": "Hacer estas ideas con nosotros",
+   "it": "Realizza queste idee con noi",
+   "tr": "Bu fikirleri bizimle çekin"
+  },
+  "w_hook": {
+   "en": "Hook",
+   "de": "Hook",
+   "fr": "Accroche",
+   "es": "Gancho",
+   "it": "Hook",
+   "tr": "Giriş cümlesi"
+  },
+  "w_plan": {
+   "en": "How to film",
+   "de": "So drehen",
+   "fr": "Comment filmer",
+   "es": "Cómo grabarlo",
+   "it": "Come filmare",
+   "tr": "Nasıl çekilir"
+  },
+  "w_name": {
+   "en": "Business name",
+   "de": "Name des Geschäfts",
+   "fr": "Nom du commerce",
+   "es": "Nombre del negocio",
+   "it": "Nome dell’attività",
+   "tr": "İşletme adı"
+  },
+  "w_city": {
+   "en": "City",
+   "de": "Stadt",
+   "fr": "Ville",
+   "es": "Ciudad",
+   "it": "Città",
+   "tr": "Şehir"
+  },
+  "w_hours": {
+   "en": "Opening hours",
+   "de": "Öffnungszeiten",
+   "fr": "Horaires",
+   "es": "Horario",
+   "it": "Orari",
+   "tr": "Çalışma saatleri"
+  },
+  "w_offer": {
+   "en": "What makes you special?",
+   "de": "Was macht Sie besonders?",
+   "fr": "Qu’est-ce qui vous rend unique ?",
+   "es": "¿Qué te hace especial?",
+   "it": "Che cosa ti rende speciale?",
+   "tr": "Sizi özel kılan ne?"
+  },
+  "w_offerPh": {
+   "en": "Homemade cakes since 1998",
+   "de": "Hausgemachte Kuchen seit 1998",
+   "fr": "Gâteaux maison depuis 1998",
+   "es": "Tartas caseras desde 1998",
+   "it": "Torte fatte in casa dal 1998",
+   "tr": "1998’den beri ev yapımı pastalar"
+  },
+  "w_handle": {
+   "en": "Instagram name",
+   "de": "Instagram Name",
+   "fr": "Nom Instagram",
+   "es": "Nombre de Instagram",
+   "it": "Nome Instagram",
+   "tr": "Instagram adı"
+  },
+  "w_color": {
+   "en": "Your colour",
+   "de": "Ihre Farbe",
+   "fr": "Votre couleur",
+   "es": "Tu color",
+   "it": "Il tuo colore",
+   "tr": "Renginiz"
+  },
+  "w_prevNote": {
+   "en": "This is how your feed could look with fixed colours and templates.",
+   "de": "So könnte Ihr Feed mit festen Farben und Vorlagen aussehen.",
+   "fr": "Votre feed pourrait ressembler à cela avec des couleurs et des modèles fixes.",
+   "es": "Así podría verse tu feed con colores y plantillas fijos.",
+   "it": "Così potrebbe apparire il tuo feed con colori e modelli fissi.",
+   "tr": "Sabit renk ve şablonlarla akışınız böyle görünebilir."
+  },
+  "w_dl": {
+   "en": "Save as image",
+   "de": "Als Bild speichern",
+   "fr": "Enregistrer l’image",
+   "es": "Guardar como imagen",
+   "it": "Salva come immagine",
+   "tr": "Görsel olarak kaydet"
+  },
+  "w_chars": {
+   "en": "characters",
+   "de": "Zeichen",
+   "fr": "caractères",
+   "es": "caracteres",
+   "it": "caratteri",
+   "tr": "karakter"
+  },
+  "w_copy": {
+   "en": "Copy",
+   "de": "Kopieren",
+   "fr": "Copier",
+   "es": "Copiar",
+   "it": "Copia",
+   "tr": "Kopyala"
+  },
+  "w_copied": {
+   "en": "Copied",
+   "de": "Kopiert",
+   "fr": "Copié",
+   "es": "Copiado",
+   "it": "Copiato",
+   "tr": "Kopyalandı"
+  },
+  "w_ideasMsg": {
+   "en": "I would like to produce these reel ideas: %s",
+   "de": "Ich hätte gern diese Reel-Ideen umgesetzt: %s",
+   "fr": "J’aimerais réaliser ces idées de reels : %s",
+   "es": "Me gustaría hacer estas ideas de reels: %s",
+   "it": "Vorrei realizzare queste idee per reel: %s",
+   "tr": "Bu reels fikirlerini çektirmek istiyorum: %s"
+  },
+  "tlE": {
+   "en": "Rather have it done for you?",
+   "de": "Sollen wir es für Sie machen?",
+   "fr": "Vous préférez que nous le fassions ?",
+   "es": "¿Prefieres que lo hagamos nosotros?",
+   "it": "Preferisci che lo facciamo noi?",
+   "tr": "Sizin yerinize biz yapalım mı?"
+  }
+ },
+ "tools": {
+  "en": {
+   "ideas": {
+    "resto": [
+     [
+      "The first bite",
+      "“8 out of 10 guests order this.”",
+      "Close-up of plating, plate to table, first bite in slow motion."
+     ],
+     [
+      "Behind the counter",
+      "“This is noon at our place.”",
+      "Time-lapse of the kitchen at lunch, hands, flames, finished plates."
+     ],
+     [
+      "Meet the team",
+      "“Who actually cooks your food?”",
+      "Everyone says their name and favourite dish in one sentence."
+     ]
+    ],
+    "cafe": [
+     [
+      "Latte art in 10 seconds",
+      "“Wait for the heart.”",
+      "Filmed from above: milk, pattern, finished cup, price as subtitle."
+     ],
+     [
+      "Morning routine",
+      "“Before we open …”",
+      "Lights on, cake into the display, flip the sign, first guest."
+     ],
+     [
+      "Secret tip of the week",
+      "“This is not on the menu.”",
+      "One drink or cake, briefly explained, with a pick-up note."
+     ]
+    ],
+    "barber": [
+     [
+      "Before and after",
+      "“Wait for the end.”",
+      "Same angle before and after, a quick cut in the middle."
+     ],
+     [
+      "The perfect fade",
+      "“How a clean fade is made.”",
+      "Close-up of the clipper, three steps, mirror moment at the end."
+     ],
+     [
+      "Ask the barber",
+      "“How often should you get a trim?”",
+      "One question, a short answer, booking note in the caption."
+     ]
+    ],
+    "bakery": [
+     [
+      "At 4 in the morning",
+      "“While you are asleep …”",
+      "Dough, oven, steam, full shelves at opening."
+     ],
+     [
+      "Fresh from the oven",
+      "“Hear the crackle?”",
+      "Cutting bread with sound, crust in close-up."
+     ],
+     [
+      "What is ready today?",
+      "“The counter at 7:00.”",
+      "Camera move over the counter, names and prices as text."
+     ]
+    ],
+    "shop": [
+     [
+      "New in store",
+      "“Just arrived.”",
+      "Open the box, three new items, show them on the shelf."
+     ],
+     [
+      "Three looks, one piece",
+      "“How to style it.”",
+      "One product, three combinations, quick cuts on the beat."
+     ],
+     [
+      "Why this shop?",
+      "“Regulars have shopped here for years.”",
+      "The owner says one sentence, shots of the shop on top."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{type} in {city}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Come by today ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Directions and booking"
+    ]
+   ],
+   "types": {
+    "resto": "Restaurant",
+    "cafe": "Café",
+    "barber": "Barbershop",
+    "bakery": "Bakery",
+    "shop": "Shop"
+   },
+   "words": [
+    "New",
+    "Team",
+    "How it is made",
+    "Fresh today",
+    "Your favourite",
+    "Thank you",
+    "Behind the scenes",
+    "Offer",
+    "See you"
+   ]
+  },
+  "de": {
+   "ideas": {
+    "resto": [
+     [
+      "Der erste Bissen",
+      "„Das bestellen 8 von 10 Gästen.“",
+      "Nahaufnahme vom Anrichten, Teller zum Tisch, erster Bissen in Zeitlupe."
+     ],
+     [
+      "Hinter der Theke",
+      "„So sieht 12 Uhr bei uns aus.“",
+      "Zeitraffer der Küche zur Mittagszeit, Hände, Flammen, fertige Teller."
+     ],
+     [
+      "Team stellt sich vor",
+      "„Wer kocht eigentlich Ihr Essen?“",
+      "Jede Person sagt Name und Lieblingsgericht in einem Satz."
+     ]
+    ],
+    "cafe": [
+     [
+      "Latte Art in 10 Sekunden",
+      "„Warten Sie aufs Herz.“",
+      "Von oben gefilmt: Milch, Muster, fertige Tasse, Untertitel mit Preis."
+     ],
+     [
+      "Morgenroutine",
+      "„Bevor wir öffnen …“",
+      "Licht an, Kuchen in die Vitrine, Schild umdrehen, erster Gast."
+     ],
+     [
+      "Geheimtipp der Woche",
+      "„Das steht nicht auf der Karte.“",
+      "Ein Getränk oder Kuchen, kurz erklärt, mit Abholhinweis."
+     ]
+    ],
+    "barber": [
+     [
+      "Vorher und nachher",
+      "„Wartet auf das Ende.“",
+      "Gleicher Winkel vorher und nachher, schneller Schnitt in der Mitte."
+     ],
+     [
+      "Der perfekte Fade",
+      "„So entsteht ein sauberer Übergang.“",
+      "Nahaufnahme der Maschine, drei Stufen, Spiegelmoment am Schluss."
+     ],
+     [
+      "Fragen an den Barber",
+      "„Wie oft sollte man nachschneiden?“",
+      "Eine Frage, eine kurze Antwort, Termin-Hinweis im Text."
+     ]
+    ],
+    "bakery": [
+     [
+      "Um 4 Uhr morgens",
+      "„Während Sie schlafen …“",
+      "Teig, Ofen, Dampf, volle Regale bei Öffnung."
+     ],
+     [
+      "Frisch aus dem Ofen",
+      "„Hören Sie das Knacken?“",
+      "Brot anschneiden mit Ton, Kruste in Nahaufnahme."
+     ],
+     [
+      "Was ist heute fertig?",
+      "„Die Theke um 7:00.“",
+      "Kamerafahrt über die Theke, Namen und Preise als Text."
+     ]
+    ],
+    "shop": [
+     [
+      "Neu im Laden",
+      "„Gerade angekommen.“",
+      "Karton öffnen, drei neue Teile, kurz im Regal zeigen."
+     ],
+     [
+      "Drei Looks, ein Teil",
+      "„So kombinieren Sie es.“",
+      "Ein Produkt, drei Kombinationen, schneller Wechsel im Takt."
+     ],
+     [
+      "Warum dieser Laden?",
+      "„Hier kaufen Stammkunden seit Jahren.“",
+      "Inhaber erzählt in einem Satz, Bilder vom Laden dazu."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{type} in {city}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Jetzt vorbeikommen ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Route und Reservierung"
+    ]
+   ],
+   "types": {
+    "resto": "Restaurant",
+    "cafe": "Café",
+    "barber": "Barbershop",
+    "bakery": "Bäckerei",
+    "shop": "Laden"
+   },
+   "words": [
+    "Neu",
+    "Team",
+    "So entsteht",
+    "Heute frisch",
+    "Ihr Favorit",
+    "Danke",
+    "Hinter den Kulissen",
+    "Angebot",
+    "Bis morgen"
+   ]
+  },
+  "fr": {
+   "ideas": {
+    "resto": [
+     [
+      "La première bouchée",
+      "« 8 clients sur 10 commandent ça. »",
+      "Gros plan sur le dressage, l’assiette arrive à table, première bouchée au ralenti."
+     ],
+     [
+      "Derrière le comptoir",
+      "« Midi chez nous, ça ressemble à ça. »",
+      "Accéléré de la cuisine au service de midi, mains, flammes, assiettes prêtes."
+     ],
+     [
+      "L’équipe se présente",
+      "« Qui prépare vraiment votre repas ? »",
+      "Chacun dit son prénom et son plat préféré en une phrase."
+     ]
+    ],
+    "cafe": [
+     [
+      "Latte art en 10 secondes",
+      "« Attendez le cœur. »",
+      "Filmé d’en haut : lait, motif, tasse finie, prix en sous-titre."
+     ],
+     [
+      "La routine du matin",
+      "« Avant l’ouverture … »",
+      "Lumière, gâteau en vitrine, panneau retourné, premier client."
+     ],
+     [
+      "Le secret de la semaine",
+      "« Ce n’est pas sur la carte. »",
+      "Une boisson ou un gâteau, expliqué en bref, à emporter."
+     ]
+    ],
+    "barber": [
+     [
+      "Avant et après",
+      "« Attendez la fin. »",
+      "Même angle avant et après, coupe rapide au milieu."
+     ],
+     [
+      "Le dégradé parfait",
+      "« Voici comment naît un dégradé net. »",
+      "Gros plan sur la tondeuse, trois étapes, moment miroir à la fin."
+     ],
+     [
+      "Questions au barbier",
+      "« Tous les combien faut-il rafraîchir la coupe ? »",
+      "Une question, une réponse courte, lien de rendez-vous dans le texte."
+     ]
+    ],
+    "bakery": [
+     [
+      "À 4 heures du matin",
+      "« Pendant que vous dormez … »",
+      "Pâte, four, vapeur, étagères pleines à l’ouverture."
+     ],
+     [
+      "Tout juste sorti du four",
+      "« Vous entendez la croûte ? »",
+      "Couper le pain avec le son, croûte en gros plan."
+     ],
+     [
+      "Quoi de prêt aujourd’hui ?",
+      "« Le comptoir à 7 h. »",
+      "La caméra passe le long du comptoir, noms et prix en texte."
+     ]
+    ],
+    "shop": [
+     [
+      "Nouveau en boutique",
+      "« Ça vient d’arriver. »",
+      "Ouvrir le carton, trois nouveautés, les montrer en rayon."
+     ],
+     [
+      "Trois looks, une pièce",
+      "« Comment la porter. »",
+      "Un produit, trois combinaisons, coupes rapides en rythme."
+     ],
+     [
+      "Pourquoi cette boutique ?",
+      "« Nos habitués viennent depuis des années. »",
+      "Le gérant dit une phrase, images de la boutique par-dessus."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{type} à {city}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Passez nous voir ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Itinéraire et réservation"
+    ]
+   ],
+   "types": {
+    "resto": "Restaurant",
+    "cafe": "Café",
+    "barber": "Barbier",
+    "bakery": "Boulangerie",
+    "shop": "Boutique"
+   },
+   "words": [
+    "Nouveau",
+    "Équipe",
+    "En atelier",
+    "Frais du jour",
+    "Votre favori",
+    "Merci",
+    "En coulisses",
+    "Offre",
+    "À demain"
+   ]
+  },
+  "es": {
+   "ideas": {
+    "resto": [
+     [
+      "El primer bocado",
+      "«8 de cada 10 clientes piden esto.»",
+      "Primer plano del emplatado, el plato llega a la mesa, primer bocado a cámara lenta."
+     ],
+     [
+      "Detrás de la barra",
+      "«Así son las doce en nuestra casa.»",
+      "Cámara rápida de la cocina al mediodía, manos, fuego, platos listos."
+     ],
+     [
+      "El equipo se presenta",
+      "«¿Quién cocina de verdad tu comida?»",
+      "Cada persona dice su nombre y su plato favorito en una frase."
+     ]
+    ],
+    "cafe": [
+     [
+      "Latte art en 10 segundos",
+      "«Espera al corazón.»",
+      "Grabado desde arriba: leche, dibujo, taza lista, precio en el subtítulo."
+     ],
+     [
+      "Rutina de la mañana",
+      "«Antes de abrir …»",
+      "Luces, tarta en la vitrina, girar el cartel, primer cliente."
+     ],
+     [
+      "El secreto de la semana",
+      "«Esto no está en la carta.»",
+      "Una bebida o una tarta, explicada en breve, para llevar."
+     ]
+    ],
+    "barber": [
+     [
+      "Antes y después",
+      "«Espera al final.»",
+      "Mismo ángulo antes y después, corte rápido en medio."
+     ],
+     [
+      "El degradado perfecto",
+      "«Así se hace un degradado limpio.»",
+      "Primer plano de la máquina, tres pasos, momento espejo al final."
+     ],
+     [
+      "Preguntas al barbero",
+      "«¿Cada cuánto conviene repasar el corte?»",
+      "Una pregunta, una respuesta corta, cita en el texto."
+     ]
+    ],
+    "bakery": [
+     [
+      "A las 4 de la mañana",
+      "«Mientras duermes …»",
+      "Masa, horno, vapor, estantes llenos al abrir."
+     ],
+     [
+      "Recién salido del horno",
+      "«¿Oyes cómo cruje?»",
+      "Cortar el pan con sonido, corteza en primer plano."
+     ],
+     [
+      "¿Qué hay hoy?",
+      "«El mostrador a las 7:00.»",
+      "La cámara recorre el mostrador, nombres y precios en texto."
+     ]
+    ],
+    "shop": [
+     [
+      "Nuevo en la tienda",
+      "«Acaba de llegar.»",
+      "Abrir la caja, tres novedades, enseñarlas en el estante."
+     ],
+     [
+      "Tres looks, una prenda",
+      "«Así se combina.»",
+      "Un producto, tres combinaciones, cortes rápidos al ritmo."
+     ],
+     [
+      "¿Por qué esta tienda?",
+      "«Nuestros clientes vuelven desde hace años.»",
+      "El dueño dice una frase, imágenes de la tienda encima."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{type} en {city}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Ven a vernos ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Cómo llegar y reservar"
+    ]
+   ],
+   "types": {
+    "resto": "Restaurante",
+    "cafe": "Cafetería",
+    "barber": "Barbería",
+    "bakery": "Panadería",
+    "shop": "Tienda"
+   },
+   "words": [
+    "Nuevo",
+    "Equipo",
+    "Así se hace",
+    "Fresco hoy",
+    "Tu favorito",
+    "Gracias",
+    "Entre bastidores",
+    "Oferta",
+    "Hasta mañana"
+   ]
+  },
+  "it": {
+   "ideas": {
+    "resto": [
+     [
+      "Il primo morso",
+      "«Lo ordinano 8 clienti su 10.»",
+      "Primo piano dell’impiattamento, il piatto arriva al tavolo, primo morso al rallentatore."
+     ],
+     [
+      "Dietro il bancone",
+      "«Mezzogiorno da noi è così.»",
+      "Time-lapse della cucina a pranzo, mani, fiamme, piatti pronti."
+     ],
+     [
+      "Il team si presenta",
+      "«Chi cucina davvero per te?»",
+      "Ognuno dice nome e piatto preferito in una frase."
+     ]
+    ],
+    "cafe": [
+     [
+      "Latte art in 10 secondi",
+      "«Aspetta il cuore.»",
+      "Ripresa dall’alto: latte, disegno, tazza finita, prezzo nel sottotitolo."
+     ],
+     [
+      "La routine del mattino",
+      "«Prima di aprire …»",
+      "Luci accese, torta in vetrina, cartello girato, primo cliente."
+     ],
+     [
+      "Il segreto della settimana",
+      "«Questo non è nel menu.»",
+      "Una bevanda o una torta, spiegata in breve, da asporto."
+     ]
+    ],
+    "barber": [
+     [
+      "Prima e dopo",
+      "«Aspetta la fine.»",
+      "Stessa inquadratura prima e dopo, taglio veloce al centro."
+     ],
+     [
+      "La sfumatura perfetta",
+      "«Ecco come nasce una sfumatura pulita.»",
+      "Primo piano della macchinetta, tre passaggi, momento specchio alla fine."
+     ],
+     [
+      "Domande al barbiere",
+      "«Ogni quanto va sistemato il taglio?»",
+      "Una domanda, una risposta breve, invito a prenotare nel testo."
+     ]
+    ],
+    "bakery": [
+     [
+      "Alle 4 del mattino",
+      "«Mentre tu dormi …»",
+      "Impasto, forno, vapore, scaffali pieni all’apertura."
+     ],
+     [
+      "Appena sfornato",
+      "«Senti come scrocchia?»",
+      "Tagliare il pane con l’audio, crosta in primo piano."
+     ],
+     [
+      "Che cosa c’è oggi?",
+      "«Il banco alle 7:00.»",
+      "La camera scorre sul banco, nomi e prezzi come testo."
+     ]
+    ],
+    "shop": [
+     [
+      "Novità in negozio",
+      "«Appena arrivato.»",
+      "Aprire la scatola, tre novità, mostrarle sullo scaffale."
+     ],
+     [
+      "Tre look, un capo",
+      "«Ecco come abbinarlo.»",
+      "Un prodotto, tre abbinamenti, tagli veloci a tempo."
+     ],
+     [
+      "Perché questo negozio?",
+      "«I clienti tornano da anni.»",
+      "Il titolare dice una frase, immagini del negozio sopra."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{type} a {city}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Passa a trovarci ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Indicazioni e prenotazione"
+    ]
+   ],
+   "types": {
+    "resto": "Ristorante",
+    "cafe": "Caffè",
+    "barber": "Barbiere",
+    "bakery": "Panificio",
+    "shop": "Negozio"
+   },
+   "words": [
+    "Novità",
+    "Team",
+    "Come nasce",
+    "Fresco oggi",
+    "Il preferito",
+    "Grazie",
+    "Dietro le quinte",
+    "Offerta",
+    "A domani"
+   ]
+  },
+  "tr": {
+   "ideas": {
+    "resto": [
+     [
+      "İlk lokma",
+      "“10 misafirden 8’i bunu istiyor.”",
+      "Tabağın hazırlanışı yakın çekim, tabak masaya gelir, ilk lokma ağır çekim."
+     ],
+     [
+      "Tezgâhın arkası",
+      "“Bizde öğle saati böyle.”",
+      "Öğle servisinde mutfağın hızlandırılmış çekimi, eller, alevler, hazır tabaklar."
+     ],
+     [
+      "Ekip kendini tanıtıyor",
+      "“Yemeğinizi aslında kim yapıyor?”",
+      "Herkes adını ve en sevdiği yemeği tek cümlede söyler."
+     ]
+    ],
+    "cafe": [
+     [
+      "10 saniyede latte art",
+      "“Kalbi bekleyin.”",
+      "Yukarıdan çekim: süt, desen, hazır fincan, altyazıda fiyat."
+     ],
+     [
+      "Sabah rutini",
+      "“Açılmadan önce …”",
+      "Işıklar açılır, pasta vitrine girer, tabela çevrilir, ilk misafir."
+     ],
+     [
+      "Haftanın sırrı",
+      "“Bu, menüde yok.”",
+      "Bir içecek veya pasta, kısaca anlatılır, paket servis notu."
+     ]
+    ],
+    "barber": [
+     [
+      "Öncesi ve sonrası",
+      "“Sonunu bekleyin.”",
+      "Önce ve sonra aynı açı, ortada hızlı geçiş."
+     ],
+     [
+      "Kusursuz fade",
+      "“Temiz geçiş böyle yapılır.”",
+      "Makine yakın çekim, üç aşama, sonda ayna anı."
+     ],
+     [
+      "Berbere sorular",
+      "“Tıraş ne sıklıkla tazelenmeli?”",
+      "Bir soru, kısa bir yanıt, metinde randevu notu."
+     ]
+    ],
+    "bakery": [
+     [
+      "Sabahın 4’ünde",
+      "“Siz uyurken …”",
+      "Hamur, fırın, buhar, açılışta dolu raflar."
+     ],
+     [
+      "Fırından yeni çıktı",
+      "“Çıtırtıyı duyuyor musunuz?”",
+      "Ekmeği sesiyle kesin, kabuk yakın çekim."
+     ],
+     [
+      "Bugün ne hazır?",
+      "“Saat 7.00’de tezgâh.”",
+      "Kamera tezgâh boyunca gezer, adlar ve fiyatlar yazıyla."
+     ]
+    ],
+    "shop": [
+     [
+      "Mağazada yeni",
+      "“Az önce geldi.”",
+      "Kutuyu açın, üç yeni ürün, rafta gösterin."
+     ],
+     [
+      "Üç kombin, tek parça",
+      "“Böyle kombinleyin.”",
+      "Bir ürün, üç kombin, ritme uygun hızlı geçişler."
+     ],
+     [
+      "Neden bu mağaza?",
+      "“Müşterilerimiz yıllardır geliyor.”",
+      "Sahibi tek cümle söyler, üzerine mağaza görüntüleri."
+     ]
+    ]
+   },
+   "bio": [
+    [
+     "{city} · {type}",
+     "🕒 {hours}",
+     "{offer}",
+     "📍 Bize uğrayın ↓"
+    ],
+    [
+     "{name} · {type}",
+     "{offer}",
+     "{city} · {hours}",
+     "👇 Yol tarifi ve rezervasyon"
+    ]
+   ],
+   "types": {
+    "resto": "Restoran",
+    "cafe": "Kafe",
+    "barber": "Berber",
+    "bakery": "Fırın",
+    "shop": "Mağaza"
+   },
+   "words": [
+    "Yeni",
+    "Ekip",
+    "Yapılışı",
+    "Bugün taze",
+    "Favoriniz",
+    "Teşekkürler",
+    "Perde arkası",
+    "Fırsat",
+    "Yarın görüşürüz"
+   ]
+  }
+ }
+}

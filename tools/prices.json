@@ -7,11 +7,19 @@
    "key": "Start",
    "name": {
     "de": "Start",
-    "en": "Start"
+    "en": "Start",
+    "fr": "Start",
+    "es": "Start",
+    "it": "Start",
+    "tr": "Start"
    },
    "for": {
     "de": "Für einen sauberen Neustart",
-    "en": "For a clean fresh start"
+    "en": "For a clean fresh start",
+    "fr": "Pour repartir sur de bonnes bases",
+    "es": "Para empezar de nuevo con orden",
+    "it": "Per ripartire con ordine",
+    "tr": "Temiz bir başlangıç için"
    },
    "price": 790,
    "from": false,
@@ -26,6 +34,26 @@
      "Brand check with recommendations",
      "Google profile fully set up",
      "6 posts and 1 reel"
+    ],
+    "fr": [
+     "Analyse de marque avec recommandations",
+     "Fiche Google entièrement configurée",
+     "6 posts et 1 reel"
+    ],
+    "es": [
+     "Revisión de marca con recomendaciones",
+     "Perfil de Google configurado por completo",
+     "6 publicaciones y 1 reel"
+    ],
+    "it": [
+     "Analisi del marchio con consigli",
+     "Profilo Google configurato per intero",
+     "6 post e 1 reel"
+    ],
+    "tr": [
+     "Öneriler içeren marka analizi",
+     "Eksiksiz kurulmuş Google profili",
+     "6 gönderi ve 1 reels"
     ]
    },
    "recommended": false
@@ -34,11 +62,19 @@
    "key": "Content",
    "name": {
     "de": "Content",
-    "en": "Content"
+    "en": "Content",
+    "fr": "Content",
+    "es": "Content",
+    "it": "Content",
+    "tr": "Content"
    },
    "for": {
     "de": "Für Läden, die jede Woche sichtbar sein wollen",
-    "en": "For shops that want to be seen every week"
+    "en": "For shops that want to be seen every week",
+    "fr": "Pour les commerces qui veulent être vus chaque semaine",
+    "es": "Para negocios que quieren verse cada semana",
+    "it": "Per negozi che vogliono farsi vedere ogni settimana",
+    "tr": "Her hafta görünmek isteyen işletmeler için"
    },
    "price": 1490,
    "from": false,
@@ -55,6 +91,30 @@
      "8 reels, 8 posts and stories",
      "Google upkeep and monthly report",
      "Cancel monthly"
+    ],
+    "fr": [
+     "1 demi-journée de tournage sur place",
+     "8 reels, 8 posts et stories",
+     "Suivi Google et rapport mensuel",
+     "Résiliable chaque mois"
+    ],
+    "es": [
+     "1 media jornada de grabación en tu local",
+     "8 reels, 8 publicaciones e historias",
+     "Mantenimiento de Google e informe mensual",
+     "Cancelación mensual"
+    ],
+    "it": [
+     "1 mezza giornata di riprese da te",
+     "8 reel, 8 post e storie",
+     "Gestione di Google e report mensile",
+     "Disdetta mensile"
+    ],
+    "tr": [
+     "Yerinizde yarım gün çekim",
+     "8 reels, 8 gönderi ve hikâyeler",
+     "Google bakımı ve aylık rapor",
+     "Her ay iptal edilebilir"
     ]
    },
    "recommended": true
@@ -63,11 +123,19 @@
    "key": "Pro",
    "name": {
     "de": "Pro",
-    "en": "Pro"
+    "en": "Pro",
+    "fr": "Pro",
+    "es": "Pro",
+    "it": "Pro",
+    "tr": "Pro"
    },
    "for": {
     "de": "Für Wachstum mit Werbung",
-    "en": "For growth with ads"
+    "en": "For growth with ads",
+    "fr": "Pour grandir avec la publicité",
+    "es": "Para crecer con publicidad",
+    "it": "Per crescere con la pubblicità",
+    "tr": "Reklamla büyümek için"
    },
    "price": 2690,
    "from": false,
@@ -84,6 +152,30 @@
      "12 reels, 8 posts and stories",
      "Replies to comments and messages",
      "Meta ads managed, ad budget extra"
+    ],
+    "fr": [
+     "2 demi-journées de tournage sur place",
+     "12 reels, 8 posts et stories",
+     "Réponses aux commentaires et messages",
+     "Meta Ads avec suivi, budget publicitaire en sus"
+    ],
+    "es": [
+     "2 medias jornadas de grabación en tu local",
+     "12 reels, 8 publicaciones e historias",
+     "Respuestas a comentarios y mensajes",
+     "Meta Ads con gestión, presupuesto de anuncios aparte"
+    ],
+    "it": [
+     "2 mezze giornate di riprese da te",
+     "12 reel, 8 post e storie",
+     "Risposte a commenti e messaggi",
+     "Meta Ads con gestione, budget pubblicitario a parte"
+    ],
+    "tr": [
+     "Yerinizde iki yarım gün çekim",
+     "12 reels, 8 gönderi ve hikâyeler",
+     "Yorum ve mesajlara yanıt",
+     "Meta reklam yönetimi, reklam bütçesi hariç"
     ]
    },
    "recommended": false
@@ -92,11 +184,19 @@
    "key": "Eröffnung",
    "name": {
     "de": "Eröffnung",
-    "en": "Opening"
+    "en": "Opening",
+    "fr": "Ouverture",
+    "es": "Apertura",
+    "it": "Apertura",
+    "tr": "Açılış"
    },
    "for": {
     "de": "Für neue Läden: alles für den ersten Tag",
-    "en": "For new shops: everything for day one"
+    "en": "For new shops: everything for day one",
+    "fr": "Pour les nouveaux commerces : tout pour le premier jour",
+    "es": "Para negocios nuevos: todo para el primer día",
+    "it": "Per i nuovi negozi: tutto per il primo giorno",
+    "tr": "Yeni işletmeler için: ilk günün her şeyi"
    },
    "price": 2990,
    "from": false,
@@ -113,6 +213,30 @@
      "One-page website",
      "Google profile fully set up",
      "4 reels from one half shooting day"
+    ],
+    "fr": [
+     "Logo dans tous les formats",
+     "Site web d’une page",
+     "Fiche Google entièrement configurée",
+     "4 reels en une demi-journée de tournage"
+    ],
+    "es": [
+     "Logo en todos los formatos",
+     "Web de una página",
+     "Perfil de Google configurado por completo",
+     "4 reels en media jornada de grabación"
+    ],
+    "it": [
+     "Logo in tutti i formati",
+     "Sito di una pagina",
+     "Profilo Google configurato per intero",
+     "4 reel in mezza giornata di riprese"
+    ],
+    "tr": [
+     "Tüm biçimlerde logo",
+     "Tek sayfalık web sitesi",
+     "Eksiksiz kurulmuş Google profili",
+     "Yarım günlük çekimden 4 reels"
     ]
    },
    "recommended": false
@@ -123,13 +247,21 @@
    "key": "Marke",
    "name": {
     "de": "Marke und Logo",
-    "en": "Brand and logo"
+    "en": "Brand and logo",
+    "fr": "Marque et logo",
+    "es": "Marca y logo",
+    "it": "Marchio e logo",
+    "tr": "Marka ve logo"
    },
    "options": [
     {
      "name": {
       "de": "Logo",
-      "en": "Logo"
+      "en": "Logo",
+      "fr": "Logo",
+      "es": "Logo",
+      "it": "Logo",
+      "tr": "Logo"
      },
      "price": 790,
      "from": true,
@@ -138,7 +270,11 @@
     {
      "name": {
       "de": "Visuelle Identität",
-      "en": "Visual identity"
+      "en": "Visual identity",
+      "fr": "Identité visuelle",
+      "es": "Identidad visual",
+      "it": "Identità visiva",
+      "tr": "Görsel kimlik"
      },
      "price": 2490,
      "from": true,
@@ -155,6 +291,26 @@
      "Three drafts, two rounds of changes",
      "All formats for web, print and social media",
      "Identity with colours, fonts, templates and brand guide"
+    ],
+    "fr": [
+     "Trois propositions, deux séries de corrections",
+     "Tous les formats pour le web, l’impression et les réseaux sociaux",
+     "Identité avec couleurs, polices, modèles et charte graphique"
+    ],
+    "es": [
+     "Tres propuestas, dos rondas de cambios",
+     "Todos los formatos para web, impresión y redes",
+     "Identidad con colores, tipografías, plantillas y manual de marca"
+    ],
+    "it": [
+     "Tre proposte, due giri di correzioni",
+     "Tutti i formati per web, stampa e social",
+     "Identità con colori, caratteri, modelli e manuale del marchio"
+    ],
+    "tr": [
+     "Üç taslak, iki düzeltme turu",
+     "Web, baskı ve sosyal medya için tüm biçimler",
+     "Renk, yazı tipi, şablon ve marka kılavuzuyla kimlik"
     ]
    }
   },
@@ -162,13 +318,21 @@
    "key": "Website",
    "name": {
     "de": "Websites",
-    "en": "Websites"
+    "en": "Websites",
+    "fr": "Sites web",
+    "es": "Páginas web",
+    "it": "Siti web",
+    "tr": "Web siteleri"
    },
    "options": [
     {
      "name": {
       "de": "Einseiter",
-      "en": "One-page site"
+      "en": "One-page site",
+      "fr": "Site d’une page",
+      "es": "Web de una página",
+      "it": "Sito di una pagina",
+      "tr": "Tek sayfalık site"
      },
      "price": 1490,
      "from": true,
@@ -177,7 +341,11 @@
     {
      "name": {
       "de": "Website bis 6 Seiten",
-      "en": "Website up to 6 pages"
+      "en": "Website up to 6 pages",
+      "fr": "Site jusqu’à 6 pages",
+      "es": "Web de hasta 6 páginas",
+      "it": "Sito fino a 6 pagine",
+      "tr": "6 sayfaya kadar web sitesi"
      },
      "price": 2990,
      "from": true,
@@ -186,7 +354,11 @@
     {
      "name": {
       "de": "Website mit Animation und 3D",
-      "en": "Website with animation and 3D"
+      "en": "Website with animation and 3D",
+      "fr": "Site avec animation et 3D",
+      "es": "Web con animación y 3D",
+      "it": "Sito con animazione e 3D",
+      "tr": "Animasyonlu ve 3D web sitesi"
      },
      "price": 4900,
      "from": true,
@@ -195,7 +367,11 @@
     {
      "name": {
       "de": "Online-Shop",
-      "en": "Online shop"
+      "en": "Online shop",
+      "fr": "Boutique en ligne",
+      "es": "Tienda online",
+      "it": "Negozio online",
+      "tr": "Online mağaza"
      },
      "price": 4900,
      "from": true,
@@ -204,7 +380,11 @@
     {
      "name": {
       "de": "Pflege und Updates",
-      "en": "Care and updates"
+      "en": "Care and updates",
+      "fr": "Maintenance et mises à jour",
+      "es": "Mantenimiento y actualizaciones",
+      "it": "Manutenzione e aggiornamenti",
+      "tr": "Bakım ve güncellemeler"
      },
      "price": 79,
      "from": true,
@@ -223,6 +403,30 @@
      "Fast on phone and computer",
      "Contact or booking form",
      "Walkthrough after handover"
+    ],
+    "fr": [
+     "Design sur mesure, sans modèle préfabriqué",
+     "Rapide sur téléphone et ordinateur",
+     "Formulaire de contact ou de réservation",
+     "Prise en main après la livraison"
+    ],
+    "es": [
+     "Diseño propio, sin plantillas prefabricadas",
+     "Rápida en móvil y ordenador",
+     "Formulario de contacto o reserva",
+     "Explicación tras la entrega"
+    ],
+    "it": [
+     "Design su misura, nessun modello preconfezionato",
+     "Veloce su telefono e computer",
+     "Modulo di contatto o prenotazione",
+     "Spiegazione dopo la consegna"
+    ],
+    "tr": [
+     "Size özel tasarım, hazır şablon yok",
+     "Telefonda ve bilgisayarda hızlı",
+     "İletişim veya rezervasyon formu",
+     "Teslimden sonra kullanım anlatımı"
     ]
    }
   },
@@ -230,13 +434,21 @@
    "key": "App",
    "name": {
     "de": "Apps und Software",
-    "en": "Apps and software"
+    "en": "Apps and software",
+    "fr": "Applications et logiciels",
+    "es": "Apps y software",
+    "it": "App e software",
+    "tr": "Uygulama ve yazılım"
    },
    "options": [
     {
      "name": {
       "de": "Klickbarer Prototyp",
-      "en": "Clickable prototype"
+      "en": "Clickable prototype",
+      "fr": "Prototype cliquable",
+      "es": "Prototipo navegable",
+      "it": "Prototipo cliccabile",
+      "tr": "Tıklanabilir prototip"
      },
      "price": 1490,
      "from": true,
@@ -245,7 +457,11 @@
     {
      "name": {
       "de": "Web-App",
-      "en": "Web app"
+      "en": "Web app",
+      "fr": "Application web",
+      "es": "App web",
+      "it": "Web app",
+      "tr": "Web uygulaması"
      },
      "price": 7900,
      "from": true,
@@ -254,7 +470,11 @@
     {
      "name": {
       "de": "App für iPhone und Android",
-      "en": "App for iPhone and Android"
+      "en": "App for iPhone and Android",
+      "fr": "Application iPhone et Android",
+      "es": "App para iPhone y Android",
+      "it": "App per iPhone e Android",
+      "tr": "iPhone ve Android uygulaması"
      },
      "price": 14900,
      "from": true,
@@ -271,6 +491,26 @@
      "Prototype first, then the build",
      "Booking, orders, customer area or dashboard",
      "Payment in three steps"
+    ],
+    "fr": [
+     "D’abord le prototype, puis la réalisation",
+     "Réservation, commandes, espace client ou tableau de bord",
+     "Paiement en trois étapes"
+    ],
+    "es": [
+     "Primero el prototipo, luego el desarrollo",
+     "Reservas, pedidos, área de clientes o panel",
+     "Pago en tres partes"
+    ],
+    "it": [
+     "Prima il prototipo, poi lo sviluppo",
+     "Prenotazioni, ordini, area clienti o dashboard",
+     "Pagamento in tre fasi"
+    ],
+    "tr": [
+     "Önce prototip, sonra geliştirme",
+     "Rezervasyon, sipariş, müşteri alanı veya panel",
+     "Üç aşamada ödeme"
     ]
    }
   },
@@ -278,13 +518,21 @@
    "key": "KI-Agent",
    "name": {
     "de": "KI-Agenten",
-    "en": "AI agents"
+    "en": "AI agents",
+    "fr": "Agents IA",
+    "es": "Agentes de IA",
+    "it": "Agenti IA",
+    "tr": "Yapay zekâ asistanları"
    },
    "options": [
     {
      "name": {
       "de": "WhatsApp-Agent, Einrichtung",
-      "en": "WhatsApp agent, setup"
+      "en": "WhatsApp agent, setup",
+      "fr": "Agent WhatsApp, mise en place",
+      "es": "Agente de WhatsApp, configuración",
+      "it": "Agente WhatsApp, configurazione",
+      "tr": "WhatsApp asistanı, kurulum"
      },
      "price": 1490,
      "from": true,
@@ -293,7 +541,11 @@
     {
      "name": {
       "de": "WhatsApp-Agent, Betrieb",
-      "en": "WhatsApp agent, running"
+      "en": "WhatsApp agent, running",
+      "fr": "Agent WhatsApp, fonctionnement",
+      "es": "Agente de WhatsApp, funcionamiento",
+      "it": "Agente WhatsApp, gestione",
+      "tr": "WhatsApp asistanı, işletim"
      },
      "price": 199,
      "from": true,
@@ -302,7 +554,11 @@
     {
      "name": {
       "de": "Agent für Website und Instagram, Einrichtung",
-      "en": "Website and Instagram agent, setup"
+      "en": "Website and Instagram agent, setup",
+      "fr": "Agent pour site et Instagram, mise en place",
+      "es": "Agente para web e Instagram, configuración",
+      "it": "Agente per sito e Instagram, configurazione",
+      "tr": "Web sitesi ve Instagram asistanı, kurulum"
      },
      "price": 990,
      "from": true,
@@ -311,7 +567,11 @@
     {
      "name": {
       "de": "Agent für Website und Instagram, Betrieb",
-      "en": "Website and Instagram agent, running"
+      "en": "Website and Instagram agent, running",
+      "fr": "Agent pour site et Instagram, fonctionnement",
+      "es": "Agente para web e Instagram, funcionamiento",
+      "it": "Agente per sito e Instagram, gestione",
+      "tr": "Web sitesi ve Instagram asistanı, işletim"
      },
      "price": 129,
      "from": true,
@@ -320,7 +580,11 @@
     {
      "name": {
       "de": "Automatisierung pro Ablauf",
-      "en": "Automation per workflow"
+      "en": "Automation per workflow",
+      "fr": "Automatisation, par processus",
+      "es": "Automatización por proceso",
+      "it": "Automazione per processo",
+      "tr": "İş akışı başına otomasyon"
      },
      "price": 690,
      "from": true,
@@ -329,7 +593,11 @@
     {
      "name": {
       "de": "KI-Bilder und Texte für Werbung",
-      "en": "AI images and copy for ads"
+      "en": "AI images and copy for ads",
+      "fr": "Images et textes IA pour la publicité",
+      "es": "Imágenes y textos con IA para anuncios",
+      "it": "Immagini e testi IA per la pubblicità",
+      "tr": "Reklam için yapay zekâ görselleri ve metinleri"
      },
      "price": 290,
      "from": true,
@@ -348,6 +616,30 @@
      "Takes appointments, reservations and orders",
      "Hands over to your team when it gets personal",
      "Up to 1,000 replies a month included, then by usage"
+    ],
+    "fr": [
+     "Répond jour et nuit en plusieurs langues",
+     "Prend les rendez-vous, réservations et commandes",
+     "Passe la main à votre équipe quand le sujet devient personnel",
+     "Jusqu’à 1 000 réponses par mois comprises, puis selon l’usage"
+    ],
+    "es": [
+     "Responde a todas horas en varios idiomas",
+     "Recibe citas, reservas y pedidos",
+     "Pasa la conversación a tu equipo cuando es algo personal",
+     "Hasta 1.000 respuestas al mes incluidas, después según uso"
+    ],
+    "it": [
+     "Risponde giorno e notte in più lingue",
+     "Raccoglie appuntamenti, prenotazioni e ordini",
+     "Passa la parola al tuo team quando la questione è personale",
+     "Fino a 1.000 risposte al mese incluse, poi a consumo"
+    ],
+    "tr": [
+     "Günün her saati birden çok dilde yanıt verir",
+     "Randevu, rezervasyon ve sipariş alır",
+     "Konu kişiselleşince ekibinize devreder",
+     "Ayda 1.000 yanıta kadar dahil, sonrası kullanıma göre"
     ]
    }
   },
@@ -355,13 +647,21 @@
    "key": "Foto",
    "name": {
     "de": "Fotografie",
-    "en": "Photography"
+    "en": "Photography",
+    "fr": "Photographie",
+    "es": "Fotografía",
+    "it": "Fotografia",
+    "tr": "Fotoğraf"
    },
    "options": [
     {
      "name": {
       "de": "Porträt, 60 Minuten, 10 Bilder",
-      "en": "Portrait, 60 minutes, 10 photos"
+      "en": "Portrait, 60 minutes, 10 photos",
+      "fr": "Portrait, 60 minutes, 10 photos",
+      "es": "Retrato, 60 minutos, 10 fotos",
+      "it": "Ritratto, 60 minuti, 10 foto",
+      "tr": "Portre, 60 dakika, 10 fotoğraf"
      },
      "price": 190,
      "from": true,
@@ -370,7 +670,11 @@
     {
      "name": {
       "de": "Produkte und Speisen, 15 Bilder",
-      "en": "Products and food, 15 photos"
+      "en": "Products and food, 15 photos",
+      "fr": "Produits et plats, 15 photos",
+      "es": "Productos y platos, 15 fotos",
+      "it": "Prodotti e piatti, 15 foto",
+      "tr": "Ürün ve yemek, 15 fotoğraf"
      },
      "price": 390,
      "from": true,
@@ -379,7 +683,11 @@
     {
      "name": {
       "de": "Veranstaltung, 3 Stunden",
-      "en": "Event, 3 hours"
+      "en": "Event, 3 hours",
+      "fr": "Événement, 3 heures",
+      "es": "Evento, 3 horas",
+      "it": "Evento, 3 ore",
+      "tr": "Etkinlik, 3 saat"
      },
      "price": 450,
      "from": true,
@@ -396,6 +704,26 @@
      "At your place",
      "Editing included",
      "Photos for web and print"
+    ],
+    "fr": [
+     "Chez vous",
+     "Retouche comprise",
+     "Photos pour le web et l’impression"
+    ],
+    "es": [
+     "En tu local",
+     "Edición incluida",
+     "Fotos para web e impresión"
+    ],
+    "it": [
+     "Da te",
+     "Ritocco incluso",
+     "Foto per web e stampa"
+    ],
+    "tr": [
+     "Sizin yerinizde",
+     "Düzenleme dahil",
+     "Web ve baskı için fotoğraflar"
     ]
    }
   },
@@ -403,13 +731,21 @@
    "key": "Video",
    "name": {
     "de": "Video und Reels",
-    "en": "Video and reels"
+    "en": "Video and reels",
+    "fr": "Vidéo et reels",
+    "es": "Vídeo y reels",
+    "it": "Video e reel",
+    "tr": "Video ve reels"
    },
    "options": [
     {
      "name": {
       "de": "Schnitt Ihrer Aufnahmen, pro Reel",
-      "en": "Editing your footage, per reel"
+      "en": "Editing your footage, per reel",
+      "fr": "Montage de vos images, par reel",
+      "es": "Edición de tu material, por reel",
+      "it": "Montaggio delle tue riprese, per reel",
+      "tr": "Çekimlerinizin kurgusu, reels başına"
      },
      "price": 99,
      "from": true,
@@ -418,7 +754,11 @@
     {
      "name": {
       "de": "4 Reels an einem halben Drehtag",
-      "en": "4 reels from one half shooting day"
+      "en": "4 reels from one half shooting day",
+      "fr": "4 reels en une demi-journée de tournage",
+      "es": "4 reels en media jornada de grabación",
+      "it": "4 reel in mezza giornata di riprese",
+      "tr": "Yarım günlük çekimden 4 reels"
      },
      "price": 690,
      "from": true,
@@ -427,7 +767,11 @@
     {
      "name": {
       "de": "8 Reels an einem Drehtag",
-      "en": "8 reels from one shooting day"
+      "en": "8 reels from one shooting day",
+      "fr": "8 reels en une journée de tournage",
+      "es": "8 reels en una jornada de grabación",
+      "it": "8 reel in una giornata di riprese",
+      "tr": "Bir günlük çekimden 8 reels"
      },
      "price": 1190,
      "from": true,
@@ -436,7 +780,11 @@
     {
      "name": {
       "de": "Imagefilm",
-      "en": "Brand film"
+      "en": "Brand film",
+      "fr": "Film d’entreprise",
+      "es": "Vídeo de empresa",
+      "it": "Video aziendale",
+      "tr": "Tanıtım filmi"
      },
      "price": 1900,
      "from": true,
@@ -453,6 +801,26 @@
      "Filming at your place",
      "Editing, subtitles, music and cover",
      "Ready for Instagram and TikTok"
+    ],
+    "fr": [
+     "Tournage chez vous",
+     "Montage, sous-titres, musique et couverture",
+     "Prêt pour Instagram et TikTok"
+    ],
+    "es": [
+     "Grabación en tu local",
+     "Edición, subtítulos, música y portada",
+     "Listo para Instagram y TikTok"
+    ],
+    "it": [
+     "Riprese da te",
+     "Montaggio, sottotitoli, musica e copertina",
+     "Pronto per Instagram e TikTok"
+    ],
+    "tr": [
+     "Sizin yerinizde çekim",
+     "Kurgu, altyazı, müzik ve kapak",
+     "Instagram ve TikTok için hazır"
     ]
    }
   },
@@ -460,13 +828,21 @@
    "key": "Marketing",
    "name": {
     "de": "Social Media und Marketing",
-    "en": "Social media and marketing"
+    "en": "Social media and marketing",
+    "fr": "Réseaux sociaux et marketing",
+    "es": "Redes sociales y marketing",
+    "it": "Social media e marketing",
+    "tr": "Sosyal medya ve pazarlama"
    },
    "options": [
     {
      "name": {
       "de": "Social-Media-Betreuung",
-      "en": "Social media management"
+      "en": "Social media management",
+      "fr": "Gestion des réseaux sociaux",
+      "es": "Gestión de redes sociales",
+      "it": "Gestione dei social media",
+      "tr": "Sosyal medya yönetimi"
      },
      "price": 690,
      "from": true,
@@ -475,7 +851,11 @@
     {
      "name": {
       "de": "Google Profil einrichten",
-      "en": "Google profile setup"
+      "en": "Google profile setup",
+      "fr": "Création de la fiche Google",
+      "es": "Configuración del perfil de Google",
+      "it": "Configurazione del profilo Google",
+      "tr": "Google profili kurulumu"
      },
      "price": 349,
      "from": false,
@@ -484,7 +864,11 @@
     {
      "name": {
       "de": "Google Profil pflegen",
-      "en": "Google profile upkeep"
+      "en": "Google profile upkeep",
+      "fr": "Suivi de la fiche Google",
+      "es": "Mantenimiento del perfil de Google",
+      "it": "Gestione del profilo Google",
+      "tr": "Google profili bakımı"
      },
      "price": 149,
      "from": false,
@@ -501,6 +885,26 @@
      "4 reels and 4 posts a month",
      "Content plan for your approval",
      "Short monthly report"
+    ],
+    "fr": [
+     "4 reels et 4 posts par mois",
+     "Calendrier éditorial soumis à votre accord",
+     "Court rapport mensuel"
+    ],
+    "es": [
+     "4 reels y 4 publicaciones al mes",
+     "Plan de contenidos para tu aprobación",
+     "Breve informe mensual"
+    ],
+    "it": [
+     "4 reel e 4 post al mese",
+     "Piano editoriale da approvare",
+     "Breve report mensile"
+    ],
+    "tr": [
+     "Ayda 4 reels ve 4 gönderi",
+     "Onayınıza sunulan içerik planı",
+     "Kısa aylık rapor"
     ]
    }
   },
@@ -508,13 +912,21 @@
    "key": "Werbung",
    "name": {
     "de": "Werbung",
-    "en": "Advertising"
+    "en": "Advertising",
+    "fr": "Publicité",
+    "es": "Publicidad",
+    "it": "Pubblicità",
+    "tr": "Reklam"
    },
    "options": [
     {
      "name": {
       "de": "Einrichtung der Kampagne",
-      "en": "Campaign setup"
+      "en": "Campaign setup",
+      "fr": "Mise en place de la campagne",
+      "es": "Configuración de la campaña",
+      "it": "Configurazione della campagna",
+      "tr": "Kampanya kurulumu"
      },
      "price": 490,
      "from": true,
@@ -523,7 +935,11 @@
     {
      "name": {
       "de": "Betreuung",
-      "en": "Management"
+      "en": "Management",
+      "fr": "Suivi",
+      "es": "Gestión",
+      "it": "Gestione",
+      "tr": "Yönetim"
      },
      "price": 490,
      "from": true,
@@ -542,6 +958,30 @@
      "Ad visuals and copy",
      "Management up to €3,000 ad budget a month, above that 15% of the budget",
      "Ad budget always separate"
+    ],
+    "fr": [
+     "Meta ou Google",
+     "Visuels et textes des annonces",
+     "Suivi jusqu’à 3 000 € de budget publicitaire par mois, au-delà 15 % du budget",
+     "Budget publicitaire toujours à part"
+    ],
+    "es": [
+     "Meta o Google",
+     "Imágenes y textos de los anuncios",
+     "Gestión de hasta 3.000 € de presupuesto al mes, por encima el 15 % del presupuesto",
+     "Presupuesto de anuncios siempre aparte"
+    ],
+    "it": [
+     "Meta o Google",
+     "Immagini e testi degli annunci",
+     "Gestione fino a 3.000 € di budget al mese, oltre il 15% del budget",
+     "Budget pubblicitario sempre a parte"
+    ],
+    "tr": [
+     "Meta veya Google",
+     "Reklam görselleri ve metinleri",
+     "Ayda 3.000 € reklam bütçesine kadar yönetim, üzerinde bütçenin %15’i",
+     "Reklam bütçesi her zaman ayrı"
     ]
    }
   },
@@ -549,13 +989,21 @@
    "key": "Print",
    "name": {
     "de": "Print und Verpackung",
-    "en": "Print and packaging"
+    "en": "Print and packaging",
+    "fr": "Impression et emballage",
+    "es": "Impresos y envases",
+    "it": "Stampa e packaging",
+    "tr": "Baskı ve ambalaj"
    },
    "options": [
     {
      "name": {
       "de": "Flyer oder Visitenkarte",
-      "en": "Flyer or business card"
+      "en": "Flyer or business card",
+      "fr": "Flyer ou carte de visite",
+      "es": "Folleto o tarjeta de visita",
+      "it": "Volantino o biglietto da visita",
+      "tr": "El ilanı veya kartvizit"
      },
      "price": 190,
      "from": true,
@@ -564,7 +1012,11 @@
     {
      "name": {
       "de": "Speisekarte",
-      "en": "Menu"
+      "en": "Menu",
+      "fr": "Menu de restaurant",
+      "es": "Carta de restaurante",
+      "it": "Menu del ristorante",
+      "tr": "Menü"
      },
      "price": 390,
      "from": true,
@@ -573,7 +1025,11 @@
     {
      "name": {
       "de": "Etikett oder Verpackung",
-      "en": "Label or packaging"
+      "en": "Label or packaging",
+      "fr": "Étiquette ou emballage",
+      "es": "Etiqueta o envase",
+      "it": "Etichetta o confezione",
+      "tr": "Etiket veya ambalaj"
      },
      "price": 590,
      "from": true,
@@ -590,6 +1046,26 @@
      "Designed to your brand",
      "Two rounds of changes",
      "Print-ready files, printing extra"
+    ],
+    "fr": [
+     "Design adapté à votre marque",
+     "Deux séries de corrections",
+     "Fichiers prêts à imprimer, impression en sus"
+    ],
+    "es": [
+     "Diseño acorde con tu marca",
+     "Dos rondas de cambios",
+     "Archivos listos para imprenta, impresión aparte"
+    ],
+    "it": [
+     "Design in linea con il tuo marchio",
+     "Due giri di correzioni",
+     "File pronti per la stampa, stampa a parte"
+    ],
+    "tr": [
+     "Markanıza uygun tasarım",
+     "İki düzeltme turu",
+     "Baskıya hazır dosyalar, baskı hariç"
     ]
    }
   }
@@ -597,17 +1073,41 @@
  "notes": {
   "de": [
    "Alle Preise in Euro. Ab-Preise gelten für den genannten Umfang, den Festpreis bekommen Sie vor dem Start.",
-   "Anfahrt bis 30 km ab Rostock inklusive, darüber 0,50 € pro km.",
+   "Bei Foto und Video vor Ort ist die Anfahrt bis 30 km ab Rostock inklusive, darüber 0,50 € pro km. Bei Reisen in andere Länder sehen Sie die Kosten vorher im Angebot.",
    "Monatliche Leistungen sind monatlich kündbar."
   ],
   "en": [
    "All prices in euros. \"From\" prices cover the scope shown; you get a fixed price before we start.",
-   "Travel up to 30 km from Rostock included, beyond that €0.50 per km.",
+   "For photo and video on site, travel up to 30 km from Rostock is included, beyond that €0.50 per km. For trips to other countries you see the travel cost in the quote first.",
    "Monthly services can be cancelled monthly."
+  ],
+  "fr": [
+   "Tous les prix sont en euros. Les prix « dès » valent pour l’étendue indiquée ; vous recevez un prix fixe avant le début.",
+   "Pour la photo et la vidéo sur place, le trajet jusqu’à 30 km de Rostock est compris, au-delà 0,50 € par km. Pour les autres pays, le coût du voyage figure d’abord dans le devis.",
+   "Les services mensuels sont résiliables chaque mois."
+  ],
+  "es": [
+   "Todos los precios en euros. Los precios «desde» valen para lo indicado; recibes un precio fijo antes de empezar.",
+   "Para foto y vídeo en tu local, el viaje hasta 30 km desde Rostock está incluido; más allá, 0,50 € por km. Para otros países ves antes el coste del viaje en el presupuesto.",
+   "Los servicios mensuales se pueden cancelar cada mes."
+  ],
+  "it": [
+   "Tutti i prezzi in euro. I prezzi «da» valgono per quanto indicato; ricevi un prezzo fisso prima dell’inizio.",
+   "Per foto e video da te, il viaggio fino a 30 km da Rostock è incluso, oltre 0,50 € al km. Per gli altri Paesi vedi prima il costo del viaggio nel preventivo.",
+   "I servizi mensili si possono disdire ogni mese."
+  ],
+  "tr": [
+   "Tüm fiyatlar avro cinsindendir. Başlangıç fiyatları belirtilen kapsam içindir, işe başlamadan önce sabit fiyat alırsınız.",
+   "Yerinizde fotoğraf ve video için Rostock’tan 30 km’ye kadar yol dahildir, sonrası km başına 0,50 €. Diğer ülkeler için yol masrafını önce teklifte görürsünüz.",
+   "Aylık hizmetler her ay iptal edilebilir."
   ]
  },
  "shootings": {
   "de": "Shooting-Auftrag einstellen: kostenlos. Fotografen zahlen 15 % nach dem Shooting.",
-  "en": "Posting a shoot: free. Photographers pay 15% after the shoot."
+  "en": "Posting a shoot: free. Photographers pay 15% after the shoot.",
+  "fr": "Publier un shooting : gratuit. Les photographes versent 15 % après le shooting.",
+  "es": "Publicar una sesión: gratis. Los fotógrafos pagan el 15 % después de la sesión.",
+  "it": "Pubblicare uno shooting: gratis. I fotografi pagano il 15% dopo lo shooting.",
+  "tr": "Çekim ilanı vermek ücretsiz. Fotoğrafçılar çekimden sonra %15 öder."
  }
 }
