@@ -3,7 +3,7 @@ const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAl
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), small = matchMedia('(max-width:819px)');
 
 /* ---------- Titelbild: Tuch und Wort ---------- */
-const hero = $('.hero'), cloth = new Cloth($('#cloth'), {word: 'maha', hem: .925, place: () => { if (small.matches) return [.5, .26, .74, .37]; const c = $('#cloth'), half = Math.min(.19, .32 * c.clientHeight / c.clientWidth); return [ORYX.lang === 'ar' ? .025 + half : .975 - half, .43, .38, .64]; }});
+const hero = $('.hero'), cloth = new Cloth($('#cloth'), {word: 'maha', hem: .925, place: () => { const c = $('#cloth'); if (small.matches) { const gap = $('#h1').getBoundingClientRect().top - c.getBoundingClientRect().top - 84, H = c.clientHeight; return [.5, (72 + gap / 2) / H, .74, Math.max(90, gap) / H]; } const half = Math.min(.19, .32 * c.clientHeight / c.clientWidth); return [ORYX.lang === 'ar' ? .025 + half : .975 - half, .43, .38, .64]; }});
 const cloth2 = new Cloth($('#cloth2'), {word: 'taswir', hem: 2, t: 40, place: () => { const c = $('#cloth2'); return small.matches ? [.5, 170 / c.clientHeight, .84, .5] : [ORYX.lang === 'ar' ? .25 : .755, .5, .43, .6]; }});
 let wrote = 0, wrote2 = 0, lastY = scrollY;
 /* Zeilen der Überschrift steigen auf. Nur ganze Zeilen, arabische Wörter bleiben verbunden */
