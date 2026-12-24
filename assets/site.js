@@ -8,9 +8,14 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const read = () => { try { return JSON.parse(localStorage.getItem('oryx') || '{}'); } catch (e) { return {}; } };
 const store = k => read()[k];
 const save = (k, v) => { try { localStorage.setItem('oryx', JSON.stringify({...read(), [k]: v})); } catch (e) {} };
-const T = {de: {}, en: {}};
-const asked = new URLSearchParams(location.search).get('lang'), ok = l => ['de', 'en'].includes(l);
-let L = ok(asked) ? asked : ok(store('lang')) ? store('lang') : 'de';
+/* Sprachen der Website. Neue Sprache: hier eintragen und ihre Texte mit ORYX.add({xx:{…}}) laden.
+   Welche Schlüssel es gibt, zeigt ORYX.texts.de. Fehlt ein Text, erscheint er auf Deutsch. */
+const LANGS = [['de', 'Deutsch'], ['en', 'English']];
+const T = Object.fromEntries(LANGS.map(([l]) => [l, {}]));
+const asked = new URLSearchParams(location.search).get('lang'), ok = l => LANGS.some(x => x[0] === l);
+/* Erster Besuch: Sprache des Browsers, wenn es sie hier gibt. Suchmaschinen lesen immer Deutsch */
+const browser = /bot|crawl|spider|slurp/i.test(navigator.userAgent) ? '' : (navigator.languages || []).map(l => l.slice(0, 2).toLowerCase()).find(ok);
+let L = ok(asked) ? asked : ok(store('lang')) ? store('lang') : browser || 'de';
 if (ok(asked)) save('lang', asked);
 root.lang = L; root.dir = 'ltr';
 
@@ -29,10 +34,12 @@ const LOGIN = /(^|\.)oryxstudio\.de$/.test(location.hostname) ? '' : 'fotografen
 const build = () => { const home = page === 'index.html' ? '#top' : 'index.html';
 const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
 const LINKS = [['leistungen.html', 'navServices', 'Leistungen'], ['projekte.html', 'navWork', 'Projekte'], ['shootings.html', 'navShoots', 'Shootings'], ['preise.html', 'navPrices', 'Preise']];
-const langs = `<div class="langs" role="group" aria-label="Sprache" data-ta="lang">${[['de', 'Deutsch'], ['en', 'English']].map(([l, n]) => `<button type="button" data-lang="${l}" lang="${l}" aria-label="${n}">${l.toUpperCase()}</button>`).join('')}</div>`;
+const globe = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>';
+const langs = `<div class="langs" role="group" aria-label="Sprache" data-ta="lang">${globe}${LANGS.map(([l, n]) => `<button type="button" data-lang="${l}" lang="${l}">${n}</button>`).join('')}</div>`;
+const pick = `<label class="pick">${globe}<span class="long"></span><span class="short"></span><i></i><select aria-label="Sprache" data-ta="lang">${LANGS.map(([l, n]) => `<option value="${l}" lang="${l}">${n}</option>`).join('')}</select></label>`;
 const header = `<a class="skip" href="#main" data-t="skip">Zum Inhalt springen</a>
 <header class="nav"><div class="in"><a class="logo" href="${home}" aria-label="ORYX, Startseite" data-ta="home"><img src="assets/logo/oryx-lockup-on-dark.svg" alt="" width="113" height="50"></a>
-<nav aria-label="Hauptnavigation" data-ta="nav"><ul>${LINKS.map(l => `<li>${item(...l)}</li>`).join('')}</ul></nav>${LOGIN ? `<span class="login">${item(LOGIN, 'navLogin', 'Login')}</span>` : ''}${langs}
+<nav aria-label="Hauptnavigation" data-ta="nav"><ul>${LINKS.map(l => `<li>${item(...l)}</li>`).join('')}</ul></nav>${LOGIN ? `<span class="login">${item(LOGIN, 'navLogin', 'Login')}</span>` : ''}${pick}
 <a class="btn btn-s" href="anfrage.html" data-t="navCta">Angebot anfragen</a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menü" data-ta="menu"><i></i><i></i></button></div></header>
 <div class="sheet" id="sheet"><div>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Gratis-Dreh'], ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Fotografen-Login']] : [])].map(l => item(...l)).join('')}</div><a class="btn" href="anfrage.html" data-t="navCta">Angebot anfragen</a>${langs}</div>`;
@@ -41,18 +48,19 @@ const footer = `<footer class="foot"><div class="wrap"><div class="cols">
 <div><h2 data-t="footPages">Seiten</h2><ul>${[LINKS[0], LINKS[1], LINKS[2], LINKS[3], ['gratis-dreh.html', 'navFree', 'Gratis-Dreh'], ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Fotografen-Login']] : [])].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
 <div><h2 data-t="footContact">Kontakt</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="anfrage.html" data-t="navCta">Angebot anfragen</a></li></ul></div>
 <div><h2 data-t="footLegal">Rechtliches</h2><ul><li>${item('impressum.html', 'imprint', 'Impressum')}</li><li>${item('datenschutz.html', 'privacy', 'Datenschutz')}</li></ul></div>
-</div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span></div></div></footer>`;
+</div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span>${langs}</div></div></footer>`;
 return {header, footer}; };
 
 function paint(first) {
   $$('[data-t]').forEach(e => { const v = t(e.dataset.t); if (e.innerHTML !== v) e.innerHTML = v; });
   $$('[data-tp]').forEach(e => e.placeholder = t(e.dataset.tp));
   $$('[data-ta]').forEach(e => e.setAttribute('aria-label', t('a_' + e.dataset.ta)));
-  $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === L));
+  $$('button[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === L));
+  $$('.pick').forEach(p => { p.querySelector('select').value = L; p.querySelector('.long').textContent = LANGS.find(x => x[0] === L)[1]; p.querySelector('.short').textContent = L.toUpperCase(); });
   if (T[L].title || T.de.title) document.title = t('title');
   document.dispatchEvent(new CustomEvent('oryx:lang', {detail: {lang: L, first}}));
 }
-function setLang(l) { L = l; root.lang = l; save('lang', l); paint(false); }
+function setLang(l) { if (!ok(l) || l === L) return; L = l; const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); history.replaceState(null, '', u); } root.lang = l; save('lang', l); paint(false); }
 
 let lenis = null; const frame = [];
 const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };
@@ -65,9 +73,11 @@ addEventListener('DOMContentLoaded', () => {
   T.de.title = T.de.title || document.title;
   paint(true);
   document.addEventListener('click', e => {
-    const b = e.target.closest('[data-lang]'); if (b) return setLang(b.dataset.lang);
+    const b = e.target.closest('button[data-lang]'); if (b) return setLang(b.dataset.lang);
     const a = e.target.closest('a[href^="#"]'); if (a) { const id = a.getAttribute('href'); if (id.length > 1) { setMenu(false); if (go(id)) { e.preventDefault(); if (id === '#main') $('#main').focus(); else history.replaceState(null, '', id === '#top' ? location.pathname + location.search : id); } } }
   });
+
+  document.addEventListener('change', e => { if (e.target.matches('.pick select')) setLang(e.target.value); });
 
   /* Menü */
   const nav = $('.nav'), mb = $('.burger'), sheet = $('#sheet');
@@ -89,5 +99,5 @@ addEventListener('DOMContentLoaded', () => {
   const vio = new IntersectionObserver(es => es.forEach(({target: v, isIntersecting: s}) => { if (s && !reduce) { if (v.preload === 'none') v.preload = 'auto'; v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
   $$('video[data-auto]').forEach(v => vio.observe(v));
 });
-window.ORYX = {add, t, get lang() { return L; }, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
+window.ORYX = {add, t, langs: LANGS, texts: T, get lang() { return L; }, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
 })();

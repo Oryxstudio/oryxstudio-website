@@ -18,9 +18,11 @@ def paket(p, cls=''):
     return f'<article{cls}><h3>{t(p["name"])}</h3>{t(p["for"], "p")}<p class="amt">{ab}{e} {per}</p>{dots(p["points"])}<a class="{b}" href="anfrage.html?paket={quote(p["key"])}" data-t="choose">Auswählen</a></article>\n'
 P = D['packages']; main = '<div class="plans">\n' + ''.join(paket(p, ' class="main"' if p['recommended'] else '') for p in P[:3]) + '</div>\n'
 for p in P[3:]: main += '<div class="plan-wide">' + paket(p) + '</div>\n'
-rows = ''
+rows = over = ''
 for s in D['services']:
     ops = ''
+    lo = s['options'][0]; a = lo['from'] or len(s['options']) > 1  # die erste Zeile ist die übliche Leistung
+    over += f'<li><a href="#p-{s["key"].lower()}">{t(s["name"])}<span>{"<span data-t=\"pxFrom\">ab</span> " if a else ""}{eur(lo["price"])}{" <span data-t=\"pm\">pro Monat</span>" if lo["per"] == "month" else ""}</span></a></li>'
     for o in s['options']:
         ab, e, per = amt(o); ops += f'<div><dt>{t(o["name"])}</dt><dd>{ab}{e}{" " + per if o["per"] == "month" else ""}</dd></div>'
     rows += f'<article class="pr" id="p-{s["key"].lower()}"><div><h3>{t(s["name"])}</h3>{dots(s["points"])}<a class="link" href="anfrage.html?leistung={s["key"]}" data-t="askThis">Dafür anfragen</a></div><dl>{ops}</dl></article>\n'
@@ -28,6 +30,7 @@ notes = ''.join(t({'de': a, 'en': b}, 'li') for a, b in zip(D['notes']['de'], D[
 EN['pxFrom'] = 'from'
 einzel = f'''<section class="sec milk on-light" id="einzeln"><div class="wrap">
 <div class="head"><h2 data-t="pxH">Jede Leistung einzeln.</h2><p class="lead" data-t="pxP">Den genauen Festpreis bekommen Sie nach einem kurzen Gespräch, bevor wir anfangen.</p></div>
+<ul class="over">{over}</ul>
 {rows}<ul class="dots notes">{notes}</ul>
 <p class="shootnote">{t(D["shootings"])} <a class="link" href="shootings.html" data-t="shCta">Zu den Shootings</a></p>
 </div></section>

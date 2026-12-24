@@ -21,9 +21,9 @@ ORYX.onFrame((dt, now) => {
   cloth.progress = 1 - Math.pow(1 - wrote, 1.8); cloth.g = Math.min(1, cloth.g + v * .0016); cloth.tick(dt, now);
   if (cloth2.vis && cloth2.canvas.getBoundingClientRect().top < innerHeight * .55) wrote2 = Math.min(1, wrote2 + dt / 2.4); cloth2.progress = 1 - Math.pow(1 - wrote2, 1.8); cloth2.tick(dt, now);
   if (hr.bottom > innerHeight * 1.5 || !panels.length) return;
-  const vh = innerHeight, r = panels.map(p => p.getBoundingClientRect().top), line = small.matches ? .72 : .78; let a = 0; r.forEach((y, i) => { if (y < vh * line) a = i; });
+  const vh = innerHeight, r = panels.map(p => p.getBoundingClientRect().top), line = small.matches ? .72 : .55; let a = 0; r.forEach((y, i) => { if (y < vh * line) a = i; });
   if (a !== cur) { prog = a > cur ? 0 : 1; cur = a; ink.set(panels[a].dataset.word); }
-  const aim = clamp((vh * line - r[a]) / (vh * (small.matches ? .42 : .7))), next = r[a + 1] ?? 1e9;
+  const aim = clamp((vh * line - r[a]) / (vh * (small.matches ? .42 : .48))), next = r[a + 1] ?? 1e9;
   prog += (aim - prog) * (1 - Math.exp(-dt * 9)); ink.progress = prog; ink.fade = reduce ? 1 : clamp((next - vh * line) / (vh * .14));
 });
 
