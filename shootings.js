@@ -187,7 +187,7 @@ let started=false;
 document.addEventListener('oryx:lang',()=>{words();if(!started){started=true;load()}});
 $('note').hidden=LIVE;$('p-date').min=today();
 
-/* cloth with the word taswir (photography), written once in gold */
-{const c=new Cloth($('cloth'),{word:'taswir',hem:.92,place:()=>innerWidth<820?[.5,Math.min(.24,190/$('cloth').clientHeight),.8,.34]:ORYX.lang==='ar'?[.27,.42,.44,.6]:[.73,.42,.44,.6]});let p=0;
+/* cloth with the gold ornament, drawn once */
+{const c=new Cloth($('cloth'),{word:'taswir',hem:.92,place:()=>{const ch=$('cloth').clientHeight,h=Math.min(innerWidth*.74,340)-84;return innerWidth<820?[.5,(72+h/2)/ch,.8,h/ch]:ORYX.lang==='ar'?[.27,.42,.44,.6]:[.73,.42,.44,.6]}});let p=0;
 ORYX.onFrame((dt,now)=>{if(c.ready)p=Math.min(1,p+dt/2.4);c.progress=1-Math.pow(1-p,2);c.tick(dt,now)});document.addEventListener('oryx:lang',()=>c.gl&&c.draw())}
 }
