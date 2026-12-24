@@ -30,9 +30,9 @@
 @media(max-width:480px){.q{flex-direction:column;align-items:flex-start}}
 @media(max-width:700px){
  #check .wrap,#werkstatt .wrap{gap:28px}#check .lead{margin-top:-16px}.tool{gap:28px}
- .q{flex-direction:row;align-items:center;gap:14px;padding:12px 0}.q p{line-height:1.35}.q small{font-size:.8125rem;margin-top:3px}
- .yn{gap:4px}.yn button{min-height:44px;padding:6px 12px;font-size:.875rem}
- .tabs{gap:6px}.tabs button{font-size:1rem;min-height:44px;padding-inline:14px}
- .res{gap:12px;padding:24px 20px}.ring{width:140px}.val b{font-size:2.5rem}.verdict{font-size:1.1875rem}
+ .q{flex-direction:row;align-items:center;gap:14px;padding:12px 0}.q p{line-height:1.35}.q small{font-size:.875rem;margin-top:3px}
+ .yn{gap:4px}.yn button{min-height:40px;padding:5px 11px;font-size:.875rem}
+ .tabs{gap:6px}.tabs button{font-size:1rem;min-height:42px;padding-inline:13px}
+ .res{gap:12px;padding:24px 20px}.ring{width:120px}.val b{font-size:2.5rem}.verdict{font-size:1.1875rem}
  .idea{padding:20px}.idea dl{margin-top:8px}.idea .hook{font-size:1.0625rem}.ideas{gap:14px}
 }
