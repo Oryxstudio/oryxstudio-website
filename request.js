@@ -6,8 +6,6 @@ const LIVE=/(^|\.)oryxstudio\.de$/.test(location.hostname);
 const $=i=>document.getElementById(i),t=ORYX.t;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const mailOk=el=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(el.value.trim());
-ORYX.add({de:{sending:'Wird gesendet …',eReq:'Bitte ausfüllen.',eMail:'Diese E-Mail-Adresse ist unvollständig.',eEur:'Bitte einen Betrag in ganzen Euro eingeben.',eDate:'Das Datum liegt in der Vergangenheit.',fail:'Senden hat nicht geklappt. Ihre Angaben sind noch da. Versuchen Sie es noch einmal oder schreiben Sie an',sim:'Vorschau: Es wurde nichts gesendet.'},
-en:{sending:'Sending …',eReq:'Please fill this in.',eMail:'This email address is incomplete.',eEur:'Please enter an amount in whole euros.',eDate:'This date is in the past.',fail:'Sending did not work. Your details are still here. Try again or write to',sim:'Preview: nothing was sent.',ds:'Privacy',fName:'Your name',fMail:'Email',fTel:'Phone or WhatsApp, optional',note:'Preview. The forms send nothing here.'}});
 const ref=p=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return p+'-'+[...crypto.getRandomValues(new Uint8Array(6))].map(n=>a[n%32]).join('')};
 const line=s=>String(s||'').replace(/\s*\n\s*/g,' / ').trim();
 async function deliver(tag,mark,who,rows){

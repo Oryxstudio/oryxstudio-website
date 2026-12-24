@@ -197,3 +197,7 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
  .sh-ofr dl{margin:12px 0}
  .sh-doc h3{font-size:1.0625rem;margin-top:22px}
 }
+/* photographers: what it costs. Contract: German or English text */
+.sh-side1{margin-top:-8px;max-width:46ch;font-size:.9375rem;color:var(--gold)}
+.sh-cl{gap:20px;margin-bottom:14px}.sh-cl .link{padding-block:10px;font-size:.9375rem;color:inherit;background-size:0 0;text-decoration:none}.sh-cl .link[aria-pressed=true]{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+@media print{.sh-cl{display:none!important}}
