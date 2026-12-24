@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a quote | ORYX Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Brand, website, app, AI agent, photo, video or advertising: describe your project and get a quote with a fixed price.">
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/anfrage.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="shootings.css">
+<script src="assets/site.js" data-texts="shoot"></script>
+</head>
+<body class="sh" data-title="title_anfrage">
+<div data-site="header"></div>
+
+<main id="main" tabindex="-1">
+<section class="sh-top" id="top"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap">
+<p class="sh-note" id="note" data-t="note" hidden>Preview. The forms send nothing here.</p>
+<h1 data-t="aH1">What are you planning?</h1>
+<p class="lead" data-t="aLead">Tell us what you need. The request is free and commits you to nothing.</p>
+</div></section>
+
+<section class="sh-post" id="anfrage">
+<div class="wrap">
+<div>
+<form class="sh-form" id="quote" novalidate>
+<p class="sh-pkg" id="pkg" hidden><span data-t="aPkg">Chosen package:</span> <b></b> <button type="button" class="link" data-t="aPkgX">Request without a package</button></p>
+<fieldset><legend data-t="aSv">What do you need? You can choose several.</legend><div class="sh-pick" id="g-sv"><label><input type="checkbox" name="leistung" value="Marke"><span data-t="aV0">Brand and logo</span></label><label><input type="checkbox" name="leistung" value="Website"><span data-t="aV1">Websites</span></label><label><input type="checkbox" name="leistung" value="App"><span data-t="aV2">Apps and software</span></label><label><input type="checkbox" name="leistung" value="KI-Agent"><span data-t="aV3">AI agents</span></label><label><input type="checkbox" name="leistung" value="Foto"><span data-t="aV4">Photography</span></label><label><input type="checkbox" name="leistung" value="Video"><span data-t="aV5">Video and reels</span></label><label><input type="checkbox" name="leistung" value="Marketing"><span data-t="aV6">Social media and marketing</span></label><label><input type="checkbox" name="leistung" value="Werbung"><span data-t="aV7">Advertising</span></label><label><input type="checkbox" name="leistung" value="Print"><span data-t="aV8">Print and packaging</span></label></div><span class="sh-e" id="g-sv-e" role="alert"></span>
+<p class="sh-hint" id="g-photo" hidden><span data-t="aPh">For a single shoot there is a separate way:</span> <a href="shooting-anfragen.html" data-t="aPhL">Request a shoot</a></p></fieldset>
+<label class="sh-f"><span data-t="aText">What do you have in mind?</span><textarea id="g-text" maxlength="1500" data-tp="aTextP" placeholder="For example: we open a café in March and need a logo, a menu and a website."></textarea><span class="sh-e" id="g-text-e" role="alert"></span></label>
+<fieldset><legend data-t="aBud">What budget do you have in mind?</legend><div class="sh-pick"><label><input type="radio" name="budget" value="offen" checked><span data-t="aB0">I do not know yet</span></label><label><input type="radio" name="budget" value="bis 500"><span data-t="aB1">Up to €500</span></label><label><input type="radio" name="budget" value="500-1500"><span data-t="aB2">€500 to €1,500</span></label><label><input type="radio" name="budget" value="1500-5000"><span data-t="aB3">€1,500 to €5,000</span></label><label><input type="radio" name="budget" value="ab 5000"><span data-t="aB4">€5,000 or more</span></label></div></fieldset>
+<fieldset><legend data-t="aSt">When should it start?</legend><div class="sh-pick"><label><input type="radio" name="start" value="offen" checked><span data-t="aS0">Still open</span></label><label><input type="radio" name="start" value="sofort"><span data-t="aS1">As soon as possible</span></label><label><input type="radio" name="start" value="4 Wochen"><span data-t="aS2">Within the next 4 weeks</span></label><label><input type="radio" name="start" value="3 Monate"><span data-t="aS3">Within the next 3 months</span></label></div></fieldset>
+<div class="sh-row">
+<label class="sh-f"><span data-t="fName">Your name</span><input id="g-name" maxlength="80" autocomplete="name"><span class="sh-e" id="g-name-e" role="alert"></span></label>
+<label class="sh-f"><span data-t="fMail">Email</span><input id="g-mail" type="email" maxlength="120" autocomplete="email"><span class="sh-e" id="g-mail-e" role="alert"></span></label>
+</div>
+<div class="sh-row">
+<label class="sh-f"><span data-t="aFirm">Company, optional</span><input id="g-firm" maxlength="80" autocomplete="organization"></label>
+<label class="sh-f"><span data-t="aLink">Website or Instagram, optional</span><input id="g-link" maxlength="200" dir="ltr"></label>
+</div>
+<fieldset><legend data-t="aKon">How may we reply?</legend><div class="sh-pick"><label><input type="radio" name="kontakt" value="mail" checked><span data-t="aK0">Email</span></label><label><input type="radio" name="kontakt" value="whatsapp"><span data-t="aK1">WhatsApp</span></label><label><input type="radio" name="kontakt" value="telefon"><span data-t="aK2">Phone</span></label></div></fieldset>
+<label class="sh-f" id="g-telw" hidden><span data-t="aTel">Your phone number</span><input id="g-tel" type="tel" maxlength="40" autocomplete="tel"><span class="sh-e" id="g-tel-e" role="alert"></span></label>
+<label class="sh-hp" aria-hidden="true">x<input type="text" id="g-honey" tabindex="-1" autocomplete="off"></label>
+<p class="sh-fail" id="g-fail" role="alert" hidden></p>
+<div><button class="btn" id="g-send" data-t="aGo">Request a quote</button></div>
+<p class="sh-hint"><span data-t="aCon">By sending you agree that we use your details to handle your request.</span> <a href="datenschutz.html" data-t="ds">Privacy</a></p>
+</form>
+<div class="sh-done" id="g-done" tabindex="-1" hidden></div>
+</div>
+<aside class="sh-next"><h2 data-t="aNx">What happens next</h2>
+<ol><li data-t="aN1">We read your request ourselves.</li><li data-t="aN2">You get an answer within 48 hours: yes, a question, or an honest no.</li><li data-t="aN3">If it fits, a quote with a fixed price and a schedule follows. Only then do you decide.</li></ol>
+<p><a class="link" href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></p></aside>
+</div>
+</section>
+
+<section class="sec sand on-light" id="fragen">
+<div class="wrap faq">
+<h2 data-t="qh">Good to know</h2>
+<div>
+<details><summary data-t="aQ1">Where do you work?</summary><p data-t="aA1">Design, code and advertising work remotely, all over Europe. For photos and video we travel to you from Rostock in Germany. The travel cost is in the quote.</p></details>
+<details><summary data-t="aQ2">What does a logo, a website or an app cost?</summary><p data-t="gfPrice">A logo starts at €790, a website at €1,490 and a web app at €7,900. We tell you the fixed price for your project before we begin.</p></details>
+<details><summary data-t="aQ3">Which languages can an AI agent speak?</summary><p data-t="aA3">English, German, French, Spanish, Arabic and Turkish, for example. We set up the languages your customers speak and test them with you.</p></details>
+<details><summary data-t="aQ4">Who owns the videos?</summary><p data-t="aA4">You may use all content for your business without limits. We only show it as a reference with your consent.</p></details>
+<details><summary data-t="aQ5">Do you need my passwords?</summary><p data-t="aA5">No. You add us as a partner in Meta Business Suite and your Google profile. Your passwords stay with you.</p></details>
+<details><summary data-t="aQ6">Do I have to be on camera?</summary><p data-t="aA6">Only if you want to. Many reels show products, hands and atmosphere.</p></details>
+</div>
+</div>
+</section>
+</main>
+
+<div data-site="footer"></div>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
+<script src="request.js"></script>
+<script src="anfrage.js"></script>
+</body>
+</html>

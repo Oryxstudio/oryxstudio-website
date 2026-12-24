@@ -1,0 +1,96 @@
+{
+ "updated": "2026-12-24T00:00:00Z",
+ "offers": [
+  {
+   "id": "S-DEMO01",
+   "title": "Portraits on Barceloneta beach",
+   "kind": "portrait",
+   "city": "Barcelona",
+   "country": "ES",
+   "date": "flexibel",
+   "budget": 120,
+   "text": "Five edited pictures for my profile, ideally early in the morning in soft light. Clothes and place are already decided.",
+   "status": "offen",
+   "posted": "2026-12-22",
+   "level": "alle"
+  },
+  {
+   "id": "S-DEMO02",
+   "title": "Small wedding at the town hall",
+   "kind": "event",
+   "city": "Vienna",
+   "country": "AT",
+   "date": "2027-03-20",
+   "budget": 450,
+   "text": "The ceremony and one hour afterwards in the park, 25 guests. We would like natural pictures without many posed groups.",
+   "status": "offen",
+   "posted": "2026-12-21",
+   "level": "profi"
+  },
+  {
+   "id": "S-DEMO03",
+   "title": "New menu, twelve dishes",
+   "kind": "produkt",
+   "city": "Lyon",
+   "country": "FR",
+   "date": "2027-01-18",
+   "budget": 380,
+   "text": "Twelve dishes in daylight at the restaurant, plus two pictures of the room. We need them for the menu and Instagram.",
+   "status": "offen",
+   "posted": "2026-12-20",
+   "level": "alle"
+  },
+  {
+   "id": "S-DEMO04",
+   "title": "Classic car by the harbour",
+   "kind": "auto",
+   "city": "Hamburg",
+   "country": "DE",
+   "date": "flexibel",
+   "budget": 200,
+   "text": "Mercedes W123 from 1982, freshly restored. Best at blue hour, parked and moving.",
+   "status": "offen",
+   "posted": "2026-12-19",
+   "level": "alle"
+  },
+  {
+   "id": "S-DEMO05",
+   "title": "Dancer looking for a free series",
+   "kind": "portrait",
+   "city": "Milan",
+   "country": "IT",
+   "date": "flexibel",
+   "budget": 0,
+   "text": "Contemporary dance, movement and fabric. I am looking for someone who also wants to build a portfolio.",
+   "status": "offen",
+   "posted": "2026-12-18",
+   "level": "alle"
+  },
+  {
+   "id": "S-DEMO06",
+   "title": "Three generations at home",
+   "kind": "familie",
+   "city": "Rotterdam",
+   "country": "NL",
+   "date": "2027-01-09",
+   "budget": null,
+   "text": "Grandparents, parents and two children in the living room. About one hour, calm pictures to frame.",
+   "status": "offen",
+   "posted": "2026-12-17",
+   "level": "alle"
+  },
+  {
+   "id": "S-DEMO07",
+   "title": "Team photos for the website",
+   "kind": "business",
+   "city": "Istanbul",
+   "country": "TR",
+   "date": "2027-01-28",
+   "budget": 600,
+   "text": "Eight people, one by one and as a group, in the office. The same background for all, delivery within one week.",
+   "status": "vergeben",
+   "posted": "2026-12-12",
+   "level": "profi"
+  }
+ ]
+}

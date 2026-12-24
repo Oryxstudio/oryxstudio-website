@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a shoot | ORYX Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Describe your shoot with subject, place, date and budget, anywhere in Europe. ORYX reads every request and answers yes or no.">
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/shooting-anfragen.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="shootings.css">
+<script src="assets/site.js" data-texts="shoot"></script>
+</head>
+<body class="sh" data-title="title_shooting-anfragen">
+<div data-site="header"></div>
+
+<main id="main" tabindex="-1">
+<section class="sh-top" id="top"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap">
+<p class="sh-note" id="note" data-t="note" hidden>Preview. The forms send nothing here.</p>
+<h1 data-t="ph">Describe your shoot</h1>
+<p class="lead" data-t="pp">This is free. ORYX reads every request and tells you whether we accept it. Only then does it appear on the page, without your name and contact details.</p>
+</div></section>
+
+<section class="sh-post" id="aufgeben">
+<div class="wrap">
+<div>
+<form class="sh-form" id="post" novalidate>
+<fieldset><legend data-t="fKind">What should be photographed?</legend><div class="sh-pick" id="p-kinds"></div></fieldset>
+<fieldset><legend data-t="fWho">Who is the job for?</legend><div class="sh-pick">
+<label><input type="radio" name="who" value="privat" id="w-p" checked><span data-t="wP">Private</span></label>
+<label><input type="radio" name="who" value="firma" id="w-f"><span data-t="wF">Company</span></label></div>
+<label class="sh-f" id="firm" style="margin-top:14px" hidden><span data-t="fFirm">Company name, not shown on the page</span><input id="p-firm" name="firm" maxlength="80" autocomplete="organization"><span class="sh-e" id="e-firm" role="alert"></span></label></fieldset>
+<label class="sh-f"><span data-t="fTitle">Job title</span><input id="p-title" name="title" maxlength="60" data-tp="phTitle" placeholder="Portraits on the beach"><span class="sh-e" id="e-title" role="alert"></span></label>
+<label class="sh-f"><span data-t="fText">Description</span><textarea id="p-text" name="text" maxlength="600" data-tp="phText" placeholder="How many pictures, what mood, what will you use them for?"></textarea><span class="sh-e" id="e-text" role="alert"></span></label>
+<div class="sh-row">
+<label class="sh-f"><span data-t="fCity">City</span><input id="p-city" name="city" maxlength="40" autocomplete="address-level2" placeholder="Madrid"><span class="sh-e" id="e-city" role="alert"></span></label>
+<label class="sh-f"><span data-t="countryL">Country</span><select id="p-land" autocomplete="country" data-land></select><span class="sh-e" id="p-land-e" role="alert"></span></label>
+</div>
+<label class="sh-f"><span data-t="fDate">Date, leave empty if flexible</span><input id="p-date" name="date" type="date"><span class="sh-e" id="e-date" role="alert"></span></label>
+<fieldset><legend data-t="fBud">Budget</legend><div class="sh-pick">
+<label><input type="radio" name="bud" value="pay" id="b-pay" checked><span data-t="bPay">I will pay</span></label>
+<label><input type="radio" name="bud" value="open" id="b-open"><span data-t="bOpen">Please send me quotes</span></label>
+<label><input type="radio" name="bud" value="tfp" id="b-tfp"><span data-t="bTfp">Free shoot (TFP)</span></label></div>
+<label class="sh-f" id="eur" style="margin-top:14px;max-width:240px"><span data-t="fEur">Amount in euros</span><input id="p-eur" name="eur" inputmode="numeric" maxlength="6" placeholder="150"><span class="sh-e" id="e-eur" role="alert"></span></label>
+<p class="sh-hint" id="tfp-h" data-t="hTfp" hidden>No fee: both sides bring their time and may use the finished pictures.</p></fieldset>
+<fieldset><legend data-t="fLev">Who may apply?</legend><div class="sh-pick">
+<label><input type="radio" name="level" value="alle" id="l-a" checked><span data-t="lA">Talents and professionals</span></label>
+<label><input type="radio" name="level" value="profi" id="l-p"><span data-t="lP">Professionals only</span></label></div></fieldset>
+<div class="sh-row">
+<label class="sh-f"><span data-t="fName">Your name</span><input id="p-name" name="name" maxlength="80" autocomplete="name"><span class="sh-e" id="e-name" role="alert"></span></label>
+<label class="sh-f"><span data-t="fMail">Email</span><input id="p-mail" name="email" type="email" maxlength="120" autocomplete="email"><span class="sh-e" id="e-mail" role="alert"></span></label>
+</div>
+<label class="sh-f"><span data-t="fTel">Phone or WhatsApp, optional</span><input id="p-tel" name="phone" type="tel" maxlength="40" autocomplete="tel"></label>
+<label class="sh-check"><input type="checkbox" id="p-ok" name="ok"><span><span data-t="pOk">I am at least 18 years old. ORYX may publish the job without my contact details and pass my contact to the person I choose.</span> <a href="datenschutz.html" data-t="ds">Privacy</a></span><span class="sh-e" id="e-ok" role="alert"></span></label>
+<label class="sh-hp" aria-hidden="true">x<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
+<p class="sh-fail" id="p-fail" role="alert" hidden></p>
+<div><button class="btn" id="p-send" data-t="pSend">Post the job</button></div>
+</form>
+<div class="sh-done" id="p-done" tabindex="-1" hidden></div>
+</div>
+<aside class="sh-prev" id="prev"><p data-t="prev">This is how your job will appear on the page:</p><div class="sh-card" id="card"></div></aside>
+</div>
+</section>
+</main>
+
+<div data-site="footer"></div>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
+<script src="request.js"></script>
+<script src="shootings.js"></script>
+</body>
+</html>

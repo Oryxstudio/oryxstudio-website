@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Photo jobs on the side | ORYX Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Photo jobs across Europe, next to your job or full time. Create your profile once, for talents and professionals, checked by ORYX.">
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/fotografen.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="shootings.css">
+<script src="assets/site.js" data-texts="shoot"></script>
+</head>
+<body class="sh" data-title="title_fotografen">
+<div data-site="header"></div>
+
+<main id="main" tabindex="-1">
+<section class="sh-top" id="top"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap">
+<p class="sh-note" id="note" data-t="note" hidden>Preview. The forms send nothing here.</p>
+<h1 data-t="oh">Earn on the side with your camera</h1>
+<p class="lead" data-t="op">Photo jobs near you, next to your job or studies, or full time. You choose the jobs and name your price.</p>
+<p class="sh-side1" data-t="oSide">Joining is free. Only after a paid shoot does 15% go to ORYX.</p>
+</div></section>
+
+<section class="sh-prof" id="profil">
+<div class="wrap">
+<div>
+<h2 data-t="ch">How we choose</h2>
+<div class="sh-crit" id="crit"></div>
+</div>
+<div>
+<form class="sh-form" id="prof" novalidate>
+<fieldset><legend data-t="oLev">Where are you now?</legend><div class="sh-pick">
+<label><input type="radio" name="level" value="talent" id="o-t" checked><span data-t="oT">Talent</span></label>
+<label><input type="radio" name="level" value="profi" id="o-p"><span data-t="oP">Professional</span></label></div></fieldset>
+<div class="sh-row">
+<label class="sh-f"><span data-t="fName">Your name</span><input id="o-name" maxlength="80" autocomplete="name"><span class="sh-e" id="o-name-e" role="alert"></span></label>
+<label class="sh-f"><span data-t="fMail">Email</span><input id="o-mail" type="email" maxlength="120" autocomplete="email"><span class="sh-e" id="o-mail-e" role="alert"></span></label>
+</div>
+<div class="sh-row">
+<label class="sh-f"><span data-t="fCity">City</span><input id="o-city" maxlength="40" autocomplete="address-level2"><span class="sh-e" id="o-city-e" role="alert"></span></label>
+<label class="sh-f"><span data-t="countryL">Country</span><select id="o-land" autocomplete="country" data-land></select><span class="sh-e" id="o-land-e" role="alert"></span></label>
+</div>
+<label class="sh-f"><span data-t="fTel">Phone or WhatsApp, optional</span><input id="o-tel" type="tel" maxlength="40" autocomplete="tel"></label>
+<fieldset><legend data-t="oKinds">What do you photograph?</legend><div class="sh-pick" id="o-kinds"></div><span class="sh-e" id="o-kinds-e" role="alert"></span></fieldset>
+<div class="sh-row">
+<label class="sh-f"><span data-t="oPort">Portfolio or Instagram</span><input id="o-port" maxlength="200" dir="ltr" placeholder="instagram.com/…"><span class="sh-e" id="o-port-e" role="alert"></span></label>
+<label class="sh-f"><span data-t="oCam">Your camera</span><input id="o-cam" maxlength="80" dir="ltr" placeholder="Sony A7 IV"><span class="sh-e" id="o-cam-e" role="alert"></span></label>
+</div>
+<div class="sh-row">
+<label class="sh-f"><span data-t="oJobs">Finished jobs so far</span><select id="o-jobs"><option value="0" data-t="j0">None yet</option><option value="1-5" data-t="j1">1 to 5</option><option value="6-20" data-t="j2">6 to 20</option><option value="20+" data-t="j3">More than 20</option></select><span class="sh-e" id="o-jobs-e" role="alert"></span></label>
+<label class="sh-f"><span data-t="oReg">Registered as self-employed or as a business?</span><select id="o-reg"><option value="nein" data-t="r0">No</option><option value="geplant" data-t="r1">Planned</option><option value="ja" data-t="r2">Yes</option></select><span class="sh-e" id="o-reg-e" role="alert"></span></label>
+</div>
+<label class="sh-f"><span data-t="oText">What should we know about your work? Optional</span><textarea id="o-text" maxlength="600"></textarea></label>
+<label class="sh-check"><input type="checkbox" id="o-ok"><span><span data-t="oOk">I am at least 18 years old and show only my own pictures. ORYX may store and check my details, and pass them to the person who posted a job when I apply for it.</span> <a href="datenschutz.html" data-t="ds">Privacy</a></span><span class="sh-e" id="o-ok-e" role="alert"></span></label>
+<label class="sh-hp" aria-hidden="true">x<input type="text" id="o-honey" tabindex="-1" autocomplete="off"></label>
+<p class="sh-fail" id="o-fail" role="alert" hidden></p>
+<div><button class="btn" id="o-send" data-t="oSend">Send profile for review</button></div>
+</form>
+<div class="sh-done" id="o-done" tabindex="-1" hidden></div>
+</div>
+</div>
+</section>
+</main>
+
+<div data-site="footer"></div>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
+<script src="request.js"></script>
+<script src="shootings.js"></script>
+</body>
+</html>

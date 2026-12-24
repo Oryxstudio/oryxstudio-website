@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Gangreserve Uhrenwerkstatt</title>
+<meta name="claude:search" content="Showcase website by ORYX Studio for a fictional workshop that services mechanical watches. A detailed 3D wristwatch shows the real time, can be wound by holding the crown button, and comes apart layer by layer while the visitor scrolls: hands, dial, gears, balance wheel. Deep burgundy with steel and brass, exploded view scrollytelling.">
+<meta name="description" content="Fiktive Uhrenwerkstatt, Website-Konzept von ORYX Studio.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Bodoni;src:url(bodoni.woff2);font-weight:400 900;font-display:swap}
+@font-face{font-family:Instrument;src:url(instrument.woff2);font-weight:400 700;font-display:swap}
+:root{color-scheme:dark;--bg:#3d0b18;--deep:#2a0610;--ink:#f6e3dc;--rose:#e9a99b;--out:cubic-bezier(.16,1,.3,1);--g:max(20px,4.5vw)}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.55 Instrument,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.n{font-family:Bodoni,Didot,"Times New Roman",serif;font-weight:400;line-height:1;letter-spacing:-.022em;text-wrap:balance}
+a{color:inherit}:focus-visible{outline:2px solid var(--rose);outline-offset:4px;border-radius:4px}
+#gl{position:fixed;inset:0;width:100%;height:100lvh;z-index:0}
+header{position:absolute;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:18px var(--g)}
+header a{text-decoration:none;padding:10px 0}header>a{font:500 25px/1 Bodoni,serif;letter-spacing:-.01em}
+nav{display:flex;gap:26px}nav a{background:linear-gradient(currentColor,currentColor) 0 calc(100% - 8px)/0 1px no-repeat;transition:background-size .6s var(--out)}nav a:hover{background-size:100% 1px}
+main{position:relative;z-index:2;pointer-events:none}main a,main button,main input,main select{pointer-events:auto}
+#hero{height:135svh}#hero>div{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:space-between;padding:96px var(--g) 34px}
+h1{font-size:clamp(46px,6.2vw,112px);max-width:7.6em}
+.wind{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.wind p{max-width:21em}
+button,.btn{font:600 17px/1 Instrument,sans-serif;color:var(--deep);background:var(--ink);border:0;border-radius:99px;padding:18px 26px;min-height:54px;cursor:pointer;text-decoration:none;display:inline-block;transition:scale .5s var(--out),background .3s;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+button:hover,.btn:hover{background:#fff}button:active,.btn:active{scale:.96;transition-duration:.08s}
+#wind{touch-action:none}
+/* Zerlegen */
+.part{height:120svh;padding:0 var(--g)}.part div{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;justify-content:center;max-width:23em}
+.part h2{font-size:clamp(40px,4.6vw,78px);margin-bottom:18px}
+#ganz{height:110svh}
+/* Inhalte */
+.solid{position:relative;pointer-events:auto;padding:clamp(76px,10vw,160px) var(--g)}
+#preise{background:var(--ink);color:var(--deep)}
+#preise h2,#termin h2{font-size:clamp(42px,6.4vw,108px);max-width:9em}
+dl{margin-top:clamp(36px,5vw,72px)}
+dl div{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) auto;gap:8px 32px;align-items:baseline;padding:24px 0;border-top:1px solid #2a061055}
+dt{font:400 clamp(25px,2.7vw,42px)/1.08 Bodoni,serif;letter-spacing:-.015em}dd{margin:0}dd.n{font-size:clamp(25px,2.7vw,42px);white-space:nowrap}
+.note{font-size:14px;margin-top:26px}
+#termin{background:var(--rose);color:var(--deep);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px clamp(32px,6vw,100px)}
+form{display:grid;gap:18px;align-content:start}label{display:grid;gap:7px;font-weight:600}
+input,select{font:400 17px/1.3 Instrument,sans-serif;color:var(--deep);background:#fff6f2;border:1px solid transparent;border-radius:12px;padding:15px 16px;width:100%;min-height:54px;appearance:none}
+form button{background:var(--deep);color:var(--ink);justify-self:start}form button:hover{background:#000}
+#ok{font-weight:600;min-height:1.6em}
+footer{position:relative;z-index:2;background:var(--deep);padding:44px var(--g) 52px;display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;font-size:15px}footer p{max-width:44em}
+@media(max-width:760px){
+ #hero>div::after,#ganz div::after{content:'';position:absolute;inset:auto 0 0;height:27svh;background:linear-gradient(#3d0b1800,var(--bg) 45%);z-index:-1}
+ nav a:first-child{display:none}
+ #hero>div::before{content:"";position:absolute;inset:0 0 auto;height:33svh;background:linear-gradient(var(--bg) 60%,#3d0b1800);z-index:-1}
+ #hero>div{padding-top:88px;padding-bottom:26px}h1{font-size:13.2vw}.wind{gap:14px}
+ .part div{justify-content:flex-end;padding-bottom:9svh;max-width:none}.part h2{font-size:11.4vw;margin-bottom:12px}
+ dl div{grid-template-columns:minmax(0,1fr) auto}dl dd:not(.n){grid-row:2;grid-column:1/-1}
+ #termin{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style></head><body>
+<canvas id="gl" role="img" aria-label="Mechanische Armbanduhr in 3D, zeigt die aktuelle Uhrzeit"></canvas>
+<header><a href="#hero">Gangreserve</a><nav><a href="#zeiger">Das Werk</a><a href="#preise">Preise</a><a href="#termin">Termin</a></nav></header>
+<main>
+<section id="hero"><div><h1>Wir machen auf, was andere ersetzen</h1><div class="wind"><button id="wind">Aufziehen</button><p id="state" aria-live="polite">Werkstatt für mechanische Uhren. Halten Sie den Knopf gedrückt, die Krone dreht mit.</p></div></div></section>
+<section class="part" id="zeiger"><div><h2>Erst die Zeiger</h2><p>Drei Zeiger, von Hand abgezogen. Ein Kratzer auf dem Zifferblatt lässt sich nie wieder entfernen, deshalb liegt beim Abheben immer eine Folie darunter.</p></div></section>
+<section class="part" id="raeder"><div><h2>Dann das Räderwerk</h2><p>Vom Federhaus bis zum Ankerrad gibt jedes Rad seine Kraft an das nächste weiter. Wir prüfen jeden Zahn und jeden Zapfen unter dem Mikroskop.</p></div></section>
+<section class="part" id="unruh"><div><h2>Zuletzt die Unruh</h2><p>Sie schwingt sechsmal pro Sekunde hin oder her, gut eine halbe Million Mal am Tag. An ihr entscheidet sich, ob eine Uhr genau geht.</p></div></section>
+<section class="part" id="ganz"><div><h2>Und alles zurück</h2><p>Gereinigt, geölt, reguliert. Danach läuft sie bei uns noch eine Woche zur Kontrolle.</p></div></section>
+<section class="solid" id="preise"><h2>Was es kostet, steht vorher fest</h2><dl id="dl"></dl><p class="note">Beispielpreise für dieses Konzept.</p></section>
+<section class="solid" id="termin"><div><h2>Bringen Sie sie vorbei</h2><p style="margin-top:24px;max-width:26em">Wir öffnen die Uhr in Ihrem Beisein, sagen Ihnen, was sie braucht, und Sie entscheiden. Die Durchsicht dauert etwa zwanzig Minuten.</p></div>
+<form id="f"><label for="uhr">Welche Uhr ist es?<input id="uhr" required placeholder="Marke, Modell, ungefähres Alter"></label><label for="was">Was fehlt ihr?<select id="was"><option>Sie bleibt stehen</option><option>Sie geht vor oder nach</option><option>Glas oder Krone ist beschädigt</option><option>Nur eine Durchsicht</option></select></label><label for="tag">Wunschtag<select id="tag"></select></label><button>Termin anfragen</button><p id="ok" role="status"></p></form></section>
+</main>
+<footer><p>Gangreserve ist eine erfundene Werkstatt. Idee, Design, 3D und Code: <a href="https://oryxstudio.de">ORYX Studio</a>, Rostock.</p><p>Arbeitsprobe, Dezember 2026</p></footer>
+<script src="../lib/lenis.min.js"></script>
+<script type="module">
+import * as T from '../lib/three.module.min.js';
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const lerp=(a,b,t)=>a+(b-a)*t,cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ss=t=>t*t*(3-2*t),damp=(a,b,k,d)=>lerp(b,a,Math.exp(-k*d));
+$('#dl').innerHTML=[['Durchsicht','Öffnen, prüfen, Gangwerte messen','19 €'],['Batterie und Dichtung','Mit Druckprüfung bis 5 bar','24 €'],['Regulieren','In sechs Lagen eingestellt','65 €'],['Revision Handaufzug','Komplett zerlegt, gereinigt, geölt, eine Woche Kontrolle','245 €'],['Revision Automatik','Wie oben, dazu Rotor und Wechsler','295 €']].map(([a,b,c])=>`<div><dt>${a}</dt><dd>${b}</dd><dd class="n">${c}</dd></div>`).join('');
+{const o=[];const d=new Date();while(o.length<6){d.setDate(d.getDate()+1);if(d.getDay()%6&&!/^(2[4-6]|31)\.12\.|^1\.1\./.test(d.toLocaleDateString('de-DE')))o.push(`<option>${d.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'})}</option>`)}$('#tag').innerHTML=o.join('')}
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`Notiert für ${$('#tag').value}. In der echten Website käme jetzt die Bestätigung per E-Mail.`});
+const lenis=calm||!window.Lenis?null:new Lenis({anchors:true,lerp:.1});
+
+let R;try{R=new T.WebGLRenderer({canvas:$('#gl'),antialias:true,powerPreference:'high-performance'})}catch{$('#gl').remove()}
+if(R){
+R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=1.05;
+const S=new T.Scene();S.background=new T.Color(0x3d0b18);const cam=new T.PerspectiveCamera(26,1,.1,100);
+const env=new T.Scene();env.background=new T.Color(0x6e4a4c);
+const soft=(w,h,x,y,z,i,c=0xffffff)=>{const m=new T.Mesh(new T.PlaneGeometry(w,h),new T.MeshBasicMaterial({color:new T.Color(c).multiplyScalar(i),side:2}));m.position.set(x,y,z);m.lookAt(0,0,0);env.add(m)};
+soft(3,8,-7,2,4,7);soft(7,2,1,7,3,8);soft(1.2,7,7,0,3,5,0xffd9c8);soft(6,1,0,-6,5,1.6,0xe98a7a);soft(2.4,2.4,2.5,2.5,9,3.2);soft(5,3,-2,-2,-8,2);soft(5,5,-6,-3,7,2.4);soft(4,4,5,5,6,3);soft(6,5,5,1,-7,3.2);soft(4,6,-6,3,-6,2.6);
+S.environment=new T.PMREMGenerator(R).fromScene(env,.02).texture;
+const key=new T.DirectionalLight(0xfff0e6,2.2);key.position.set(-3,5,7);S.add(key);
+
+// ---------- Texturen
+const tex=(s,draw,srgb=true)=>{const c=document.createElement('canvas');c.width=c.height=s;draw(c.getContext('2d'),s);const t=new T.CanvasTexture(c);if(srgb)t.colorSpace=T.SRGBColorSpace;t.anisotropy=8;return t};
+const geneva=tex(512,(x,s)=>{for(let i=0;i<8;i++){const g=x.createLinearGradient(i*64,0,i*64+64,0);g.addColorStop(0,'#9a9a9a');g.addColorStop(.5,'#dcdcdc');g.addColorStop(1,'#b0b0b0');x.fillStyle=g;x.fillRect(i*64,0,64,s)}x.globalAlpha=.025;for(let i=0;i<900;i++){x.fillStyle=i%2?'#000':'#fff';x.fillRect(0,Math.random()*s,s,1)}});geneva.wrapS=geneva.wrapT=T.RepeatWrapping;geneva.repeat.set(.42,.42);
+const perl=tex(1024,(x,s)=>{x.fillStyle='#a8a8a8';x.fillRect(0,0,s,s);for(let j=0;j<27;j++)for(let i=0;i<27;i++){const px=i*40+(j%2)*20,py=j*40;const g=x.createConicGradient(Math.random()*6,px,py);for(let k=0;k<=8;k++)g.addColorStop(k/8,k%2?'#b4b4b4':'#ececec');x.fillStyle=g;x.beginPath();x.arc(px,py,27,0,7);x.fill()}});perl.wrapS=perl.wrapT=T.RepeatWrapping;perl.repeat.set(.22,.22);perl.offset.set(.5,.5);
+await Promise.all([document.fonts.load('400 40px Bodoni'),document.fonts.load('500 40px Bodoni')]).catch(()=>{});
+const dialT=tex(2048,(x,s)=>{const c=s/2;let g=x.createRadialGradient(c,c,0,c,c,c);g.addColorStop(0,'#f3c0b2');g.addColorStop(1,'#df9585');x.fillStyle=g;x.fillRect(0,0,s,s);
+ // Sonnenschliff
+ for(let i=0;i<1400;i++){const a=Math.random()*6.283;x.strokeStyle=Math.random()<.5?'#ffffff12':'#5a1a1212';x.lineWidth=1+Math.random()*2.5;x.beginPath();x.moveTo(c,c);x.lineTo(c+Math.cos(a)*c,c+Math.sin(a)*c);x.stroke()}
+ x.translate(c,c);x.fillStyle=x.strokeStyle='#3a0a14';
+ for(let i=0;i<60;i++){x.save();x.rotate(i*Math.PI/30);x.fillRect(i%5?-1.5:-4,-965,i%5?3:8,i%5?30:44);x.restore()}
+ x.lineWidth=2;x.beginPath();x.arc(0,0,920,0,7);x.stroke();
+ x.font='400 215px Bodoni';x.textAlign='center';x.textBaseline='middle';for(let i=1;i<=12;i++){if(i===6)continue;const a=i*Math.PI/6;x.fillText(i,Math.sin(a)*755,-Math.cos(a)*755+12)}
+ x.font='500 92px Bodoni';x.fillText('Gangreserve',0,-385);x.font='400 44px Bodoni';x.fillText('Handaufzug',0,-300);
+ // kleine Sekunde
+ x.save();x.translate(0,520);g=x.createRadialGradient(0,0,0,0,0,250);g.addColorStop(0,'#eab0a2');g.addColorStop(1,'#d18b7c');x.fillStyle=g;x.beginPath();x.arc(0,0,250,0,7);x.fill();for(let r=20;r<250;r+=6){x.strokeStyle=r%12?'#ffffff1c':'#5a1a1222';x.beginPath();x.arc(0,0,r,0,7);x.stroke()}
+ x.strokeStyle=x.fillStyle='#3a0a14';x.lineWidth=3;x.beginPath();x.arc(0,0,250,0,7);x.stroke();for(let i=0;i<60;i++){x.save();x.rotate(i*Math.PI/30);x.fillRect(-1.5,-246,3,i%5?14:28);x.restore()}x.font='400 46px Bodoni';[[0,-190,60],[190,3,15],[0,196,30],[-190,3,45]].forEach(([a,b,n])=>x.fillText(n,a,b));x.restore()});
+
+// ---------- Material
+const M=(c,r,m=1,o={})=>new T.MeshPhysicalMaterial({color:c,roughness:r,metalness:m,...o});
+const steel=M(0xd9d6d4,.16),brushed=M(0xc9c5c2,.36),brass=M(0xe0b25c,.26),gold=M(0xe8b98a,.2),plate=M(0xe6dfd8,.42,.9,{map:perl}),bridge=M(0xf2ece4,.36,.9,{map:geneva}),blue=M(0x1c3fae,.2),ruby=M(0xc3123f,.08,0,{clearcoat:1,emissive:0x5a0018}),plum=M(0x3a0a14,.3,.4),leather=M(0x250a10,.68,0);
+const ex=(sh,d,b=.012)=>{const g=new T.ExtrudeGeometry(sh,{depth:d-2*b,bevelEnabled:true,bevelSize:b,bevelThickness:b,bevelSegments:2,curveSegments:40});g.translate(0,0,b);return g};
+const circ=(r,x=0,y=0,P=T.Path)=>{const p=new P();p.absarc(x,y,r,0,Math.PI*2,false);return p};
+const layers=[];// jede Ebene: Gruppe + Zielabstand
+const L=(z,e)=>{const g=new T.Group();g.userData={z,e};W.add(g);layers.push(g);return g};
+const W=new T.Group();S.add(W);
+const add=(g,geo,mat,x=0,y=0,z=0)=>{const m=new T.Mesh(geo,mat);m.position.set(x,y,z);g.add(m);return m};
+// Rad mit Zähnen, Speichen und Trieb
+function gear(r,n,th,sp,mat){const s=new T.Shape(),h=Math.min(.085,r*.17);for(let i=0;i<n;i++){const a=i/n*6.2832,d=6.2832/n;[[0,-h],[.22,-h],[.36,0],[.6,0],[.76,-h]].forEach(([k,o],j)=>{const A=a+d*k,q=r+o;s[i||j?'lineTo':'moveTo'](Math.cos(A)*q,Math.sin(A)*q)})}
+ const ro=r-h-.085,ri=r*.23;if(sp)for(let i=0;i<sp;i++){const a0=i/sp*6.2832,w=6.2832/sp,p=new T.Path(),go=.05/ro,gi=.05/ri;p.absarc(0,0,ro,a0+go,a0+w-go,false);p.absarc(0,0,ri,a0+w-gi,a0+gi,true);p.closePath();s.holes.push(p)}
+ const g=new T.Group();add(g,ex(s,th,.008),mat);const pin=new T.CylinderGeometry(.045,.045,.28,16);pin.rotateX(Math.PI/2);add(g,pin,steel,0,0,-.02);return g}
+function pinion(r,n,th){const s=new T.Shape();for(let i=0;i<n*4;i++){const a=i/(n*4)*6.2832,q=i%4<2?r:r*.66;s[i?'lineTo':'moveTo'](Math.cos(a)*q,Math.sin(a)*q)}return new T.Mesh(ex(s,th,.006),steel)}
+const screw=(g,x,y,z,r=.075)=>{const c=new T.CylinderGeometry(r,r,.05,24);c.rotateX(Math.PI/2);add(g,c,blue,x,y,z);const b=add(g,new T.BoxGeometry(r*1.9,.018,.012),plum,x,y,z+.022);b.rotation.z=x*9+y*5};
+const jewel=(g,x,y,z,r=.085)=>{const c=new T.TorusGeometry(r*1.28,.022,10,32);add(g,c,gold,x,y,z);const j=new T.SphereGeometry(r*1.12,24,12);j.scale(1,1,.35);add(g,j,ruby,x,y,z)};
+
+// Gehäuse (bleibt in der Mitte)
+const caseG=L(0,0);{const p=[[2.08,-.42],[2.3,-.42],[2.42,-.3],[2.46,-.05],[2.46,.12],[2.4,.3],[2.26,.36],[2.1,.36],[2.08,.3],[2.08,-.42]].map(a=>new T.Vector2(...a));const g=new T.LatheGeometry(p,128);g.rotateX(Math.PI/2);add(caseG,g,steel);
+ for(const sx of[-1,1])for(const sy of[-1,1]){const s=new T.Shape();s.moveTo(1.02,1.9);s.lineTo(1.5,1.7);s.quadraticCurveTo(1.52,2.5,1.4,2.95);s.quadraticCurveTo(1.3,3.05,1.12,2.98);s.quadraticCurveTo(1.0,2.5,1.02,1.9);const m=add(caseG,ex(s,.42,.05),steel,0,0,-.28);m.scale.set(sx,sy,1);if(sx*sy<0){m.material=steel.clone();m.material.side=2}}
+}
+const crown=new T.Group();crown.position.set(2.66,0,-.02);caseG.add(crown);{const s=new T.Shape();for(let i=0;i<96;i++){const a=i/96*6.2832,q=i%4<2?.3:.275;s[i?'lineTo':'moveTo'](Math.cos(a)*q,Math.sin(a)*q)}const g=ex(s,.3,.03);g.rotateY(Math.PI/2);add(crown,g,steel,-.12);const st=new T.CylinderGeometry(.09,.09,.4,20);st.rotateZ(Math.PI/2);add(crown,st,brushed,-.25)}
+const strapG=L(-.12,-.0);for(const s of[1,-1]){const n=36,g=new T.BoxGeometry(1.96,5,.2,8,n,2),P=g.attributes.position;for(let i=0;i<P.count;i++){const y=P.getY(i)+2.5,w=1-.14*y/5;P.setX(i,P.getX(i)*w);P.setZ(i,P.getZ(i)-Math.pow(y/5,1.7)*3.1);P.setY(i,2.35+y*.93)}g.computeVertexNormals();const m=add(strapG,g,leather);m.rotation.z=s>0?0:Math.PI;
+ for(const x of[-.86,.86]){const c=new T.CapsuleGeometry(.014,.09,4,8),I=new T.InstancedMesh(c,new T.MeshStandardMaterial({color:0xe9a99b,roughness:.8}),26),o=new T.Object3D();for(let k=0;k<26;k++){const y=.25+k*.18;o.position.set(x*(1-.14*y/5),2.35+y*.93,-Math.pow(y/5,1.7)*3.1+.105);o.rotation.x=-Math.atan(1.7*3.1/5*Math.pow(y/5,.7)/.93);o.updateMatrix();I.setMatrixAt(k,o.matrix)}I.rotation.z=m.rotation.z;strapG.add(I)}}
+// Glas und Lünette
+const glass=L(.34,3.5);{const p=[[2.06,0],[2.32,0],[2.3,.09],[2.2,.16],[2.08,.17],[2.05,.12],[2.06,0]].map(a=>new T.Vector2(...a));const g=new T.LatheGeometry(p,128);g.rotateX(Math.PI/2);add(glass,g,steel);const d=new T.SphereGeometry(6.6,64,24,0,6.2832,0,Math.asin(2.07/6.6));d.rotateX(Math.PI/2);d.translate(0,0,-6.6*Math.cos(Math.asin(2.07/6.6))+.12);const m=add(glass,d,new T.MeshPhysicalMaterial({color:0,roughness:.03,transparent:true,blending:T.AdditiveBlending,depthWrite:false,envMap:S.environment,envMapIntensity:.1}));m.renderOrder=9}
+// Zeiger
+const hands=L(.2,2.7);const hand=(l,w,t)=>{const s=new T.Shape();s.moveTo(-w*.35,-.0);s.quadraticCurveTo(-w*1.1,l*.62,0,l);s.quadraticCurveTo(w*1.1,l*.62,w*.35,0);s.closePath();s.holes.push();const g=new T.Group();add(g,ex(s,.035,.008),plum);add(g,(()=>{const c=new T.CylinderGeometry(w*1.05,w*1.05,.04,32);c.rotateX(Math.PI/2);return c})(),plum,0,0,.017);g.position.z=t;hands.add(g);return g};
+const hh=hand(1.02,.1,0),hm=hand(1.62,.085,.05);{const c=new T.CylinderGeometry(.05,.05,.1,24);c.rotateX(Math.PI/2);add(hands,c,gold,0,0,.09)}
+const sec=new T.Group();sec.position.set(0,-1.015,-.03);hands.add(sec);add(sec,new T.BoxGeometry(.018,.56,.018),plum,0,.13,0);{const c=new T.CylinderGeometry(.045,.045,.03,24);c.rotateX(Math.PI/2);add(sec,c,plum)}
+// Zifferblatt
+const dial=L(.1,1.75);{const g=new T.CircleGeometry(2.05,128);add(dial,g,M(0xffffff,.36,.55,{map:dialT}),0,0,.03);const e=new T.CylinderGeometry(2.05,2.05,.05,128);e.rotateX(Math.PI/2);add(dial,e,brass)}
+// Platine
+const main=L(-.02,.75);{const s=circ(2.0,0,0,T.Shape);[[0,-1.02,.09],[.55,.35,.12],[-.62,-.3,.1]].forEach(([x,y,r])=>s.holes.push(circ(r,x,y)));const g=ex(s,.12,.015);add(main,g,plate,0,0,-.06);[[1.6,.8],[-1.6,.8],[1.3,-1.25],[-1.3,-1.25],[0,1.75]].forEach(([x,y])=>screw(main,x,y,.075));[[0,.0],[-.86,-.42],[.62,-1.0]].forEach(([x,y])=>jewel(main,x,y,.07))}
+// Räderwerk
+const train=L(-.2,-.35),G=[];const wheel=(x,y,z,r,n,sp,mat,pr,pn)=>{const g=gear(r,n,.05,sp,mat);g.position.set(x,y,z);if(pr){const p=pinion(pr,pn,.13);p.position.z=.05;g.add(p)}train.add(g);G.push(g);return g};
+const barrel=wheel(-.72,1.02,0,.86,90,0,brass);{const c=new T.CylinderGeometry(.74,.74,.12,64);c.rotateX(Math.PI/2);add(barrel,c,brass,0,0,-.03);const q=ex(circ(.2,0,0,T.Shape),.05);add(barrel,q,steel,0,0,-.13)}
+const w2=wheel(.12,.12,.04,.68,80,5,brass,.17,12),w3=wheel(1.0,.62,-.02,.55,75,5,brass,.12,10),w4=wheel(1.08,-.42,.05,.52,72,4,gold,.11,10),esc=(()=>{const s=new T.Shape(),n=15;for(let i=0;i<n;i++){const a=i/n*6.2832;[[0,.3],[.03,.42],[.12,.43],[.16,.32]].forEach(([k,q],j)=>s[i||j?'lineTo':'moveTo'](Math.cos(a+k)*q,Math.sin(a+k)*q))}for(let i=0;i<4;i++){const a=i*1.5708,p=new T.Path();p.absarc(0,0,.25,a+.2,a+1.37,false);p.absarc(0,0,.09,a+1.1,a+.47,true);s.holes.push(p)}const g=new T.Group();add(g,ex(s,.045,.006),steel);g.position.set(.42,-1.12,0);train.add(g);return g})();
+// Brücken
+const br=L(-.42,-1.35);{const s=new T.Shape();s.absarc(0,0,1.96,.1,Math.PI*1.03,false);s.quadraticCurveTo(-1.2,.2,-.95,.02);s.quadraticCurveTo(-.4,-.3,.1,-.12);s.quadraticCurveTo(.5,.05,.72,.12);s.quadraticCurveTo(1.3,.3,1.95,.2);s.holes.push(circ(.13,-.72,1.02));add(br,ex(s,.11,.018),bridge,0,0,-.06);
+ const s2=new T.Shape();s2.moveTo(1.94,.04);s2.absarc(0,0,1.96,.0,-1.32,true);s2.quadraticCurveTo(.3,-1.5,.2,-1.1);s2.quadraticCurveTo(.3,-.75,.7,-.62);s2.quadraticCurveTo(.75,-.1,1.1,.0);s2.closePath();add(br,ex(s2,.11,.018),bridge,0,0,-.06);
+ // Rückseite zeigt nach -z
+ const back=(f,...a)=>{const g=new T.Group();f(g,...a);g.scale.z=-1;br.add(g)};
+ [[.12,.12],[1.0,.62],[1.08,-.42],[.42,-1.12]].forEach(([x,y])=>{jewel(br,x,y,-.075);jewel(br,x,y,.055)});
+ [[-1.6,.55],[-.05,1.75],[1.6,.5],[1.62,-.42],[.75,-1.55]].forEach(([x,y])=>{screw(br,x,y,-.085);screw(br,x,y,.06)});
+ const r=gear(.62,60,.05,0,brushed);r.position.set(-.72,1.02,-.13);br.add(r);br.userData.ratchet=r;screw(br,-.72,1.02,-.15,.17)}
+// Unruh mit Spirale
+const bal=L(-.36,-2.3),bw=new T.Group();bw.position.set(-.78,-.82,0);bal.add(bw);{const rim=circ(.74,0,0,T.Shape);rim.holes.push(circ(.64));add(bw,ex(rim,.09,.014),gold,0,0,-.04);for(let i=0;i<3;i++){const m=add(bw,new T.BoxGeometry(.075,.66,.05),gold);m.position.set(Math.sin(i*2.0944)*-.33,Math.cos(i*2.0944)*.33,.0);m.rotation.z=i*2.0944}for(let i=0;i<14;i++){const c=new T.CylinderGeometry(.034,.034,.08,12);const m=add(bw,c,gold,Math.cos(i*.4488)*.77,Math.sin(i*.4488)*.77,0);m.rotation.z=i*.4488-Math.PI/2}
+ const c=new T.CylinderGeometry(.04,.04,.6,16);c.rotateX(Math.PI/2);add(bw,c,steel);jewel(bw,0,0,.12,.06)}
+const hsN=420,hsG=new T.BufferGeometry(),hsP=new Float32Array(hsN*2*3);hsG.setAttribute('position',new T.BufferAttribute(hsP,3));{const ix=[];for(let i=0;i<hsN-1;i++)ix.push(i*2,i*2+1,i*2+2,i*2+1,i*2+3,i*2+2);hsG.setIndex(ix)}const hs=new T.Mesh(hsG,new T.MeshBasicMaterial({color:0x6f8df5,side:2}));hs.frustumCulled=false;hs.position.set(-.78,-.82,-.1);bal.add(hs);
+function spiral(a){for(let i=0;i<hsN;i++){const k=i/(hsN-1),th=k*6.2832*7+a*(1-k),r=(.07+.4*k)*(1+.05*a*Math.sin(k*3.1416)),x=Math.cos(th)*r,y=Math.sin(th)*r;for(const j of[0,1]){const n=(i*2+j)*3;hsP[n]=x;hsP[n+1]=y;hsP[n+2]=j*.03}}hsG.attributes.position.needsUpdate=true}
+const cock=L(-.56,-3.1);{const s=new T.Shape();s.absarc(-.78,-.82,.24,.9,4.6,true);s.lineTo(-1.35,-1.42);s.absarc(0,0,1.95,3.95,3.62,true);s.closePath();const g=ex(s,.1,.018);add(cock,g,bridge,0,0,-.05);jewel(cock,-.78,-.82,-.065);jewel(cock,-.78,-.82,.05);screw(cock,-1.48,-1.08,-.07,.1);screw(cock,-1.48,-1.08,.05,.1)}
+const backG=L(-.44,-4.1);{const p=[[1.75,-.02],[2.1,-.02],[2.2,.03],[2.18,.1],[1.8,.1],[1.75,-.02]].map(a=>new T.Vector2(...a));const g=new T.LatheGeometry(p,128);g.rotateX(-Math.PI/2);add(backG,g,brushed);for(let i=0;i<6;i++)screw(backG,Math.cos(i*1.0472+.3)*1.96,Math.sin(i*1.0472+.3)*1.96,-.11,.07)}
+
+// ---------- Kamera / Zerlegung je Abschnitt
+// e = Zerlegung, ry/rx = Drehung, x/y = Verschiebung in Anteilen, d = Abstand, z = worauf die Kamera entlang der Achse zielt
+const K=()=>small?[{e:0,o:0,b:0,ry:-.3,rx:-.28,x:0,y:-.1,d:23,z:0},{e:.8,o:0,b:0,ry:-.95,rx:-.32,x:.02,y:.3,d:23,z:1.1},{e:1,o:1,b:0,ry:-.5,rx:-.34,x:0,y:.36,d:21,z:-.7},{e:1,o:1,b:1,ry:-2.55,rx:-.24,x:0,y:.4,d:17.5,z:-1.9},{e:0,o:0,b:0,ry:-6.2832-.18,rx:-.12,x:0,y:.27,d:21,z:0}]
+ :[{e:0,o:0,b:0,ry:-.42,rx:-.34,x:.42,y:-.02,d:14.5,z:0},{e:.85,o:0,b:0,ry:-.98,rx:-.3,x:.34,y:0,d:16,z:1.1},{e:1,o:1,b:0,ry:-.55,rx:-.36,x:.4,y:0,d:12.5,z:-.7},{e:1,o:1,b:1,ry:-2.5,rx:-.26,x:.42,y:.02,d:11.5,z:-1.9},{e:0,o:0,b:0,ry:-6.2832-.25,rx:-.16,x:.4,y:0,d:14.5,z:0}];
+let w=1,h=1,small=false,tops=[],H=0,endY=0;const secs=['#hero','#zeiger','#raeder','#unruh','#ganz'].map($);
+function size(){const c=$('#gl');w=innerWidth;h=c.clientHeight;small=w<=760;H=$('#hero>div').offsetHeight;tops=secs.map(s=>[s.offsetTop,s.offsetTop+s.offsetHeight-H]);endY=$('#preise').offsetTop;R.setPixelRatio(Math.min(devicePixelRatio,2));R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}
+new ResizeObserver(size).observe(document.body);addEventListener('resize',size);size();
+const prog=y=>{let p=0;for(let i=1;i<tops.length;i++){const a=tops[i-1][1],b=tops[i][0];if(y>=b)p=i;else if(y>a){p=i-1+(y-a)/(b-a);break}else break}return p};
+
+// ---------- Aufziehen
+let power=.35,wind=false,crownA=0,vel=0;const btn=$('#wind'),st=$('#state');
+const on=e=>{wind=true;try{btn.setPointerCapture(e.pointerId)}catch{}},off=()=>{if(!wind)return;wind=false;st.textContent=power>.99?'Voll aufgezogen. Das reicht bei einer guten Uhr für rund 40 Stunden.':'Sie läuft. Weiter drehen, bis die Feder voll ist.'};
+btn.addEventListener('pointerdown',on);['pointerup','pointercancel','blur'].forEach(n=>btn.addEventListener(n,off));btn.addEventListener('contextmenu',e=>e.preventDefault());btn.addEventListener('keydown',e=>{if(e.key===' '||e.key==='Enter')wind=true});btn.addEventListener('keyup',off);
+let mx=0,my=0,sx=0,sy=0;addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/w-.5;my=e.clientY/h-.5}});
+
+let last=0,ph=0,tr=0,beat=0;
+function frame(n){const t=n/1000,dt=Math.min(.05,(n-last)/1000||.016);last=n;lenis?.raf(n);const y=scrollY;if(y>endY+h*.1){return}
+ const p=prog(y),ks=K(),i=Math.min(p|0,ks.length-1),j=Math.min(i+1,ks.length-1),k=ss(p-i),q=o=>lerp(ks[i][o],ks[j][o],k),e=q('e');
+ layers.forEach(g=>g.position.z=g.userData.z+g.userData.e*e*(small?.82:1));
+ // Vordere Ebenen und Band verlassen das Bild, damit der Blick frei wird
+ const o=q('o'),b=q('b');[glass,hands,dial,main].forEach((g,n)=>{const c=ss(cl(o*1.5-n*.16));g.position.y=c*9;g.position.z+=c*2;g.visible=c<.99});{const c=ss(b);backG.position.y=-c*9;backG.visible=c<.99;cock.position.x=c*.0}strapG.children.forEach(m=>{const up=(m.rotation.z===0)?1:-1;m.position.y=up*ss(cl(e*1.6))*8});strapG.visible=e<.95;
+ vel=damp(vel,wind&&power<1?7:0,8,dt);crownA+=vel*dt;power=cl(power+(wind?dt*.32:0));crown.rotation.x=crownA;br.userData.ratchet.rotation.z=-crownA*.35;
+ // Unruh: 3 Hz, Ausschlag hängt an der Federkraft
+ const amp=(1.1+2.4*power)*(calm?.15:1);ph+=dt*6.2832*(small?1.5:1.5);const a=Math.sin(ph)*amp;bw.rotation.z=a;spiral(a*.55);
+ const nb=Math.floor(ph/Math.PI);if(nb!==beat){beat=nb;tr+=1}const s6=damp(train.userData.a||0,tr,40,dt);train.userData.a=s6;
+ esc.rotation.z=-s6*.2094;w4.rotation.z=s6*.0349*2;w3.rotation.z=-s6*.0349*.27;w2.rotation.z=s6*.004;barrel.rotation.z=-s6*.001-crownA*.05;
+ const d=new Date(),S6=Math.floor((d.getSeconds()+d.getMilliseconds()/1000)*6)/6,mi=d.getMinutes()+S6/60;sec.rotation.z=-S6*Math.PI/30;hm.rotation.z=-mi*Math.PI/30;hh.rotation.z=-(d.getHours()%12+mi/60)*Math.PI/6;
+ sx=damp(sx,mx,4,dt);sy=damp(sy,my,4,dt);
+ W.rotation.set(q('rx')+sy*.12,q('ry')+sx*.18+(calm?0:Math.sin(t*.4)*.03),0,'XYZ');
+ const D=q('d'),vh=2*Math.tan(cam.fov*Math.PI/360)*D,vw=vh*cam.aspect;cam.position.set(0,0,D);
+ const v=new T.Vector3(0,0,q('z')*(small?.82:1)*(e>0?1:0)*Math.min(1,e*1.2)).applyEuler(W.rotation);W.position.set(q('x')*vw/2-v.x,q('y')*vh/2-v.y,-v.z);
+ R.render(S,cam)}
+(function loop(n){requestAnimationFrame(loop);if(!document.hidden)frame(n)})(0);
+}else if(lenis){(function l(n){requestAnimationFrame(l);lenis.raf(n)})(0)}
+</script></body></html>

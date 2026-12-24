@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shoots: photo jobs across Europe | ORYX Studio</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="See open photo jobs across Europe and apply, or post your own job. Posting is free.">
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/shootings.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="shootings.css">
+<script src="assets/site.js" data-texts="shoot"></script>
+</head>
+<body class="sh" data-title="title_shootings">
+<div data-site="header"></div>
+
+<main id="main" tabindex="-1">
+<section class="hero short sh-hero" id="top"><div class="stage"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap in">
+<p class="sh-note" id="note" data-t="note" hidden>Preview. The forms send nothing here.</p>
+<h1 data-t="h1">Which picture are you missing?</h1>
+<p class="lead" data-t="sub">Describe what should be photographed, anywhere in Europe. Photographers nearby apply for the job, and ORYX brings you together.</p>
+<form class="sh-ask" id="ask" action="shooting-anfragen.html">
+<label for="q-kind" data-t="q1">I need</label>
+<select id="q-kind" name="motiv"></select>
+<label for="q-city" data-t="q2">in</label>
+<input id="q-city" name="stadt" placeholder="Madrid" maxlength="40" autocomplete="address-level2">
+<button class="btn" data-t="qgo">Describe the job</button>
+</form>
+<p><a class="link" href="fotografen.html" data-t="qalt">I take photos and look for jobs</a></p>
+</div></div></section>
+
+<section class="sh-board on-light sand" id="auftraege">
+<div class="wrap">
+<div class="sh-bh"><h2 data-t="bh">These pictures are still waiting</h2><p data-t="bp">Are you a photographer? Pick a job and apply for it directly.</p></div>
+<div class="sh-filter" id="filter"></div>
+<ul class="sh-wall" id="wall" aria-live="polite"></ul>
+</div>
+</section>
+
+<section class="sh-how on-light" id="ablauf">
+<div class="wrap">
+<div><h2 data-t="w1">You need photos</h2>
+<ol><li data-t="w1a">You describe the subject, place and budget. This is free.</li><li data-t="w1b">ORYX reads every job before it appears here. Your name and contact details are never on the page.</li><li data-t="w1c">We send you the applications that fit. You decide who takes the photos.</li></ol>
+<a class="btn" href="shooting-anfragen.html" data-t="w1d">Post a job</a></div>
+<div><h2 data-t="w2">You take photos</h2>
+<ol><li data-t="w2a">You create your profile once. ORYX checks it against clear criteria.</li><li data-t="w2x">You apply with your price for jobs that fit you.</li><li data-t="w2b">If you are chosen, you get the contact and arrange the date directly.</li><li data-t="w2c">After the shoot, 15% of your fee goes to ORYX. For free shoots without a fee you pay nothing.</li></ol>
+<a class="btn" href="fotografen.html" data-t="w2d">Create a profile</a></div>
+</div>
+</section>
+
+<section class="sh-faq on-light" id="fragen">
+<div class="wrap"><h2 data-t="qh">Good to know</h2><div id="faq"></div></div>
+</section>
+</main>
+
+<div data-site="footer"></div>
+<dialog id="offer" data-lenis-prevent aria-labelledby="s-title"></dialog>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
+<script src="request.js"></script>
+<script src="shootings.js"></script>
+</body>
+</html>

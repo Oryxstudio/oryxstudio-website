@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Dioptrie Augenoptik</title>
+<meta name="claude:search" content="Showcase website by ORYX Studio for a fictional optician. A blurry illustrated landscape becomes sharp only through a pair of glasses that follows the pointer, and visitors count the sheep. Frame shapes and materials change live, then a playful focus test and appointment form. Pink and forest green.">
+<meta name="description" content="Fiktive Augenoptik, Website-Konzept von ORYX Studio."><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:RHD;src:url(red-hat-display.woff2);font-weight:300 900;font-display:block}
+:root{color-scheme:light;--p:#f6b6cf;--g:#0f3524;--l:#d8ec9a;--r:#e23b2e;--out:cubic-bezier(.16,1,.3,1);--m:max(20px,4.5vw)}
+*{box-sizing:border-box;min-width:0;margin:0}body{background:var(--p);color:var(--g);font:500 18px/1.5 RHD,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2{font-weight:800;letter-spacing:-.045em;line-height:.95;text-wrap:balance}a{color:inherit}:focus-visible{outline:3px solid currentColor;outline-offset:4px}
+header{position:absolute;z-index:5;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:16px var(--m);font-weight:700}header a{text-decoration:none;padding:10px 0}header>a{font-weight:900;font-size:24px;letter-spacing:-.05em}nav{display:flex;gap:26px}
+#sicht{position:relative;height:100svh;min-height:600px;overflow:clip;background:linear-gradient(#f6b6cf 55%,#4f8a4a)}
+#gl{position:absolute;inset:0;width:100%;height:100%}#grip{position:absolute;left:0;top:0;touch-action:none;cursor:grab;border-radius:40px;z-index:2}#grip:active{cursor:grabbing}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#bar{position:absolute;z-index:3;left:var(--m);right:var(--m);bottom:26px;display:flex;justify-content:space-between;align-items:end;gap:20px;pointer-events:none}#bar>*{pointer-events:auto}
+fieldset{border:0;padding:0;display:flex;gap:8px}
+button{font:700 17px/1 RHD,sans-serif;border:0;border-radius:16px;min-height:52px;padding:0 20px;background:var(--g);color:var(--p);cursor:pointer;transition:background .25s,color .25s,transform .5s var(--out)}button:hover{transform:translateY(-3px)}button:active{transform:scale(.95);transition-duration:.08s}
+.sh{background:#fff;color:var(--g);width:84px;padding:0;display:grid;place-items:center}.sh svg{width:58px;fill:none;stroke:currentColor;stroke-width:3.4}.sh[aria-pressed=true]{background:var(--g);color:#fff}
+.mat{width:52px;padding:0;border-radius:50%;background:var(--b);border:4px solid #fff}.mat[aria-pressed=true]{outline:4px solid var(--g);outline-offset:0}
+#quiz{background:#fff;border-radius:22px;padding:16px 18px;max-width:300px}#quiz p{font-weight:800;font-size:20px;line-height:1.15;letter-spacing:-.02em}#quiz div{display:flex;gap:6px;margin-top:12px}#quiz button{flex:1;min-height:46px;padding:0;border-radius:12px;background:var(--p);color:var(--g)}#quiz button:hover{background:var(--l)}
+.band{padding:clamp(80px,9vw,170px) var(--m)}h2{font-size:clamp(42px,6.6vw,140px)}
+#test{background:var(--g);color:var(--p)}#tafel{margin:clamp(36px,5vw,90px) 0 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,.5fr);gap:40px clamp(30px,5vw,90px);align-items:center}
+#zeilen{background:#fff;color:#111;border-radius:28px;min-height:clamp(320px,34vw,620px);display:grid;place-content:center;justify-items:center;gap:.25em;overflow:clip;font-weight:800;padding:20px;text-align:center}#zeilen span{will-change:filter;letter-spacing:.16em;line-height:1.05}
+input[type=range]{appearance:none;width:100%;height:56px;background:none;margin:16px 0 0;cursor:pointer;touch-action:pan-y}input[type=range]::-webkit-slider-runnable-track{height:28px;border-radius:14px;background:repeating-linear-gradient(90deg,var(--p) 0 2px,#0000 2px calc((100% - 2px)/24)) 50%/calc(100% - 56px) 100% no-repeat}input[type=range]::-moz-range-track{height:4px;background:var(--p)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:56px;height:56px;margin-top:-14px;border-radius:50%;background:var(--l);border:0;box-shadow:inset 0 0 0 7px var(--g),inset 0 0 0 10px var(--l)}input[type=range]::-moz-range-thumb{width:52px;height:52px;border:0;border-radius:50%;background:var(--l)}
+output{font-weight:900;font-size:clamp(48px,5vw,96px);letter-spacing:-.05em;font-variant-numeric:tabular-nums;line-height:1}#test button{background:var(--l);color:var(--g);margin-top:20px}#test small{font-size:15px;display:block;margin-top:18px}
+#termin{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(30px,6vw,110px)}label{font-weight:700;display:block;margin:0 0 8px}select{font:600 18px RHD,sans-serif;color:var(--g);width:100%;height:58px;border-radius:16px;border:2px solid var(--g);background:#fff;padding:0 16px;margin-bottom:20px}#ok{margin-top:16px;font-weight:700;min-height:1.5em}
+footer{background:var(--g);color:var(--p);padding:36px var(--m) 44px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:16px}
+@media(max-width:860px){#sicht{min-height:640px}nav a:first-child{display:none}#bar{flex-wrap:wrap;justify-content:center;gap:10px;bottom:18px;left:14px;right:14px}#quiz{order:-1;width:100%;max-width:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px 10px 16px;border-radius:18px}#quiz p{font-size:17px}#quiz div{margin:0}#quiz button{width:42px;flex:none}fieldset{gap:7px;width:100%;justify-content:center}.sh{flex:1;max-width:90px}.sh svg{width:52px}.mat{width:46px;min-height:46px}#tafel,#termin{grid-template-columns:minmax(0,1fr)}h2{font-size:12vw}}
+</style></head><body>
+<header><a href="#sicht">Dioptrie</a><nav><a href="#test">Sehprobe</a><a href="#termin">Termin</a></nav></header>
+<main><section id="sicht"><h1 class="vh">Setz sie auf. Dioptrie Augenoptik</h1><canvas id="gl" role="img" aria-label="Unscharfe Hügellandschaft mit Schafen, scharf nur durch die Brille"></canvas><div id="grip" aria-hidden="true"></div>
+<div id="bar"><fieldset aria-label="Form" id="shapes"></fieldset><div id="quiz"><p id="q" aria-live="polite">Wie viele Schafe stehen da?</p><div><button>6</button><button>7</button><button>8</button><button>9</button></div></div><fieldset aria-label="Material" id="mats"></fieldset></div></section>
+<section id="test" class="band"><h2>Dreh, bis du es lesen kannst</h2><div id="tafel"><div id="zeilen" aria-hidden="true"></div><div><output id="wert" for="d">0,00</output><label for="d" style="margin-top:10px">Stärke einstellen</label><input id="d" type="range" min="-6" max="6" step=".25" value="5"><button id="next" type="button">Nächste Tafel</button><small>Ein Spiel, keine Messung. Deine echten Werte bestimmen wir im Laden.</small></div></div></section>
+<section id="termin" class="band"><div><h2>Zwanzig Minuten, dann weißt du’s</h2><p style="margin-top:26px;max-width:27em">Sehtest, Zentrierung und so viele Fassungen, wie du anprobieren willst. Der Kaffee ist schon an.</p></div><form id="f"><label for="wt">Tag</label><select id="wt"></select><label for="uh">Uhrzeit</label><select id="uh"><option>9:30</option><option>11:00</option><option>14:15</option><option>16:45</option></select><button>Sehtest vormerken</button><p id="ok" role="status"></p></form></section></main>
+<footer><p>Dioptrie ist ein erfundener Laden. Idee, Design und Code: <a href="https://oryxstudio.de">ORYX Studio</a>, Rostock.</p><p>Arbeitsprobe, Dezember 2026</p></footer>
+<script src="../lib/lenis.min.js"></script>
+<script type="module">
+import{$,$$,calm,lerp,cl,ss,damp,rng,ratio,onSize,near,loop,shader}from '../lib/kit.js';
+// Formen: halbe Breite, halbe Höhe, Eckradius, unten schmaler, außen hochgezogen
+const SH={Rund:[.205,.2,.2,0,0],Panto:[.215,.19,.165,.28,.02],Eckig:[.235,.15,.06,.1,.01],Katze:[.24,.155,.115,.3,.16]},
+MT=[['Schildpatt','radial-gradient(circle at 30% 30%,#e09a3c,#4a2210 70%)'],['Tomate','#e23b2e'],['Kristall','linear-gradient(135deg,#fff,#cfe4ea)'],['Gold','linear-gradient(135deg,#fbe6a4,#b07a20)'],['Schwarz','#16181a']];
+const sd=(x,y,s)=>{const[a,b,r,t,k]=s;y-=x*k*.55;x*=1-t*y/b*.55*-1;const qx=Math.abs(x)-a+r,qy=Math.abs(y)-b+r;return Math.hypot(Math.max(qx,0),Math.max(qy,0))+Math.min(Math.max(qx,qy),0)-r};
+const path=(s,sg)=>{let d='';for(let i=0;i<=48;i++){const an=i/48*6.2832,c=Math.cos(an),n=Math.sin(an);let lo=0,hi=.5;for(let j=0;j<14;j++){const m=(lo+hi)/2;sd(c*m,-n*m,s)<0?lo=m:hi=m}d+=(i?'L':'M')+((sg*(c*lo+.27))*100).toFixed(1)+' '+(n*lo*100).toFixed(1)}return d+'Z'};
+$('#shapes').innerHTML=Object.entries(SH).map(([n,s],i)=>`<button type="button" class="sh" data-n="${n}" aria-label="Form ${n}" aria-pressed="${i===1}"><svg viewBox="-56 -25 112 50"><path d="${path(s,1)}${path(s,-1)}M-6.5 -4Q0 -10 6.5 -4"/></svg></button>`).join('');
+$('#mats').innerHTML=MT.map(([n,b],i)=>`<button type="button" class="mat" style="--b:${b}" data-i="${i}" aria-label="Material ${n}" aria-pressed="${!i}"></button>`).join('');
+// Die Landschaft: wird in voller Bildschirmauflösung gezeichnet
+const world=document.createElement('canvas');const SHEEP=8;
+function paint(W,H){world.width=W;world.height=H;const c=world.getContext('2d'),r=rng(41),mob=W<H,u=Math.min(W,H*1.5)/1000*(mob?1.5:1);
+ let g=c.createLinearGradient(0,0,0,H*.62);g.addColorStop(0,'#f49abd');g.addColorStop(1,'#fcdcd8');c.fillStyle=g;c.fillRect(0,0,W,H);
+ c.fillStyle='#f0452f';c.beginPath();c.arc(W*(mob?.76:.78),H*(mob?.45:.3),u*(mob?70:92),0,7);c.fill();
+ const text=(t,x,y,px,w=800,col='#0f3524')=>{c.font=`${w} ${px}px RHD`;c.fillStyle=col;c.letterSpacing=(-px*.045)+'px';c.fillText(t,x,y)};const mx=Math.max(20*W/(innerWidth||W),W*.045);
+ if(mob){const z=W*.205;text('Setz',mx,H*.185,z);text('sie auf',mx,H*.185+z*.92,z);text('Ohne Brille ist das hier nur ein grüner Fleck.',mx,H*.185+z*1.38,W*.036,700)}else{const z=Math.min(W*.135,H*.25);text('Setz sie auf',mx,H*.2+z*.55,z);text('Ohne Brille ist das hier nur ein grüner Fleck. Mit Brille steht da eine ganze Herde.',mx+z*.05,H*.2+z*.95,Math.max(W*.0135,z*.09),700)}
+ // Vögel
+ c.strokeStyle='#0f3524';c.lineCap='round';for(let i=0;i<9;i++){const x=W*(mob?.4:.62)+r()*W*.26,y=H*(mob?.36:.38)+r()*H*.07,s=u*(4+r()*7);c.lineWidth=s*.22;c.beginPath();c.moveTo(x-s,y-s*.5);c.quadraticCurveTo(x-s*.4,y-s*.6,x,y);c.quadraticCurveTo(x+s*.4,y-s*.6,x+s,y-s*.5);c.stroke()}
+ const hill=(b,a,f,ph,col)=>{const y=x=>H*(b+a*Math.sin(x/W*f+ph)+a*.4*Math.sin(x/W*f*2.3+ph*2));c.fillStyle=col;c.beginPath();c.moveTo(0,H);for(let x=0;x<=W;x+=W/200)c.lineTo(x,y(x));c.lineTo(W,H);c.fill();return y};
+ const house=(x,y,s,w,rf)=>{c.fillStyle=w;c.fillRect(x-s*.5,y-s*.62,s,s*.7);c.fillStyle='#0002';c.fillRect(x+s*.12,y-s*.62,s*.38,s*.7);c.fillStyle=rf;c.beginPath();c.moveTo(x-s*.62,y-s*.58);c.lineTo(x-s*.16,y-s*1.12);c.lineTo(x+s*.36,y-s*1.12);c.lineTo(x+s*.62,y-s*.58);c.fill();c.fillRect(x+s*.14,y-s*1.3,s*.11,s*.3);c.fillStyle='#ffe9a8';c.fillRect(x-s*.36,y-s*.42,s*.16,s*.2);c.fillRect(x-s*.08,y-s*.42,s*.16,s*.2);c.fillStyle='#0f3524';c.fillRect(x+s*.24,y-s*.3,s*.14,s*.36);c.lineWidth=s*.016;c.strokeStyle='#0f3524';for(const q of[-.28,0]){c.beginPath();c.moveTo(x+s*q,y-s*.42);c.lineTo(x+s*q,y-s*.22);c.moveTo(x+s*(q-.08),y-s*.32);c.lineTo(x+s*(q+.08),y-s*.32);c.stroke()}};
+ const tree=(x,y,s,k)=>{c.strokeStyle='#5b2a17';c.lineWidth=s*.09;c.beginPath();c.moveTo(x,y);c.lineTo(x,y-s*.5);c.stroke();if(k){c.fillStyle='#12402a';for(let i=0;i<4;i++){c.beginPath();const t=y-s*(.25+i*.28),w=s*(.36-i*.07);c.moveTo(x-w,t);c.lineTo(x,t-s*.42);c.lineTo(x+w,t);c.fill()}}else{for(let i=0;i<46;i++){const a=r()*6.3,d=Math.sqrt(r())*s*.38;c.fillStyle=['#2f6d35','#43863f','#1e5230','#6da650'][i%4];c.beginPath();c.ellipse(x+Math.cos(a)*d,y-s*.82+Math.sin(a)*d,s*.09,s*.06,a,0,7);c.fill()}for(let i=0;i<7;i++){const a=r()*6.3,d=r()*s*.32;c.fillStyle='#f0452f';c.beginPath();c.arc(x+Math.cos(a)*d,y-s*.82+Math.sin(a)*d,s*.028,0,7);c.fill()}}};
+ const h1=hill(mob?.5:.54,.035,5.2,.6,'#8fbf7a');const RC=['#e23b2e','#0f3524','#c2562a','#7a2f3f'],WC=['#fff','#fde7c3','#f9cfdd','#e8f0d0'];
+ for(let i=0;i<(mob?7:15);i++){const x=W*(.08+.86*(i+r()*.7)/(mob?7:15));house(x,h1(x)+u*4,u*(15+r()*11),WC[i%4],RC[(i*3)%4])}
+ {const x=W*(mob?.2:.47),y=h1(x)+u*4,s=u*32;c.fillStyle='#fff';c.fillRect(x-s*.26,y-s*1.5,s*.52,s*1.5);c.fillStyle='#0f3524';c.beginPath();c.moveTo(x-s*.32,y-s*1.48);c.lineTo(x,y-s*2.7);c.lineTo(x+s*.32,y-s*1.48);c.fill();c.fillStyle='#ffe9a8';c.beginPath();c.arc(x,y-s*1.14,s*.14,0,7);c.fill();c.strokeStyle='#0f3524';c.lineWidth=s*.03;c.beginPath();c.moveTo(x,y-s*1.14);c.lineTo(x,y-s*1.24);c.moveTo(x,y-s*1.14);c.lineTo(x+s*.07,y-s*1.1);c.moveTo(x,y-s*2.7);c.lineTo(x,y-s*2.95);c.moveTo(x-s*.07,y-s*2.86);c.lineTo(x+s*.07,y-s*2.86);c.stroke();}
+ const h2=hill(mob?.55:.61,.04,4.1,2.4,'#5f9c55');for(let i=0;i<(mob?9:20);i++){const x=W*r();tree(x,h2(x)+u*6,u*(26+r()*22),i%3)}
+ c.fillStyle='#f7e6b8';{c.beginPath();const p=[];for(let i=0;i<=40;i++){const t=i/40,x=W*(.62+.13*Math.sin(t*5.5)*(1-t*.2)),y=lerp(h2(x)+u*2,H,t*t),w=u*(1.5+60*t*t);p.push([x,y,w])}p.forEach(([x,y,w],i)=>i?c.lineTo(x-w,y):c.moveTo(x-w,y));p.reverse().forEach(([x,y,w])=>c.lineTo(x+w,y));c.fill()}
+ const h3=hill(mob?.59:.7,.028,3.2,4.4,'#3d7f45');
+ // Zaun
+ c.strokeStyle='#fff';for(let k=0;k<2;k++){c.lineWidth=u*2;c.beginPath();for(let x=0;x<=W;x+=W/120)c[x?'lineTo':'moveTo'](x,h3(x)-u*(5+k*8));c.stroke()}c.lineWidth=u*3;for(let x=0;x<=W;x+=u*22){c.beginPath();c.moveTo(x,h3(x)+u*3);c.lineTo(x,h3(x)-u*18);c.stroke()}
+ // Gras und Blumen
+ for(let i=0;i<(mob?2600:5200);i++){const x=r()*W,b=h3(x)+u*6,y=b+Math.pow(r(),.8)*(H-b),s=u*(3+8*(y-b)/(H*.25));c.strokeStyle=['#2f6d35','#5f9c55','#1e5230','#86b95a'][i%4];c.lineWidth=s*.13;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+s*.1,y-s*.7,x+(r()-.5)*s,y-s*1.1);c.stroke();if(i%26===0){c.fillStyle=['#fff','#f0452f','#f49abd','#ffe27a'][(i/26)%4];for(let k=0;k<5;k++){c.beginPath();c.arc(x+Math.cos(k*1.257)*s*.24,y-s*1.1+Math.sin(k*1.257)*s*.24,s*.17,0,7);c.fill()}c.fillStyle='#0f3524';c.beginPath();c.arc(x,y-s*1.1,s*.1,0,7);c.fill()}}
+ // Schafe
+ const P=mob?[[.12,.045],[.36,.03],[.6,.05],[.86,.035],[.22,.1],[.5,.1],[.78,.1],[.93,.125]]:[[.07,.05],[.18,.035],[.29,.075],[.41,.045],[.55,.08],[.68,.04],[.81,.07],[.93,.045]];
+ P.forEach(([px,py],i)=>{const x=W*px,y=h3(x)+H*py,s=u*(mob?25:25)*(1+py*3),f=i%3?1:-1;c.save();c.translate(x,y);c.scale(f,1);c.strokeStyle='#17211b';c.lineWidth=s*.11;for(const q of[-.42,-.22,.24,.42]){c.beginPath();c.moveTo(s*q,s*.1);c.lineTo(s*q,s*.62);c.stroke()}for(let k=0;k<70;k++){const a=r()*6.3,d=Math.sqrt(r());c.fillStyle=k<18?'#d9d2c4':k<40?'#f1ece1':'#fff';c.beginPath();c.arc(Math.cos(a)*d*s*.58,Math.sin(a)*d*s*.36-s*.1-(k>40?s*.05:0),s*.17,0,7);c.fill()}
+  c.fillStyle='#17211b';c.beginPath();c.ellipse(s*.76,-s*.24,s*.2,s*.27,-.35,0,7);c.fill();c.beginPath();c.ellipse(s*.56,-s*.36,s*.15,s*.065,.5,0,7);c.fill();c.fillStyle='#fff';c.beginPath();c.arc(s*.8,-s*.3,s*.05,0,7);c.fill();c.fillStyle='#17211b';c.beginPath();c.arc(s*.815,-s*.3,s*.024,0,7);c.fill();if(i===4){c.strokeStyle='#e23b2e';c.lineWidth=s*.05;for(const q of[.72,.9]){c.beginPath();c.arc(s*q,-s*.29,s*.085,0,7);c.stroke()}}
+  c.restore()});
+}
+const FS=`uniform sampler2D W;uniform vec2 R,C;uniform float S,T,M,A,L;uniform vec4 G;uniform vec3 G2;
+float hh(vec2 p){p=fract(p*vec2(.3183,.3678)+.1);p*=17.;return fract(p.x*p.y*(p.x+p.y));}
+float nn(vec2 x){vec2 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);return mix(mix(hh(i),hh(i+vec2(1,0)),f.x),mix(hh(i+vec2(0,1)),hh(i+vec2(1,1)),f.x),f.y);}
+float lens(vec2 p){p.x=abs(p.x)-.27;p.y-=p.x*G2.x*.55;p.x*=1.+G.w*p.y/G.y*.55;vec2 q=abs(p)-G.xy+G.z;return length(max(q,0.))+min(max(q.x,q.y),0.)-G.z;}
+float smin(float a,float b,float k){float h=max(k-abs(a-b),0.)/k;return min(a,b)-h*h*k*.25;}
+float bridge(vec2 p){vec2 q=p-vec2(0.,-.055);float r=abs(length(q)-.115)-G2.y*.72;return max(max(r,-(p.y-.02)),abs(p.x)-.085);}
+// Höhe des Rahmens über der Glasebene
+float hgt(vec2 p){float w=G2.y;float d=abs(lens(p)-w*.9)-w;d=smin(d,bridge(p),.02);vec2 h=vec2(abs(p.x)-.27-G.x-w*1.2,p.y-G.y*.42-G.x*G2.x*.5);float hg=length(max(abs(h)-vec2(w*.9,w*1.15),0.))-w*.5;d=smin(d,hg,.02);return d;}
+vec3 blur(vec2 uv,float lod,float rad){vec3 s=vec3(0);float n=0.;for(int i=0;i<18;i++){float a=float(i)*2.39996,r=sqrt((float(i)+.5)/18.);vec2 o=vec2(cos(a),sin(a))*r*rad/R*R.y;vec3 c=textureLod(W,uv+o,lod).rgb;float w=1.+dot(c,c)*.6;s+=c*w;n+=w;}return s/n;}
+void main(){vec2 uv=gl_FragCoord.xy/R;vec2 tv=vec2(uv.x,1.-uv.y);vec2 p=(gl_FragCoord.xy-C)/S;float ca=cos(A),sa=sin(A);p=mat2(ca,-sa,sa,ca)*p;
+float B=L;float lod=log2(R.y*.0085*B+1.);vec3 col=blur(tv,lod,.022*B);
+if(abs(p.x)<.75&&abs(p.y)<.5){float px=1.2/S;
+ // Schatten auf der Welt
+ float sh=hgt(p+vec2(-.02,.045));col*=1.-.32*smoothstep(.045,-.02,sh);
+ float dl=lens(p);float inn=smoothstep(px,-px,dl);
+ if(dl<.03){vec2 cen=vec2(sign(p.x)*.27,0.);vec2 v=p-cen;float e=smoothstep(-.09,0.,dl);vec2 off=mat2(ca,sa,-sa,ca)*(v*(-.045-e*e*.10))*S/R;off.y*=-1.;
+  vec3 c;c.r=textureLod(W,tv+off*1.02,0.).r;c.g=textureLod(W,tv+off,0.).g;c.b=textureLod(W,tv+off*.97,0.).b;
+  float st=smoothstep(.02,.0,abs(v.x+v.y*.6+.07-T*.0)-.028)+.5*smoothstep(.01,.0,abs(v.x+v.y*.6+.0)-.008);c+=vec3(1.,.97,.95)*st*.10*smoothstep(-.02,.12,v.y+.06);c=mix(c,c*vec3(.96,1.,.98)+.012,.8);c*=1.-.22*smoothstep(-.03,0.,dl);col=mix(col,c,inn);}
+ float d=hgt(p),w=G2.y*1.05;
+ if(d<px){float e=.0016;
+  #define Z(q) sqrt(max(0.,1.-pow(1.-clamp(-hgt(q)/(w*.62),0.,1.),2.6)))
+  float z=Z(p);vec3 n=normalize(vec3(-(Z(p+vec2(e,0))-Z(p-vec2(e,0))),-(Z(p+vec2(0,e))-Z(p-vec2(0,e))),2.*e/w*.9));
+  vec3 l=normalize(vec3(-.45,.75,.55)),v=vec3(0,0,1),hv=normalize(l+v);float df=max(dot(n,l),0.),fr=pow(1.-max(n.z,0.),3.);
+  vec3 rf=reflect(-v,n);float soft=smoothstep(.25,.5,rf.y)*smoothstep(.98,.8,rf.y)*smoothstep(.75,.35,abs(rf.x+.2));float win=soft*(.75+.25*step(.06,abs(rf.x+.2)));
+  vec3 env=blur(tv+rf.xy*.12*vec2(1,-1),6.,.05);vec3 k;vec3 c;
+  float to=nn(p*vec2(13.,17.)+nn(p*31.)*1.7);
+  if(M<.5){k=mix(vec3(.80,.42,.10),vec3(.13,.045,.02),smoothstep(.36,.62,to));k=mix(k,vec3(.93,.62,.2),smoothstep(.75,.9,nn(p*vec2(9,12)+4.))*.7);c=k*(.35+.85*df)+k*env*.35;}
+  else if(M<1.5){k=vec3(.80,.075,.045);c=k*(.42+.8*df)+k*fr*.6;}
+  else if(M<2.5){vec2 o=n.xy*.05*S/R*vec2(1,-1);k=blur(tv+o,2.5,.006);c=k*.82+vec3(.10,.13,.14)+fr*.35;}
+  else if(M<3.5){k=vec3(.95,.70,.32);float s=.5+.5*rf.y;c=k*mix(vec3(.22,.14,.08),vec3(1.25),smoothstep(.1,.95,s))*(.75+env*.5);}
+  else{k=vec3(.022,.025,.028);c=k*(.5+df)+env*fr*.35;}
+  c+=vec3(1.)*win*(M>2.5&&M<3.5?.9:.62)+pow(max(dot(n,hv),0.),90.)*.8;c+=env*fr*.25;
+  col=mix(col,c,smoothstep(px,-px,d));}
+}
+O=vec4(col,1.);}`;
+const cv=$('#gl'),X=shader(cv,FS,'W R C S T M A L G G2');let W=1,H=1,Q=1,mob=false;
+if(!X){document.fonts.load('800 40px RHD').then(()=>paint(innerWidth*2,innerHeight*2));world.style.cssText='position:absolute;inset:0;width:100%;height:100%';cv.replaceWith(world);$('#grip').remove();$$('#shapes,#mats').forEach(e=>e.remove())}
+else{let tx;const repaint=()=>{const m=Math.min(1,4096/Math.max(cv.width,cv.height));paint(Math.round(cv.width*m),Math.round(cv.height*m));if(tx)X.gl.deleteTexture(tx);tx=X.tex(0,world,true)};let ready=false;
+onSize(cv,(w,h,q)=>{W=w;H=h;Q=q;mob=w<=860;X.size(Math.round(w*q),Math.round(h*q));if(ready)repaint()});document.fonts.load('800 40px RHD').then(()=>{ready=true;repaint()});
+let sh=SH.Panto,cur=[...SH.Panto],mat=0,th=.021,pos={x:W*.3,y:H*.42},to={x:W*.3,y:H*.42},ang=0,used=false,L0=0;const size=()=>mob?W*.94:Math.min(W*.44,H*.95);
+$('#shapes').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;sh=SH[b.dataset.n];$$('.sh').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+$('#mats').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mat=+b.dataset.i;$$('.mat').forEach(x=>x.setAttribute('aria-pressed',x===b))});
+const sec=$('#sicht'),grip=$('#grip');sec.addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;const b=cv.getBoundingClientRect();if(e.target.closest('#bar'))return;to={x:e.clientX-b.left,y:e.clientY-b.top};used=true});
+let g=null;grip.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;grip.setPointerCapture(e.pointerId);g={x:e.clientX-to.x,y:e.clientY-to.y};used=true});grip.addEventListener('pointermove',e=>{if(g)to={x:cl(e.clientX-g.x,W*.1,W*.9),y:cl(e.clientY-g.y,H*.1,H*.92)}});['pointerup','pointercancel'].forEach(n=>grip.addEventListener(n,()=>g=null));
+cv.addEventListener('click',e=>{const b=cv.getBoundingClientRect();to={x:e.clientX-b.left,y:e.clientY-b.top};used=true});
+loop((t,dt)=>{if(!ready||!near(cv,0))return;if(!used){const a=calm?0:t*.42;to=mob?{x:W*(.5+.12*Math.sin(a)),y:H*(.45+.15*Math.sin(a*.8))}:{x:W*(.42+.2*Math.sin(a)),y:H*(.44+.16*Math.sin(a*1.3))}}
+ const ox=pos.x;pos.x=damp(pos.x,to.x,9,dt);pos.y=damp(pos.y,to.y,9,dt);ang=damp(ang,cl((pos.x-ox)/Math.max(dt,.001)*.00022,-.22,.22),7,dt);cur=cur.map((v,i)=>damp(v,sh[i],9,dt));th=damp(th,mat===3?.0085:mat===2?.024:.021,9,dt);L0=damp(L0,1,1.6,dt);const s=size();
+ if(!mob||g||1){grip.style.width=s+'px';grip.style.height=s*.5+'px';grip.style.transform=`translate(${pos.x-s/2}px,${pos.y-s*.25}px)`}
+ const u=X.u,gl=X.gl;gl.uniform1i(u.W,0);gl.uniform2f(u.R,cv.width,cv.height);gl.uniform2f(u.C,pos.x*Q,(H-pos.y)*Q);gl.uniform1f(u.S,s*Q);gl.uniform1f(u.T,t);gl.uniform1f(u.M,mat);gl.uniform1f(u.A,ang);gl.uniform1f(u.L,L0);gl.uniform4f(u.G,cur[0],cur[1],cur[2],cur[3]);gl.uniform3f(u.G2,cur[4],th,0);X.draw()});}
+$('#quiz').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const n=+b.textContent;$('#q').textContent=n===SHEEP?'Acht, genau. Eins trägt sogar selbst Brille.':n<SHEEP?'Da stehen noch mehr. Schau mal am Rand.':'So viele sind es nicht. Brille putzen?'});
+// Sehprobe
+const T=[['O','RYX','SIEHT','GENAUER','ALSDUGLAUBST'],['K','AFF','EEIST','FERTIG','KOMMVORBEI'],['S','CHA','FEZAE','HLENIST','GARNICHTLEICHT']],Z=[-1.75,2.5,-3.25];let n=0;const d=$('#d');
+const row=()=>{$('#zeilen').innerHTML=T[n].map((x,i)=>`<span style="font-size:clamp(${[86,46,30,20,14][i]}px,${[11,5.6,3.4,2.1,1.3][i]}vw,${[260,130,80,50,30][i]}px)">${x}</span>`).join('');foc()},foc=()=>{const v=+d.value,e=Math.abs(v-Z[n]);$$('#zeilen span').forEach(s=>s.style.filter=e?`blur(${(e*3.2).toFixed(2)}px)`:'none');$('#wert').textContent=(v>0?'+':v<0?'−':'')+Math.abs(v).toFixed(2).replace('.',',')};d.addEventListener('input',foc);$('#next').addEventListener('click',()=>{n=(n+1)%3;row()});row();
+{const o=[],D=new Date(2026,11,28);while(o.length<8){const k=D.getDate()+'.'+D.getMonth();if(D.getDay()&&!['31.11','1.0'].includes(k))o.push(`<option>${D.toLocaleDateString('de-DE',{weekday:'long',day:'numeric',month:'long'})}</option>`);D.setDate(D.getDate()+1)}$('#wt').innerHTML=o.join('')}
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`Vorgemerkt: ${$('#wt').value}, ${$('#uh').value} Uhr. In der echten Website käme jetzt die Bestätigung.`});
+</script></body></html>
