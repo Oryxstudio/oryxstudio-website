@@ -1,6 +1,6 @@
 /* ORYX: Kopf, Fuß, Sprache, weiches Scrollen, Einblendungen für alle Seiten.
    Seite braucht: <div data-site="header"></div> … <div data-site="footer"></div>
-   Eigene Texte: ORYX.add({en:{schluessel:'…'},ar:{…}}) vor DOMContentLoaded, im HTML data-t="schluessel".
+   Eigene Texte: ORYX.add({en:{schluessel:'…'}}) vor DOMContentLoaded, im HTML data-t="schluessel".
    Attribute: data-tp = placeholder, data-ta = aria-label. Bei Sprachwechsel feuert document 'oryx:lang'. */
 (() => {
 const root = document.documentElement, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
@@ -8,40 +8,39 @@ const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const read = () => { try { return JSON.parse(localStorage.getItem('oryx') || '{}'); } catch (e) { return {}; } };
 const store = k => read()[k];
 const save = (k, v) => { try { localStorage.setItem('oryx', JSON.stringify({...read(), [k]: v})); } catch (e) {} };
-const T = {de: {}, en: {}, ar: {}};
-const asked = new URLSearchParams(location.search).get('lang'), ok = l => ['de', 'en', 'ar'].includes(l);
+const T = {de: {}, en: {}};
+const asked = new URLSearchParams(location.search).get('lang'), ok = l => ['de', 'en'].includes(l);
 let L = ok(asked) ? asked : ok(store('lang')) ? store('lang') : 'de';
 if (ok(asked)) save('lang', asked);
-root.lang = L; root.dir = L === 'ar' ? 'rtl' : 'ltr';
+root.lang = L; root.dir = 'ltr';
 
-const add = o => { for (const l in o) Object.assign(T[l], o[l]); };
+const add = o => { for (const l in o) if (T[l]) Object.assign(T[l], o[l]); };
 const t = k => T[L][k] ?? T.de[k] ?? k;
 add({
-  en: {navWork:'Projects', navServices:'Services', navShoots:'Shoots', navPrices:'Packages', navTools:'Free tools', navCta:'Start a project', skip:'Skip to content',
-    footAbout:'Studio from Rostock for branding, websites, apps, photography, video and advertising. Working all over Germany.', footPages:'Pages', footContact:'Contact', footLegal:'Legal', imprint:'Legal notice', privacy:'Privacy', navFree:'Free shoot', footWord:'المها is Arabic for oryx.',
-    a_menu:'Menu', a_lang:'Language', a_nav:'Main navigation', a_home:'ORYX, home page'},
-  ar: {navWork:'مشاريعنا', navServices:'الخدمات', navShoots:'جلسات التصوير', navPrices:'الباقات', navTools:'أدوات مجانية', navCta:'ابدأ مشروعك', skip:'انتقل إلى المحتوى',
-    footAbout:'استوديو من روستوك للهويات البصرية والمواقع والتطبيقات والتصوير والفيديو والإعلان. نعمل في كل ألمانيا.', footPages:'الصفحات', footContact:'تواصل', footLegal:'قانوني', imprint:'بيانات الناشر', privacy:'حماية البيانات', navFree:'تصوير مجاني', footWord:'المها هو اسم الأوريكس بالعربية.',
-    a_menu:'القائمة', a_lang:'اللغة', a_nav:'التنقل الرئيسي', a_home:'ORYX، الصفحة الرئيسية'}
+  en: {navWork:'Projects', navServices:'Services', navShoots:'Shoots', navPrices:'Prices', navTools:'Free tools', navCta:'Request a quote', skip:'Skip to content',
+    footAbout:'Studio from Rostock for branding, websites, apps, photography, video and advertising. Working all over Germany.', footPages:'Pages', footContact:'Contact', footLegal:'Legal', imprint:'Legal notice', privacy:'Privacy', navFree:'Free shoot', navLogin:'Login', navLoginL:'Photographer login',
+    a_menu:'Menu', a_lang:'Language', a_nav:'Main navigation', a_home:'ORYX, home page'}
 });
 
 const base = new URL('..', document.currentScript.src).href, page = location.pathname.split('/').pop() || 'index.html';
-const build = () => { const home = document.getElementById('leistungen') ? '' : 'index.html';
+/* Bereich für angenommene Fotografen: Dateiname eintragen, sobald die Seite da ist. Leer = kein Eintrag im Menü */
+const LOGIN = '';
+const build = () => { const home = page === 'index.html' ? '#top' : 'index.html';
 const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
-const LINKS = [[home + '#leistungen', 'navServices', 'Leistungen'], ['projekte.html', 'navWork', 'Projekte'], ['shootings.html', 'navShoots', 'Shootings'], [home + '#pakete', 'navPrices', 'Pakete']];
-const langs = `<div class="langs" role="group" aria-label="Sprache" data-ta="lang">${['de', 'en', 'ar'].map(l => `<button type="button" data-lang="${l}" lang="${l}" aria-label="${{de: 'Deutsch', en: 'English', ar: 'العربية'}[l]}">${{de: 'DE', en: 'EN', ar: 'ع'}[l]}</button>`).join('')}</div>`;
+const LINKS = [['leistungen.html', 'navServices', 'Leistungen'], ['projekte.html', 'navWork', 'Projekte'], ['shootings.html', 'navShoots', 'Shootings'], ['preise.html', 'navPrices', 'Preise']];
+const langs = `<div class="langs" role="group" aria-label="Sprache" data-ta="lang">${[['de', 'Deutsch'], ['en', 'English']].map(([l, n]) => `<button type="button" data-lang="${l}" lang="${l}" aria-label="${n}">${l.toUpperCase()}</button>`).join('')}</div>`;
 const header = `<a class="skip" href="#main" data-t="skip">Zum Inhalt springen</a>
-<header class="nav"><div class="in"><a class="logo" href="${home || '#top'}" aria-label="ORYX, Startseite" data-ta="home"><img src="assets/logo/oryx-lockup-on-dark.svg" alt="" width="113" height="50"></a>
-<nav aria-label="Hauptnavigation" data-ta="nav"><ul>${LINKS.map(l => `<li>${item(...l)}</li>`).join('')}</ul></nav>${langs}
-<a class="btn btn-s" href="${home}#anfrage" data-t="navCta">Projekt starten</a>
+<header class="nav"><div class="in"><a class="logo" href="${home}" aria-label="ORYX, Startseite" data-ta="home"><img src="assets/logo/oryx-lockup-on-dark.svg" alt="" width="113" height="50"></a>
+<nav aria-label="Hauptnavigation" data-ta="nav"><ul>${LINKS.map(l => `<li>${item(...l)}</li>`).join('')}</ul></nav>${LOGIN ? `<span class="login">${item(LOGIN, 'navLogin', 'Login')}</span>` : ''}${langs}
+<a class="btn btn-s" href="anfrage.html" data-t="navCta">Angebot anfragen</a>
 <button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menü" data-ta="menu"><i></i><i></i></button></div></header>
-<div class="sheet" id="sheet"><div>${[...LINKS, ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge']].map(l => item(...l)).join('')}</div><a class="btn" href="${home}#anfrage" data-t="navCta">Projekt starten</a>${langs}</div>`;
+<div class="sheet" id="sheet"><div>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Gratis-Dreh'], ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Fotografen-Login']] : [])].map(l => item(...l)).join('')}</div><a class="btn" href="anfrage.html" data-t="navCta">Angebot anfragen</a>${langs}</div>`;
 const footer = `<footer class="foot"><div class="wrap"><div class="cols">
 <div><img src="assets/logo/oryx-lockup-on-dark.svg" alt="ORYX" width="253" height="112" loading="lazy"><p data-t="footAbout">Studio aus Rostock für Marken, Websites, Apps, Fotografie, Video und Werbung. Wir arbeiten in ganz Deutschland.</p></div>
-<div><h2 data-t="footPages">Seiten</h2><ul>${[LINKS[0], LINKS[1], LINKS[2], LINKS[3], [home + '#gratis', 'navFree', 'Gratis-Dreh'], ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge']].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
-<div><h2 data-t="footContact">Kontakt</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="${home}#anfrage" data-t="navCta">Projekt starten</a></li></ul></div>
+<div><h2 data-t="footPages">Seiten</h2><ul>${[LINKS[0], LINKS[1], LINKS[2], LINKS[3], ['gratis-dreh.html', 'navFree', 'Gratis-Dreh'], ['werkzeuge.html', 'navTools', 'Gratis-Werkzeuge'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Fotografen-Login']] : [])].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
+<div><h2 data-t="footContact">Kontakt</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="anfrage.html" data-t="navCta">Angebot anfragen</a></li></ul></div>
 <div><h2 data-t="footLegal">Rechtliches</h2><ul><li>${item('impressum.html', 'imprint', 'Impressum')}</li><li>${item('datenschutz.html', 'privacy', 'Datenschutz')}</li></ul></div>
-</div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span><span data-t="footWord">المها ist Arabisch für Oryx.</span></div></div></footer>`;
+</div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span></div></div></footer>`;
 return {header, footer}; };
 
 function paint(first) {
@@ -52,7 +51,7 @@ function paint(first) {
   if (T[L].title || T.de.title) document.title = t('title');
   document.dispatchEvent(new CustomEvent('oryx:lang', {detail: {lang: L, first}}));
 }
-function setLang(l) { L = l; root.lang = l; root.dir = l === 'ar' ? 'rtl' : 'ltr'; save('lang', l); paint(false); }
+function setLang(l) { L = l; root.lang = l; save('lang', l); paint(false); }
 
 let lenis = null; const frame = [];
 const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };

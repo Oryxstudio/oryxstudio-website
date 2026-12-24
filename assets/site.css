@@ -1,7 +1,6 @@
 /* ORYX: gemeinsame Gestaltung für alle Seiten.
    Farben und Schriften kommen aus der Marke (Projektordner brand/). */
 @font-face{font-family:"El Messiri";src:url("fonts/el-messiri-latin-wght-normal.woff2") format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
-@font-face{font-family:"El Messiri";src:url("fonts/el-messiri-arabic-wght-normal.woff2") format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF}
 @font-face{font-family:"Alexandria";src:url("fonts/alexandria-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215}
 @font-face{font-family:"Alexandria";src:url("fonts/alexandria-arabic-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FEFF}
 
@@ -16,12 +15,10 @@
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-padding-top:calc(var(--nav) + 12px);-webkit-text-size-adjust:100%;background:var(--green)}
 body{margin:0;background:var(--sand);color:var(--night);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
-html:lang(ar) body{line-height:1.8}
 img,video,svg,canvas{display:block;max-width:100%}
 h1,h2,h3,p,ul,ol,dl,dd,figure,fieldset{margin:0;padding:0;border:0}
 ul,ol{list-style:none}
 h1,h2,h3{font-family:var(--display);font-weight:700;line-height:1.06;letter-spacing:-.018em;text-wrap:balance}
-html:lang(ar) :is(h1,h2,h3){letter-spacing:0;line-height:1.3}
 h1{font-size:clamp(2.75rem,6.3vw,6.4rem);line-height:.99}
 h2{font-size:clamp(2.2rem,4.7vw,4.5rem)}
 h3{font-size:clamp(1.5rem,2.1vw,2rem)}
@@ -49,7 +46,6 @@ button,input,textarea{font:inherit;color:inherit}
 /* Knöpfe, geschnitten wie eine Rohrfeder */
 .btn{--c:var(--cut);display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:12px 34px 11px 28px;border:0;cursor:pointer;background:var(--gold);color:var(--night);font-weight:500;text-decoration:none;line-height:1.25;text-align:center;
   clip-path:polygon(0 0,100% 0,calc(100% - var(--c)) 100%,0 100%);transition:background .25s,clip-path .5s var(--out),transform .12s}
-[dir=rtl] .btn{padding:12px 28px 11px 34px;clip-path:polygon(0 0,100% 0,100% 100%,var(--c) 100%)}
 .btn:hover{background:var(--sand);--c:26px}
 .btn:active{transform:scale(.975)}
 .btn:focus-visible{outline:0;box-shadow:inset 0 0 0 3px var(--night)}
@@ -75,8 +71,8 @@ button,input,textarea{font:inherit;color:inherit}
 .nav .logo img{height:50px;width:auto}
 .nav ul{display:flex;gap:clamp(14px,1.8vw,30px)}
 .nav ul a{text-decoration:none;padding:12px 0;display:block;font-size:.95rem;background:linear-gradient(var(--gold),var(--gold)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .45s var(--out)}
-[dir=rtl] .nav ul a{background-position:100% calc(100% - 8px)}
 .nav ul a:hover,.nav ul a[aria-current=page]{background-size:100% 2px}
+.login a{display:block;padding:12px 0;font-size:.95rem;text-decoration:none}.login a:hover{color:var(--gold)}
 .langs{display:flex}
 .langs button{background:none;border:0;min-width:36px;min-height:44px;padding:0;cursor:pointer;font-size:.875rem;color:var(--sand);opacity:.72}
 .langs button[aria-pressed=true]{opacity:1;font-weight:600;color:var(--gold)}
@@ -88,9 +84,9 @@ button,input,textarea{font:inherit;color:inherit}
 .burger[aria-expanded=true] i:last-child{transform:translateY(-4.5px) rotate(-45deg)}
 .sheet{position:fixed;inset:0;z-index:49;background:var(--green);color:var(--sand);padding:calc(var(--nav) + 20px) var(--gut) 32px;display:flex;flex-direction:column;justify-content:space-between;gap:28px;overflow:auto;visibility:hidden;clip-path:polygon(0 0,100% 0,100% 0,0 0);transition:clip-path .6s var(--move),visibility 0s .6s}
 .sheet.open{visibility:visible;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:clip-path .7s var(--out),visibility 0s}
-.sheet a:not(.btn){display:block;font:700 2.2rem/1.2 var(--display);text-decoration:none;padding:9px 0}
+.sheet a:not(.btn){display:block;font:700 clamp(1.5rem,5.2svh,2.2rem)/1.2 var(--display);text-decoration:none;padding:9px 0}
 .sheet .btn{align-self:flex-start}
-@media(max-width:1020px){.nav ul,.nav .btn,.nav .langs{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.sheet .langs button{min-width:52px;font-size:1rem}}
+@media(max-width:1020px){.nav ul,.nav .btn,.nav .langs,.nav .login{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.sheet .langs button{min-width:52px;font-size:1rem}}
 
 /* Fuß */
 .foot{background:var(--night);color:var(--sand);padding-block:clamp(72px,9vw,136px) 32px;position:relative;overflow:hidden}

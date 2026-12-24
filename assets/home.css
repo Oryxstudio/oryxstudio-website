@@ -13,8 +13,6 @@
 .anim .hero :is(.lead,.acts){animation:show 1s var(--out) .55s both}
 @keyframes rise{from{transform:translateY(112%)}}
 @keyframes show{from{opacity:0}}
-html:lang(ar) .hero h1{font-size:clamp(2.3rem,4.9vw,4.9rem);line-height:1.22}
-html:lang(ar) .hero .rise{overflow-clip-margin:.4em}
 @media(max-width:819px){.hero{min-height:660px}.hero h1{font-size:clamp(2.45rem,11vw,4rem)}}
 .hero.short .stage{bottom:-8svh}
 .hero.short{height:88svh}.hero.short h1{font-size:clamp(2.45rem,5.2vw,5.4rem)}.hero.short .lead{max-width:48ch}
@@ -50,7 +48,6 @@ html:lang(ar) .hero .rise{overflow-clip-margin:.4em}
 .agent .lead{max-width:44ch}
 .asks{display:grid;gap:8px;width:100%;max-width:520px}
 .asks button{text-align:start;background:var(--milk);border:0;padding:14px 20px;min-height:52px;cursor:pointer;transition:background .2s,transform .4s var(--out);clip-path:polygon(0 0,100% 0,calc(100% - 12px) 100%,0 100%)}
-[dir=rtl] .asks button{clip-path:polygon(0 0,100% 0,100% 100%,12px 100%)}
 .asks button:hover{background:var(--gold)}
 .asks button[disabled]{opacity:.55;cursor:default}
 .asks button:focus-visible{outline:0;box-shadow:inset 0 0 0 3px var(--bronze)}
@@ -79,7 +76,6 @@ html:lang(ar) .hero .rise{overflow-clip-margin:.4em}
 .shot video{width:100%;height:100%;object-fit:cover}
 .work .cap{display:grid;gap:4px;padding-top:18px;max-width:44ch}
 .work h3{display:inline;background:linear-gradient(currentColor,currentColor) 0 92%/0 3px no-repeat;justify-self:start;transition:background-size .6s var(--out)}
-[dir=rtl] .work h3{background-position:100% 92%}
 .work:hover h3{background-size:100% 3px}
 .more{margin-top:clamp(48px,6vw,88px)}
 @media(max-width:700px){.work.work{grid-column:1/-1;margin-top:0}}
@@ -124,13 +120,34 @@ html:lang(ar) .hero .rise{overflow-clip-margin:.4em}
 .faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px clamp(40px,7vw,120px);align-items:start}
 .faq details{border-bottom:1px solid color-mix(in srgb,var(--bronze) 45%,transparent)}
 .faq summary{cursor:pointer;list-style:none;padding:20px 44px 18px 0;font:700 clamp(1.2rem,1.6vw,1.45rem)/1.3 var(--display);position:relative}
-[dir=rtl] .faq summary{padding:18px 0 18px 44px}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"";position:absolute;inset-inline-end:8px;top:50%;width:11px;height:11px;margin-top:-6px;background:var(--bronze);transform:rotate(38deg) skew(-8deg,-8deg);transition:transform .5s var(--out)}
 .faq details[open] summary::after{transform:rotate(218deg) skew(-8deg,-8deg) scale(1.5)}
 .faq details p{padding:0 44px 24px 0;max-width:62ch}
-[dir=rtl] .faq details p{padding:0 0 24px 44px}
 @media(max-width:820px){.faq{grid-template-columns:1fr}}
 
 .first{padding-top:clamp(130px,19svh,220px)}
 .end .wrap{display:grid;gap:32px;justify-items:start}.end h2{max-width:14em}
+
+/* Leistungen im Einzelnen */
+.svcs{display:grid;gap:clamp(56px,7vw,112px)}
+.svc{display:grid;grid-template-columns:clamp(150px,17vw,250px) minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(28px,5vw,84px);align-items:center}
+.svc img{width:100%;height:auto}
+.svc>div{display:grid;gap:18px}
+.svc h2{font-size:clamp(2rem,3.1vw,3.1rem)}
+.svc .lead{max-width:40ch}
+.svc .dots{display:grid;gap:9px}
+@media(max-width:1020px){.svc{grid-template-columns:clamp(110px,22vw,190px) minmax(0,1fr);align-items:start}.svc>div:last-child{grid-column:2}}
+@media(max-width:600px){.svc{grid-template-columns:1fr}.svc img{width:132px}.svc>div:last-child{grid-column:1}}
+
+/* Ablauf und Studio */
+.steps.wide{max-width:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px clamp(24px,3.4vw,56px);margin-top:clamp(40px,5vw,72px)}
+.steps.wide li{padding:62px 0 0}
+.steps.wide li::before{font-size:3rem}
+@media(max-width:1020px){.steps.wide{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.steps.wide{grid-template-columns:1fr;gap:26px}.steps.wide li{padding:0 0 0 58px}.steps.wide li::before{font-size:2.3rem}}
+.about{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(32px,7vw,120px);align-items:start}
+.about>div{display:grid;gap:18px;max-width:56ch}
+@media(max-width:820px){.about{grid-template-columns:1fr}}
+.panel .idx{flex-direction:column;gap:0}
+.on-light .count b{color:var(--bronze)}.on-light #gSlots i{background:var(--bronze)}.on-light #gSlots i.t{background:color-mix(in srgb,var(--bronze) 28%,transparent)}

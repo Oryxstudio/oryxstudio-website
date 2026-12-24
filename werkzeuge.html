@@ -14,12 +14,12 @@
 <link rel="stylesheet" href="assets/tools.css">
 <script src="assets/site.js"></script>
 <script src="assets/i18n.js"></script>
-<script>ORYX.add({en:{title:'Free tools by ORYX Studio'},ar:{title:'أدوات مجانية من ORYX Studio'}})</script>
+<script>ORYX.add({en:{title:'Free tools by ORYX Studio'}})</script>
 </head>
 <body>
 <div data-site="header"></div>
 <main id="main" tabindex="-1">
-<section class="hero short" id="top"><div class="stage"><canvas id="cloth" aria-hidden="true"></canvas>
+<section class="hero short" id="top"><div class="stage"><canvas id="cloth" data-word="taswiq" aria-hidden="true"></canvas>
 <div class="wrap in"><h1 data-t="wzH" id="h1">Gratis-Werkzeuge für Ihren Auftritt.</h1>
 <p class="lead" data-t="wzP">Testen Sie Ihr Profil, sammeln Sie Reel-Ideen, schreiben Sie Ihre Bio. Ohne Anmeldung, und nichts wird gesendet.</p></div></div></section>
 <section class="sec milk on-light first" id="check">
@@ -38,7 +38,7 @@
 <div class="ring"><svg viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="80"/><circle cx="90" cy="90" r="80" id="ringfg"/></svg><div class="val"><div><b id="score">0</b><span data-t="of">von 100</span></div></div></div>
 <p class="verdict" id="verdict" data-t="v0">Beantworten Sie die Fragen</p>
 <ul id="tips"></ul>
-<a class="btn" href="index.html#anfrage" id="scoreCta"><span data-t="scta">Ergebnis besprechen</span></a>
+<a class="btn" href="anfrage.html" id="scoreCta"><span data-t="scta">Ergebnis besprechen</span></a>
 <p class="hint" data-t="fsHint">Selbsteinschätzung, kein automatischer Scan</p>
 </aside>
 </div>
@@ -59,7 +59,7 @@
 <div class="ws-main">
 <div class="tp" role="tabpanel" id="tp1" aria-labelledby="tb1">
 <ol class="ideas" id="ideas" aria-live="polite"></ol>
-<div class="tp-actions"><button class="btn btn-s" id="shuffle" type="button"><span data-t="w_gen">Neue Ideen</span></button><a class="btn btn-s" href="index.html#anfrage" id="ideasCta"><span data-t="w_send">Diese Ideen mit uns umsetzen</span></a></div>
+<div class="tp-actions"><button class="btn btn-s" id="shuffle" type="button"><span data-t="w_gen">Neue Ideen</span></button><a class="btn btn-s" href="anfrage.html" id="ideasCta"><span data-t="w_send">Diese Ideen mit uns umsetzen</span></a></div>
 </div>
 <div class="tp" role="tabpanel" id="tp2" aria-labelledby="tb2" hidden>
 <div class="bio-grid">
@@ -91,6 +91,7 @@
 <div data-site="footer"></div>
 <script src="vendor/lenis.min.js"></script>
 <script src="assets/cloth.js"></script>
+<script src="assets/page.js"></script>
 <script src="assets/tools.js"></script>
 </body>
 </html>
