@@ -110,7 +110,7 @@ addEventListener('hashchange',fromHash);
 
 drawBoard=()=>{drawAsk();$('faq').innerHTML=t('faq').map(([q,a])=>`<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('');drawFilter();drawWall();if(cur)drawSheet()};
 load();
-cloth('taswir',()=>{const ch=$('cloth').clientHeight,h=Math.min(innerWidth*.74,340)-84;return innerWidth<820?[.5,(72+h/2)/ch,.8,h/ch]:[.73,.42,.44,.6]});
+cloth('taswir',()=>{const ch=$('cloth').clientHeight,h=parseFloat(getComputedStyle(document.querySelector('.hero.short .in')).paddingTop)-84;return innerWidth<820?[.5,(72+h/2)/ch,.8,h/ch]:[.73,.42,.44,.6]});
 }
 
 /* ---------- post a job ---------- */

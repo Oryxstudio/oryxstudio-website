@@ -144,3 +144,29 @@ button,input,textarea{font:inherit;color:inherit}
 .ink-fallback{object-fit:contain;width:100%;height:100%}
 @media(max-width:760px){.head{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}@view-transition{navigation:none}}
+
+/* Handy: eigene, ruhigere Größen. Eingabefelder bleiben bei 16px, sonst zoomt iOS beim Tippen hinein */
+@media(max-width:700px){
+ :root{--nav:56px;--cut:11px}
+ body{font-size:.9375rem;line-height:1.55}
+ h1{font-size:2rem;line-height:1.06}
+ h2{font-size:1.625rem;line-height:1.14}
+ h3{font-size:1.1875rem;line-height:1.2}
+ .lead{font-size:1rem}
+ .sec{padding-block:56px}
+ .head{gap:12px;margin-bottom:28px}
+ .btn{min-height:46px;padding:10px 26px 9px 20px}
+ .nav .logo img{height:38px}
+ .sheet a:not(.btn){font-size:1.375rem;padding:8px 0}
+ .form{gap:28px}.form legend{font-size:1.1875rem;margin-bottom:10px}
+ .chip span{min-height:44px;padding:7px 14px}
+ .f input,.f textarea{font-size:1rem;padding:10px 12px}.f input{min-height:48px}.f textarea{min-height:104px}
+ .okstate h3{font-size:1.5rem}
+ .foot{padding-block:48px 24px}
+ .foot .cols{grid-template-columns:minmax(0,5fr) minmax(0,6fr);grid-template-rows:auto auto 1fr;gap:28px 20px}
+ .foot .cols>:first-child{grid-column:1/-1}
+ .foot .cols>:nth-child(2){grid-row:2/4}
+ .foot .cols img{height:64px;margin-bottom:14px}
+ .foot h2{font-size:.9375rem;margin-bottom:4px}
+ .foot .end{margin-top:32px;font-size:.8125rem}
+}

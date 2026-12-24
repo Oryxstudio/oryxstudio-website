@@ -4,7 +4,7 @@ const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), small = matchMed
 
 /* ---------- Titelbild: Tuch und Ornament ---------- */
 const hero = $('.hero'), cloth = new Cloth($('#cloth'), {word: 'maha', hem: .925, place: () => { const c = $('#cloth'); if (small.matches) { const gap = $('#h1').getBoundingClientRect().top - c.getBoundingClientRect().top - 84, H = c.clientHeight; return [.5, (72 + gap / 2) / H, .74, Math.max(90, gap) / H]; } const half = Math.min(.19, .32 * c.clientHeight / c.clientWidth); return [.975 - half, .43, .38, .64]; }});
-const cloth2 = new Cloth($('#cloth2'), {word: 'taswir', hem: 2, t: 40, place: () => { const c = $('#cloth2'); return small.matches ? [.5, 170 / c.clientHeight, .84, .5] : [.755, .5, .43, .6]; }});
+const cloth2 = new Cloth($('#cloth2'), {word: 'taswir', hem: 2, t: 40, place: () => { const c = $('#cloth2'); if (small.matches) { const H = c.clientHeight, top = $('.shoots h2').getBoundingClientRect().top - c.getBoundingClientRect().top; return [.5, (top + 12) / 2 / H, .84, (top - 52) / H]; } return [.755, .5, .43, .6]; }});
 let wrote = 0, wrote2 = 0, lastY = scrollY;
 /* Zeilen der Überschrift steigen auf. Nur ganze Zeilen */
 const lines = () => { const h = $('#h1'); if (reduce || h.dataset.lang === ORYX.lang) return; h.dataset.lang = ORYX.lang; const words = h.textContent.trim().split(/\s+/); h.innerHTML = words.map(w => `<span>${esc(w)}</span>`).join(' ');
