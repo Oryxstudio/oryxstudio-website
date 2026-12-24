@@ -1,12 +1,12 @@
 """Baut Texte und Preise der Website. Quellen: tools/texts.json (alle Sprachen) und tools/prices.json.
 Schreibt lang/site-XX.js, lang/pages-XX.js, lang/tools-XX.js, lang/prices-XX.js, den Preisteil von preise.html,
-den englischen Grundtext in die Seiten und die Sprachverweise für Suchmaschinen.
+danach mit tools/pages.py alle Seiten in allen Sprachen.
 Aufruf: python3 tools/build.py"""
 import html, json, os, re
+import pages
 from urllib.parse import quote
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); os.chdir(R)
 LANGS = ['en', 'de', 'fr', 'es', 'it', 'tr']
-PAGES = {'index': 't_home', 'leistungen': 't_services', 'preise': 't_prices', 'gratis-dreh': 't_free', 'werkzeuge': 't_tools', 'impressum': 't_imprint', 'datenschutz': 't_privacy'}
 S = json.load(open('tools/texts.json')); T = S['site']; D = json.load(open('tools/prices.json')); os.makedirs('lang', exist_ok=True)
 E = lambda s: html.escape(s, False)
 def out(name, get):
@@ -57,14 +57,5 @@ open('preise.html', 'w').write(h)
 SHARED = re.compile(r'^(nav|foot)|^(skip|imprint|privacy|a_menu|a_lang|a_nav|a_home)$')
 out('site', lambda l: {k: v[l] for k, v in T.items() if SHARED.search(k)}); out('pages', lambda l: {k: v[l] for k, v in T.items() if not SHARED.search(k)})
 out('tools', lambda l: {'W': S['tools'][l]}); out('prices', lambda l: PX[l])
-for p, title in PAGES.items():
-    h = open(p + '.html').read(); f = '' if p == 'index' else p + '.html'
-    h = re.sub(r'(data-t="(\w+)"[^>]*>)([^<]*)(</)', lambda m: m[1] + (T[m[2]]['en'] if m[2] in T else m[3]) + m[4], h)
-    h = re.sub(r'<[^>]*data-tp="(\w+)"[^>]*>', lambda m: re.sub(r'placeholder="[^"]*"', f'placeholder="{T[m[1]]["en"]}"', m[0]), h)
-    h = re.sub(r'<[^>]*data-ta="(\w+)"[^>]*>', lambda m: re.sub(r'aria-label="[^"]*"', f'aria-label="{T["a_" + m[1]]["en"]}"', m[0]), h)
-    h = re.sub(r'<title>.*?</title>', f'<title>{T[title]["en"]}</title>', h).replace('<html lang="de">', '<html lang="en">')
-    h = re.sub(r'<body[^>]*>', f'<body data-title="{title}">', h)
-    h = re.sub(r'(<link rel="alternate" hreflang[^>]*>\n?)+', '', h)
-    alt = ''.join(f'<link rel="alternate" hreflang="{l}" href="https://oryxstudio.de/{f}{"" if l == "en" else "?lang=" + l}">' for l in LANGS) + f'<link rel="alternate" hreflang="x-default" href="https://oryxstudio.de/{f}">'
-    h = h.replace('</title>\n', '</title>\n' + alt + '\n', 1); open(p + '.html', 'w').write(h)
+pages.write({l: {**{k: v[l] for k, v in T.items()}, **PX[l]} for l in LANGS}, D)
 print(len(T), 'Texte,', n, 'Preistexte,', len(LANGS), 'Sprachen')

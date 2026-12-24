@@ -176,62 +176,6 @@
    "it": "Cronologia della chat",
    "tr": "Sohbet geçmişi"
   },
-  "t_home": {
-   "en": "ORYX Studio: branding, websites, apps, AI agents and photography across Europe",
-   "de": "ORYX Studio: Marken, Websites, Apps, KI-Agenten und Fotografie in ganz Europa",
-   "fr": "ORYX Studio : marques, sites web, applications, agents IA et photo dans toute l’Europe",
-   "es": "ORYX Studio: marcas, webs, apps, agentes de IA y fotografía en toda Europa",
-   "it": "ORYX Studio: marchi, siti web, app, agenti IA e fotografia in tutta Europa",
-   "tr": "ORYX Studio: tüm Avrupa için marka, web sitesi, uygulama, yapay zekâ asistanı ve fotoğraf"
-  },
-  "t_services": {
-   "en": "Services by ORYX Studio",
-   "de": "Leistungen von ORYX Studio",
-   "fr": "Les services d’ORYX Studio",
-   "es": "Servicios de ORYX Studio",
-   "it": "I servizi di ORYX Studio",
-   "tr": "ORYX Studio hizmetleri"
-  },
-  "t_prices": {
-   "en": "Prices at ORYX Studio",
-   "de": "Preise von ORYX Studio",
-   "fr": "Les tarifs d’ORYX Studio",
-   "es": "Precios de ORYX Studio",
-   "it": "I prezzi di ORYX Studio",
-   "tr": "ORYX Studio fiyatları"
-  },
-  "t_free": {
-   "en": "Free shoot for shops in Rostock · ORYX Studio",
-   "de": "Gratis-Dreh für Geschäfte in Rostock · ORYX Studio",
-   "fr": "Tournage gratuit pour les commerces de Rostock · ORYX Studio",
-   "es": "Grabación gratis para negocios de Rostock · ORYX Studio",
-   "it": "Riprese gratuite per i negozi di Rostock · ORYX Studio",
-   "tr": "Rostock’taki işletmelere ücretsiz çekim · ORYX Studio"
-  },
-  "t_tools": {
-   "en": "Free tools by ORYX Studio",
-   "de": "Gratis-Werkzeuge von ORYX Studio",
-   "fr": "Outils gratuits d’ORYX Studio",
-   "es": "Herramientas gratis de ORYX Studio",
-   "it": "Strumenti gratuiti di ORYX Studio",
-   "tr": "ORYX Studio’dan ücretsiz araçlar"
-  },
-  "t_imprint": {
-   "en": "Legal notice · ORYX Studio",
-   "de": "Impressum · ORYX Studio",
-   "fr": "Mentions légales · ORYX Studio",
-   "es": "Aviso legal · ORYX Studio",
-   "it": "Note legali · ORYX Studio",
-   "tr": "Künye · ORYX Studio"
-  },
-  "t_privacy": {
-   "en": "Privacy · ORYX Studio",
-   "de": "Datenschutz · ORYX Studio",
-   "fr": "Confidentialité · ORYX Studio",
-   "es": "Privacidad · ORYX Studio",
-   "it": "Privacy · ORYX Studio",
-   "tr": "Gizlilik · ORYX Studio"
-  },
   "h1": {
    "en": "We build brands, from the logo to the AI agent.",
    "de": "Wir bauen Marken, vom Logo bis zum KI-Agenten.",

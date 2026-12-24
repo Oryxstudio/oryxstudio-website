@@ -53,7 +53,7 @@ const drawAsk=()=>{const q=$('q-kind').value||'portrait';$('q-kind').innerHTML=O
 $('filter').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){fk=b.dataset.k;drawFilter();drawWall();$('filter').querySelector('[aria-pressed=true]').focus()}});
 $('filter').addEventListener('change',e=>{if(e.target.id==='f-land'){fc=e.target.value;drawWall()}});
 $('wall').addEventListener('click',e=>{if(e.target.closest('[data-reset]')){fk=fc='';drawFilter();drawWall();return}const b=e.target.closest('[data-open]');if(b)openOffer(b.dataset.open)});
-const file=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw 0;return (await r.json()).offers||[]};
+const file=async f=>{const r=await fetch(ORYX.base+f,{cache:'no-cache'});if(!r.ok)throw 0;return (await r.json()).offers||[]};
 async function load(){try{const all=LIVE?await db('/rest/v1/jobs?select=id,title,kind,city,country,date,budget,text,level,status,posted&scope=eq.public').catch(()=>file('offers.json')):await file('shootings-demo.json');
   offers=all.filter(o=>o&&/^S-[A-Z0-9]{4,10}$/.test(o.id)&&(o.status==='vergeben'||(o.status==='offen'&&!(/^\d{4}-/.test(o.date)&&o.date<today())))).sort((a,b)=>(a.status==='vergeben')-(b.status==='vergeben')||String(b.posted).localeCompare(String(a.posted)));state='ok'}
  catch(e){state='err'}
