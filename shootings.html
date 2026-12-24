@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shootings: Fotoaufträge finden und vergeben | ORYX Studio</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Beschreiben Sie, was fotografiert werden soll. Fotografinnen und Fotografen bewerben sich darauf. Aufgeben kostet nichts.">
+<meta name="description" content="Offene Fotoaufträge ansehen und sich bewerben, oder selbst einen Auftrag aufgeben. Aufgeben kostet nichts.">
 <meta name="theme-color" content="#354024">
 <link rel="canonical" href="https://oryxstudio.de/shootings.html">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
@@ -20,17 +20,17 @@
 <main id="main" tabindex="-1">
 <section class="hero short sh-hero" id="top"><div class="stage"><canvas id="cloth" aria-hidden="true"></canvas>
 <div class="wrap in">
-<p class="sh-note" id="note" data-t="note" hidden>Vorschau mit Beispielaufträgen. Die Formulare senden hier nichts ab.</p>
+<p class="sh-note" id="note" data-t="note" hidden>Vorschau. Die Formulare senden hier nichts ab.</p>
 <h1 data-t="h1">Welches Bild fehlt Ihnen?</h1>
 <p class="lead" data-t="sub">Beschreiben Sie, was fotografiert werden soll. Fotografinnen und Fotografen bewerben sich darauf, und ORYX bringt Sie zusammen.</p>
-<form class="sh-ask" id="ask">
+<form class="sh-ask" id="ask" action="shooting-anfragen.html">
 <label for="q-kind" data-t="q1">Ich suche</label>
-<select id="q-kind"></select>
+<select id="q-kind" name="motiv"></select>
 <label for="q-city" data-t="q2">in</label>
-<input id="q-city" placeholder="Rostock" maxlength="40" autocomplete="address-level2">
+<input id="q-city" name="stadt" placeholder="Rostock" maxlength="40" autocomplete="address-level2">
 <button class="btn" data-t="qgo">Auftrag beschreiben</button>
 </form>
-<p><a class="link" href="#profil" data-t="qalt">Ich fotografiere und suche Aufträge</a></p>
+<p><a class="link" href="fotografen.html" data-t="qalt">Ich fotografiere und suche Aufträge</a></p>
 </div></div></section>
 
 <section class="sh-board on-light sand" id="auftraege">
@@ -45,91 +45,10 @@
 <div class="wrap">
 <div><h2 data-t="w1">Sie brauchen Fotos</h2>
 <ol><li data-t="w1a">Sie beschreiben Motiv, Ort und Budget. Das kostet nichts.</li><li data-t="w1b">ORYX liest jeden Auftrag, bevor er hier erscheint. Ihr Name und Ihre Kontaktdaten stehen nie auf der Seite.</li><li data-t="w1c">Wir schicken Ihnen passende Bewerbungen. Sie entscheiden, wer fotografiert.</li></ol>
-<a class="btn" href="#aufgeben" data-t="w1d">Auftrag aufgeben</a></div>
+<a class="btn" href="shooting-anfragen.html" data-t="w1d">Auftrag aufgeben</a></div>
 <div><h2 data-t="w2">Sie fotografieren</h2>
-<ol><li data-t="w2a">Sie legen einmal Ihr Profil an. ORYX prüft es nach den Kriterien unten.</li><li data-t="w2x">Sie bewerben sich mit Ihrem Preis auf Aufträge, die zu Ihnen passen.</li><li data-t="w2b">Werden Sie ausgewählt, bekommen Sie den Kontakt und machen den Termin direkt aus.</li><li data-t="w2c">Nach dem Shooting gehen 15 % Ihres Honorars an ORYX. Bei freien Shootings ohne Honorar zahlen Sie nichts.</li></ol>
-<a class="btn" href="#profil" data-t="w2d">Profil anlegen</a></div>
-</div>
-</section>
-
-<section class="sh-post" id="aufgeben">
-<div class="wrap">
-<div>
-<h2 data-t="ph" id="ph" tabindex="-1">Beschreiben Sie Ihren Auftrag</h2>
-<form class="sh-form" id="post" novalidate>
-<fieldset><legend data-t="fKind">Was soll fotografiert werden?</legend><div class="sh-pick" id="p-kinds"></div></fieldset>
-<fieldset><legend data-t="fWho">Für wen ist der Auftrag?</legend><div class="sh-pick">
-<label><input type="radio" name="who" value="privat" id="w-p" checked><span data-t="wP">Privat</span></label>
-<label><input type="radio" name="who" value="firma" id="w-f"><span data-t="wF">Firma</span></label></div>
-<label class="sh-f" id="firm" style="margin-top:14px" hidden><span data-t="fFirm">Name der Firma, erscheint nicht auf der Seite</span><input id="p-firm" name="firm" maxlength="80" autocomplete="organization"><span class="sh-e" id="e-firm" role="alert"></span></label></fieldset>
-<label class="sh-f"><span data-t="fTitle">Titel des Auftrags</span><input id="p-title" name="title" maxlength="60" data-tp="phTitle" placeholder="Porträts am Strand"><span class="sh-e" id="e-title" role="alert"></span></label>
-<label class="sh-f"><span data-t="fText">Beschreibung</span><textarea id="p-text" name="text" maxlength="600" data-tp="phText" placeholder="Wie viele Bilder, welche Stimmung, wofür brauchen Sie die Bilder?"></textarea><span class="sh-e" id="e-text" role="alert"></span></label>
-<div class="sh-row">
-<label class="sh-f"><span data-t="fCity">Stadt</span><input id="p-city" name="city" maxlength="40" autocomplete="address-level2" placeholder="Rostock"><span class="sh-e" id="e-city" role="alert"></span></label>
-<label class="sh-f"><span data-t="fDate">Datum, leer lassen wenn flexibel</span><input id="p-date" name="date" type="date"><span class="sh-e" id="e-date" role="alert"></span></label>
-</div>
-<fieldset><legend data-t="fBud">Budget</legend><div class="sh-pick">
-<label><input type="radio" name="bud" value="pay" id="b-pay" checked><span data-t="bPay">Ich zahle</span></label>
-<label><input type="radio" name="bud" value="open" id="b-open"><span data-t="bOpen">Bitte Angebote schicken</span></label>
-<label><input type="radio" name="bud" value="tfp" id="b-tfp"><span data-t="bTfp">Freies Shooting (TFP)</span></label></div>
-<label class="sh-f" id="eur" style="margin-top:14px;max-width:240px"><span data-t="fEur">Betrag in Euro</span><input id="p-eur" name="eur" inputmode="numeric" maxlength="6" placeholder="150"><span class="sh-e" id="e-eur" role="alert"></span></label>
-<p class="sh-hint" id="tfp-h" data-t="hTfp" hidden>Kein Honorar: Beide Seiten bringen Zeit mit und dürfen die fertigen Bilder nutzen.</p></fieldset>
-<fieldset><legend data-t="fLev">Wer darf sich bewerben?</legend><div class="sh-pick">
-<label><input type="radio" name="level" value="alle" id="l-a" checked><span data-t="lA">Talente und Profis</span></label>
-<label><input type="radio" name="level" value="profi" id="l-p"><span data-t="lP">Nur Profis</span></label></div></fieldset>
-<div class="sh-row">
-<label class="sh-f"><span data-t="fName">Ihr Name</span><input id="p-name" name="name" maxlength="80" autocomplete="name"><span class="sh-e" id="e-name" role="alert"></span></label>
-<label class="sh-f"><span data-t="fMail">E-Mail</span><input id="p-mail" name="email" type="email" maxlength="120" autocomplete="email"><span class="sh-e" id="e-mail" role="alert"></span></label>
-</div>
-<label class="sh-f"><span data-t="fTel">Telefon oder WhatsApp, optional</span><input id="p-tel" name="phone" type="tel" maxlength="40" autocomplete="tel"></label>
-<label class="sh-check"><input type="checkbox" id="p-ok" name="ok"><span><span data-t="pOk">Ich bin mindestens 18 Jahre alt. ORYX darf den Auftrag ohne meine Kontaktdaten veröffentlichen und meinen Kontakt an die Person weitergeben, die ich auswähle.</span> <a href="datenschutz.html" data-t="ds">Datenschutz</a></span><span class="sh-e" id="e-ok" role="alert"></span></label>
-<label class="sh-hp" aria-hidden="true">x<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label>
-<p class="sh-fail" id="p-fail" role="alert" hidden></p>
-<div><button class="btn" id="p-send" data-t="pSend">Auftrag aufgeben</button></div>
-</form>
-<div class="sh-done" id="p-done" tabindex="-1" hidden></div>
-</div>
-<aside class="sh-prev" id="prev"><p data-t="prev">So erscheint Ihr Auftrag auf der Seite:</p><div class="sh-card" id="card"></div></aside>
-</div>
-</section>
-
-<section class="sh-prof" id="profil">
-<div class="wrap">
-<div>
-<h2 data-t="oh">Zeigen Sie, was Sie können</h2>
-<p class="sh-lead" data-t="op">Ob Sie gerade anfangen oder davon leben: Hier bekommen Sie Aufträge, die zu Ihrem Können passen. Deshalb prüft ORYX jedes Profil, bevor ein Auftrag vergeben wird.</p>
-<div class="sh-crit" id="crit"></div>
-</div>
-<div>
-<form class="sh-form" id="prof" novalidate>
-<fieldset><legend data-t="oLev">Wo stehen Sie?</legend><div class="sh-pick">
-<label><input type="radio" name="level" value="talent" id="o-t" checked><span data-t="oT">Talent</span></label>
-<label><input type="radio" name="level" value="profi" id="o-p"><span data-t="oP">Profi</span></label></div></fieldset>
-<div class="sh-row">
-<label class="sh-f"><span data-t="fName">Ihr Name</span><input id="o-name" maxlength="80" autocomplete="name"><span class="sh-e" id="o-name-e" role="alert"></span></label>
-<label class="sh-f"><span data-t="fMail">E-Mail</span><input id="o-mail" type="email" maxlength="120" autocomplete="email"><span class="sh-e" id="o-mail-e" role="alert"></span></label>
-</div>
-<div class="sh-row">
-<label class="sh-f"><span data-t="fCity">Stadt</span><input id="o-city" maxlength="40" autocomplete="address-level2"><span class="sh-e" id="o-city-e" role="alert"></span></label>
-<label class="sh-f"><span data-t="fTel">Telefon oder WhatsApp, optional</span><input id="o-tel" type="tel" maxlength="40" autocomplete="tel"></label>
-</div>
-<fieldset><legend data-t="oKinds">Was fotografieren Sie?</legend><div class="sh-pick" id="o-kinds"></div><span class="sh-e" id="o-kinds-e" role="alert"></span></fieldset>
-<div class="sh-row">
-<label class="sh-f"><span data-t="oPort">Portfolio oder Instagram</span><input id="o-port" maxlength="200" dir="ltr" placeholder="instagram.com/…"><span class="sh-e" id="o-port-e" role="alert"></span></label>
-<label class="sh-f"><span data-t="oCam">Ihre Kamera</span><input id="o-cam" maxlength="80" dir="ltr" placeholder="Sony A7 IV"><span class="sh-e" id="o-cam-e" role="alert"></span></label>
-</div>
-<div class="sh-row">
-<label class="sh-f"><span data-t="oJobs">Fertige Aufträge bisher</span><select id="o-jobs"><option value="0" data-t="j0">Noch keine</option><option value="1-5" data-t="j1">1 bis 5</option><option value="6-20" data-t="j2">6 bis 20</option><option value="20+" data-t="j3">Mehr als 20</option></select><span class="sh-e" id="o-jobs-e" role="alert"></span></label>
-<label class="sh-f"><span data-t="oReg">Selbstständigkeit angemeldet?</span><select id="o-reg"><option value="nein" data-t="r0">Nein</option><option value="geplant" data-t="r1">Ist geplant</option><option value="ja" data-t="r2">Ja</option></select><span class="sh-e" id="o-reg-e" role="alert"></span></label>
-</div>
-<label class="sh-f"><span data-t="oText">Was sollten wir über Ihre Arbeit wissen? Optional</span><textarea id="o-text" maxlength="600"></textarea></label>
-<label class="sh-check"><input type="checkbox" id="o-ok"><span><span data-t="oOk">Ich bin mindestens 18 Jahre alt und zeige nur eigene Bilder. ORYX darf meine Angaben speichern und prüfen und sie bei einer Bewerbung an die auftraggebende Person weitergeben.</span> <a href="datenschutz.html" data-t="ds">Datenschutz</a></span><span class="sh-e" id="o-ok-e" role="alert"></span></label>
-<label class="sh-hp" aria-hidden="true">x<input type="text" id="o-honey" tabindex="-1" autocomplete="off"></label>
-<p class="sh-fail" id="o-fail" role="alert" hidden></p>
-<div><button class="btn" id="o-send" data-t="oSend">Profil prüfen lassen</button></div>
-</form>
-<div class="sh-done" id="o-done" tabindex="-1" hidden></div>
-</div>
+<ol><li data-t="w2a">Sie legen einmal Ihr Profil an. ORYX prüft es nach klaren Kriterien.</li><li data-t="w2x">Sie bewerben sich mit Ihrem Preis auf Aufträge, die zu Ihnen passen.</li><li data-t="w2b">Werden Sie ausgewählt, bekommen Sie den Kontakt und machen den Termin direkt aus.</li><li data-t="w2c">Nach dem Shooting gehen 15 % Ihres Honorars an ORYX. Bei freien Shootings ohne Honorar zahlen Sie nichts.</li></ol>
+<a class="btn" href="fotografen.html" data-t="w2d">Profil anlegen</a></div>
 </div>
 </section>
 
@@ -139,10 +58,10 @@
 </main>
 
 <div data-site="footer"></div>
-
 <dialog id="offer" data-lenis-prevent aria-labelledby="s-title"></dialog>
 <script src="vendor/lenis.min.js"></script>
 <script src="assets/cloth.js"></script>
+<script src="request.js"></script>
 <script src="shootings.js"></script>
 </body>
 </html>
