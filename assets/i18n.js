@@ -1,6 +1,7 @@
 /* Englische Texte. Deutsch steht direkt im HTML, hier nur Texte, die im HTML fehlen. */
 ORYX.add({
  "en": {
+  "tlE": "Rather have it done for you?",
   "wyH": "What do you need?",
   "wyP": "Pick what fits best. It takes you straight there.",
   "wy1": "My business should look better",
@@ -275,7 +276,7 @@ ORYX.add({
   "seeServices": "See services",
   "gr1": "Design",
   "gr1p": "We give your business a face: a logo, clear colours and everything people hold in print.",
-  "gr2": "Program",
+  "gr2": "Develop",
   "gr2p": "We build what your customers use: the website, the app and the AI agent that answers on WhatsApp.",
   "gr3": "Photograph and film",
   "gr3p": "We come to you with the camera and deliver finished pictures and clips.",
