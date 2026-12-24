@@ -1,7 +1,7 @@
 /* Closed area for photographers accepted by ORYX: invitation, login, contract, jobs.
    What someone may see is decided by the database (db/schema.sql), not by this file. */
 {
-const {LIVE,db,esc,mailOk,ref,deliver,check,send,whole,cloth,top}=ORYX.req,{FEE,KIND,kindOf,frame,facts,money,day,today,t}=ORYX.shoot;
+const {LIVE,db,esc,mailOk,ref,deliver,check,send,whole,cloth,top,loc}=ORYX.req,{FEE,KIND,kindOf,frame,facts,money,day,today,t}=ORYX.shoot;
 const $=i=>document.getElementById(i),area=$('area'),sheet=$('z-job');
 ORYX.add({de:{
 hLogin:'Anmelden',pLogin:'Hier arbeiten die Fotografinnen und Fotografen, die ORYX aufgenommen hat.',zMail:'E-Mail',zPass:'Passwort',zShow:'Zeigen',zHide:'Verbergen',goLogin:'Anmelden',
@@ -77,7 +77,7 @@ const V={
  none(){head('hNone',`${esc(t('pNone'))} ${INBOX}`);area.innerHTML=`<section class="sh-prof"><div class="wrap sh-one"><div>${outBtn()}</div></div></section>`},
  wait(){head('hWait',esc(t('pWait')),{n:first(data.me.name)});area.innerHTML=`<section class="sh-prof"><div class="wrap sh-one"><div>${outBtn()}</div></div></section>`},
  sign(){head('hSign',esc(t('pSign')));area.innerHTML=signForm(newest())},
- home(){const s=signed(),d=new Intl.DateTimeFormat(ORYX.lang==='en'?'en-GB':'de-DE',{dateStyle:'long'}).format(new Date(data.me.signed_at));head('hHome',esc(t('pHome')),{n:first(data.me.name)});
+ home(){const s=signed(),d=new Intl.DateTimeFormat(loc(),{dateStyle:'long'}).format(new Date(data.me.signed_at));head('hHome',esc(t('pHome')),{n:first(data.me.name)});
   const jobs=open(),done=new Set(data.apps.map(a=>a.job)),name=a=>{const j=data.jobs.find(x=>x.id===a.job);return j?j.title:a.job};
   area.innerHTML=`<section class="sh-board"><div class="wrap"><div class="sh-bh"><h2>${esc(t('jobsH'))}</h2>${outBtn()}</div>
   ${jobs.length?`<ul class="sh-wall">${jobs.map(o=>`<li class="sh-print" style="--r:${KIND[kindOf(o.kind)][0]}"><button type="button" data-job="${esc(o.id)}">${frame(o.kind)}<span><h3>${esc(o.title)}</h3>${facts(o)}${o.scope==='members'||done.has(o.id)?`<span class="sh-tag">${[o.scope==='members'?t('priv'):'',done.has(o.id)?t('done'):''].filter(Boolean).map(x=>`<b>${esc(x)}</b>`).join('')}</span>`:''}</span></button></li>`).join('')}</ul>`:`<p class="sh-nil">${esc(t('jobs0'))}</p>`}</div></section>
@@ -123,7 +123,7 @@ function job(){const o=cur,tfp=o.budget===0,a=data.apps.find(x=>x.job===o.id),ol
  ${a?`<div class="sh-done" id="z-done" tabindex="-1"><p>${esc(t(sent?'okApply':'st_'+a.status))}</p></div>`:`<form class="sh-form" id="z-apply" novalidate>${tfp?'':field('z-price','aPrice','inputmode="numeric" maxlength="6"',o.budget>0?o.budget:'')+'<p class="sh-hint" id="z-fee" aria-live="polite"></p>'}
  <label class="sh-f"><span>${esc(t('aMsg'))}</span><textarea id="z-msg" maxlength="600"></textarea></label><p class="sh-fail" role="alert" hidden></p><div><button class="btn">${esc(t('goApply'))}</button></div></form>`}</div>`;
  $('z-close').onclick=()=>sheet.close();if(a)return;['z-price','z-msg'].forEach((i,k)=>{if($(i)&&old[k]!=null)$(i).value=old[k]});
- const fee=()=>{const p=$('z-price');if(!p)return;const n=whole(p)?+p.value:0,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(ORYX.lang==='en'?'en-GB':'de-DE',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('z-fee').textContent=n?t('aPriceH').replace('{f}',q(c)).replace('{n}',q(n-c)):''};
+ const fee=()=>{const p=$('z-price');if(!p)return;const n=whole(p)?+p.value:0,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(loc(),{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('z-fee').textContent=n?t('aPriceH').replace('{f}',q(c)).replace('{n}',q(n-c)):''};
  fee();$('z-apply').addEventListener('input',fee)}
 sheet.addEventListener('close',()=>{cur=null;sheet.innerHTML='';if(ORYX.lenis)ORYX.lenis.start()});
 document.addEventListener('oryx:lang',()=>{draw();if(cur)job()});
