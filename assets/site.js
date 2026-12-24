@@ -25,7 +25,8 @@ add({
     a_menu:'القائمة', a_lang:'اللغة', a_nav:'التنقل الرئيسي', a_home:'ORYX، الصفحة الرئيسية'}
 });
 
-const base = new URL('..', document.currentScript.src).href, page = location.pathname.split('/').pop() || 'index.html', home = page === 'index.html' ? '' : 'index.html';
+const base = new URL('..', document.currentScript.src).href, page = location.pathname.split('/').pop() || 'index.html';
+const build = () => { const home = document.getElementById('leistungen') ? '' : 'index.html';
 const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
 const LINKS = [[home + '#leistungen', 'navServices', 'Leistungen'], ['projekte.html', 'navWork', 'Projekte'], ['shootings.html', 'navShoots', 'Shootings'], [home + '#pakete', 'navPrices', 'Pakete']];
 const langs = `<div class="langs" role="group" aria-label="Sprache" data-ta="lang">${['de', 'en', 'ar'].map(l => `<button type="button" data-lang="${l}" lang="${l}" aria-label="${{de: 'Deutsch', en: 'English', ar: 'العربية'}[l]}">${{de: 'DE', en: 'EN', ar: 'ع'}[l]}</button>`).join('')}</div>`;
@@ -41,6 +42,7 @@ const footer = `<footer class="foot"><div class="wrap"><div class="cols">
 <div><h2 data-t="footContact">Kontakt</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="${home}#anfrage" data-t="navCta">Projekt starten</a></li></ul></div>
 <div><h2 data-t="footLegal">Rechtliches</h2><ul><li>${item('impressum.html', 'imprint', 'Impressum')}</li><li>${item('datenschutz.html', 'privacy', 'Datenschutz')}</li></ul></div>
 </div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span><span data-t="footWord">المها ist Arabisch für Oryx.</span></div></div></footer>`;
+return {header, footer}; };
 
 function paint(first) {
   $$('[data-t]').forEach(e => { const v = t(e.dataset.t); if (e.innerHTML !== v) e.innerHTML = v; });
@@ -56,7 +58,7 @@ let lenis = null; const frame = [];
 const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };
 
 addEventListener('DOMContentLoaded', () => {
-  const h = $('[data-site=header]'), f = $('[data-site=footer]'); if (h) h.innerHTML = header; if (f) f.innerHTML = footer;
+  const h = $('[data-site=header]'), f = $('[data-site=footer]'), {header, footer} = build(); if (h) h.innerHTML = header; if (f) f.innerHTML = footer;
   $$('[data-t]').forEach(e => { if (!(e.dataset.t in T.de)) T.de[e.dataset.t] = e.innerHTML; });
   $$('[data-tp]').forEach(e => T.de[e.dataset.tp] = e.placeholder);
   $$('[data-ta]').forEach(e => T.de['a_' + e.dataset.ta] = e.getAttribute('aria-label'));
