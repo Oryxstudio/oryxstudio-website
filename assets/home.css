@@ -2,7 +2,7 @@
 .hero{height:100svh;min-height:620px;position:relative;z-index:2;background:var(--night)}
 .hero .stage{position:absolute;inset:0 0 -9svh;color:var(--sand)}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%}
-.hero .stage.no-gl{background:url(ink/maha.svg) 88% 40%/auto 70% no-repeat,var(--green);bottom:0}
+.hero .stage.no-gl{background:url(ornament/maha-flat.webp) 97% 30%/min(38%,60svh) auto no-repeat,var(--green);bottom:0}
 .hero .in{position:absolute;inset:0 0 9svh;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:22px;padding-bottom:clamp(28px,6svh,76px);text-shadow:0 1px 18px rgb(20 26 14/.55)}
 .hero h1{max-width:9.6em}
 .hero .lead{max-width:37ch;font-weight:400}

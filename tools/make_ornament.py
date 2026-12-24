@@ -1,6 +1,6 @@
 """Baut die Ornament-Texturen für assets/ink.js und assets/cloth.js.
 Jedes Ornament ist ein Flechtwerk aus geschlossenen Linien (Sternvielecke und Bögen),
-die abwechselnd über- und untereinander laufen. Ausgabe wie bei make_ink.py:
+die abwechselnd über- und untereinander laufen. Ausgabe ist ein Graustufenbild:
 oben der Abstand zur Kante, unten der Zeitpunkt, zu dem die Linie die Stelle erreicht.
 Aufruf: python3 tools/make_ornament.py
 """

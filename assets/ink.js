@@ -1,9 +1,9 @@
-/* Schreibt ein arabisches Wort wie mit der Rohrfeder in Gold.
-   Texturen kommen aus tools/make_ink.py: oben Kantenabstand, unten Schreibzeit.
+/* Zeichnet ein arabisches Ornament aus goldenem Flechtwerk, Linie für Linie.
+   Texturen kommen aus tools/make_ornament.py: oben Kantenabstand, unten Schreibzeit.
    Benutzung: const ink = new Ink(canvas, {word:'maha'}); ink.progress = 0..1 */
 (() => {
-const SIZE = {maha:[1100,1144],huwiya:[1100,820],mawqi:[1100,952],tatbiq:[1100,680],taswir:[1100,538],mashhad:[1100,736],taswiq:[1100,578],ilan:[1100,540],tibaa:[1100,726],amal:[1100,736],dhaka:[1100,710]};
-const BASE = new URL('ink/', document.currentScript.src).href;
+const SIZE = [1100, 1100];
+const BASE = new URL('ornament/', document.currentScript.src).href;
 const VS = 'attribute vec2 p;varying vec2 v;void main(){v=p*.5+.5;gl_Position=vec4(p,0.,1.);}';
 const FS = `precision highp float;
 varying vec2 v;uniform sampler2D tex;uniform vec2 res,off,tsize;uniform vec4 box;uniform float prog,fade,ghost,time,tone;uniform vec2 light;
@@ -64,7 +64,7 @@ class Ink {
     addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { const r = canvas.getBoundingClientRect(); this.lit = [(e.clientX - r.left) / r.width, (e.clientY - r.top) / r.height]; } }, {passive: true});
     this.size(); if (this.word) this.set(this.word);
   }
-  fallback() { const c = this.canvas, i = this.img = new Image(); i.alt = ''; i.className = 'ink-fallback'; if (this.word) i.src = BASE + this.word + '.svg'; c.replaceWith(i); this.canvas = i; }
+  fallback() { const c = this.canvas, i = this.img = new Image(); i.alt = ''; i.className = 'ink-fallback'; if (this.word) i.src = BASE + this.word + '-flat.webp'; c.replaceWith(i); this.canvas = i; }
   init() {
     const gl = this.gl, sh = (t, s) => { const x = gl.createShader(t); gl.shaderSource(x, s); gl.compileShader(x); if (!gl.getShaderParameter(x, gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(x)); return x; };
     const p = gl.createProgram(); gl.attachShader(p, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(p, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(p); gl.useProgram(p);
@@ -73,7 +73,7 @@ class Ink {
     const a = gl.getAttribLocation(p, 'p'); gl.enableVertexAttribArray(a); gl.vertexAttribPointer(a, 2, gl.FLOAT, false, 0, 0);
   }
   async set(k) {
-    if (!k) return; this.word = k; if (!this.gl) { if (!this.img.src.endsWith(k + '.svg')) this.img.src = BASE + k + '.svg'; return; }
+    if (!k) return; this.word = k; if (!this.gl) { if (!this.img.src.endsWith(k + '-flat.webp')) this.img.src = BASE + k + '-flat.webp'; return; }
     if (this.tex[k]) { this.kick(); return; }
     const im = await load(k), gl = this.gl; if (this.tex[k] || this.dead) return;
     const t = this.tex[k] = gl.createTexture(); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGB, gl.RGB, gl.UNSIGNED_BYTE, im);
@@ -86,7 +86,7 @@ class Ink {
   draw(ms) {
     const gl = this.gl, c = this.canvas; if (!gl || this.dead) return; const t = this.tex[this.word];
     gl.viewport(0, 0, c.width, c.height); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); if (!t) return;
-    const [tw, th] = SIZE[this.word], p = this.pad * Math.min(c.width, c.height), s = Math.min((c.width - 2 * p) / tw, (c.height - 2 * p) / th), w = tw * s, h = th * s;
+    const [tw, th] = SIZE, p = this.pad * Math.min(c.width, c.height), s = Math.min((c.width - 2 * p) / tw, (c.height - 2 * p) / th), w = tw * s, h = th * s;
     const dt = Math.min(.05, (ms - (this.last || ms)) / 1000); this.last = ms;
     const drift = [.62 + .28 * Math.sin(ms / 5200), .22 + .16 * Math.cos(ms / 6700)], aim = this.reduce ? [.7, .15] : this.lit || drift, q = this.reduce || !this.seen ? 1 : 1 - Math.exp(-dt * 4);
     this.seen = 1; this.L[0] += (aim[0] - this.L[0]) * q; this.L[1] += (aim[1] - this.L[1]) * q;

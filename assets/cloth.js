@@ -1,8 +1,8 @@
-/* Bewegtes Seidentuch mit goldenem Wort. Zeichnet eine ganze Fläche.
+/* Bewegtes Seidentuch mit goldenem Ornament. word ist der Name der Datei in assets/ornament/. Zeichnet eine ganze Fläche.
    new Cloth(canvas,{word:'maha',place:()=>[mitteX,mitteY,breite,hoehe]}) alles 0..1 der Fläche */
 (() => {
-const BASE = new URL('ink/', document.currentScript.src).href;
-const SIZE = {maha:[1100,1144],huwiya:[1100,820],mawqi:[1100,952],tatbiq:[1100,680],taswir:[1100,538],mashhad:[1100,736],taswiq:[1100,578],ilan:[1100,540],tibaa:[1100,726],amal:[1100,736],dhaka:[1100,710]};
+const BASE = new URL('ornament/', document.currentScript.src).href;
+const SIZE = [1100, 1100];
 const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
 const FS = `precision highp float;
 uniform sampler2D tex;uniform vec2 res,tsize;uniform vec4 box;uniform float t,prog,sink,hem,gust;uniform vec2 ptr;uniform float ready;
@@ -60,7 +60,7 @@ void main(){
 }`;
 class Cloth {
   constructor(canvas, o) {
-    this.t = 14; Object.assign(this, {canvas, progress: 0, sink: 0, hem: 1.2, word: 'maha', place: () => [.7, .46, .5, .8], wind: 1}, o); this.size = SIZE[this.word];
+    this.t = 14; Object.assign(this, {canvas, progress: 0, sink: 0, hem: 1.2, word: 'maha', place: () => [.7, .46, .5, .8], wind: 1}, o); this.size = SIZE;
     this.reduce = matchMedia('(prefers-reduced-motion: reduce)').matches; this.p = [.5, .4]; this.aim = [.5, .4]; this.g = 0; this.q = 1.5; this.slow = 0;
     const gl = this.gl = canvas.getContext('webgl', {alpha: true, premultipliedAlpha: true, antialias: false, powerPreference: 'high-performance'});
     try { if (!gl) throw 0; this.init(); } catch (e) { this.gl = null; canvas.hidden = true; canvas.parentElement.classList.add('no-gl'); return; }
