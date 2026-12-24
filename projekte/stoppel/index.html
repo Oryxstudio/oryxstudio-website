@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8">
+<title>Stoppel Barbershop</title>
+<meta name="claude:search" content="Showcase website by ORYX Studio for a fictional barbershop. The first screen is covered in thousands of moving hairs that the visitor shaves off with a finger or mouse, with a choice of clipper guard; a second scene shows a head from behind whose fade height follows a slider. Loud yellow and black, prices, booking picker, playful hair simulation.">
+<meta name="description" content="Fiktiver Barbershop, Website-Konzept von ORYX Studio.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Anybody;src:url(anybody.woff2);font-weight:100 900;font-stretch:50% 150%;font-display:swap}
+:root{color-scheme:light;--y:#ffd900;--k:#15110b;--l:#cbb8ff;--w:#fffdf3;--out:cubic-bezier(.16,1,.3,1);--g:max(20px,4vw)}
+*{box-sizing:border-box;min-width:0;margin:0}
+body{background:var(--y);color:var(--k);font:500 17px/1.5 Anybody,system-ui,sans-serif;font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,.x{font-weight:900;font-stretch:150%;line-height:.9;letter-spacing:-.035em}
+a{color:inherit}:focus-visible{outline:3px solid var(--k);outline-offset:3px}
+header{position:absolute;z-index:6;inset:0 0 auto;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g);pointer-events:none}
+header a{pointer-events:auto;text-decoration:none;font-weight:800;background:var(--y);padding:12px 16px;border-radius:99px;transition:background .3s}header a:hover{background:#fff}
+#hero{height:230svh;position:relative}
+#pin{position:sticky;top:0;height:100svh;overflow:clip}
+#under{position:absolute;inset:0 0 200px;display:grid;place-content:center;text-align:center}
+#under h1{font-size:15.4vw}#under p{font-size:clamp(17px,1.8vw,26px);font-weight:700;margin-top:18px}
+#hair{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:none}
+#clip{position:absolute;left:0;top:0;width:92px;pointer-events:none;z-index:3;opacity:0;transition:opacity .3s;will-change:transform}
+#bar{position:absolute;z-index:4;inset:auto 0 0;padding:0 var(--g) max(22px,env(safe-area-inset-bottom));display:flex;justify-content:space-between;align-items:end;gap:24px;pointer-events:none}
+#bar>*{pointer-events:auto}#bar p{font-weight:700;font-size:clamp(17px,1.5vw,22px);line-height:1.35;max-width:19em}
+fieldset{border:0;padding:0}legend{font-weight:700;padding:0 0 8px}
+.seg{display:flex;flex-wrap:wrap;gap:6px}
+.seg label{position:relative;cursor:pointer}.seg input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.seg span{display:grid;place-content:center;min-width:58px;min-height:50px;padding:0 15px;border:2.5px solid var(--k);border-radius:14px;font-weight:800;transition:background .25s,color .25s,scale .5s var(--out)}
+.seg input:checked+span{background:var(--k);color:var(--c,var(--y))}.seg input:active+span{scale:.94}.seg input:focus-visible+span{outline:3px solid var(--k);outline-offset:3px}
+button{font:800 17px/1 Anybody,sans-serif;background:var(--k);color:var(--y);border:0;border-radius:14px;padding:0 22px;min-height:54px;cursor:pointer;transition:scale .5s var(--out)}button:active{scale:.96;transition-duration:.08s}
+#fade{background:var(--l);position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);align-items:center;min-height:100svh;padding:0 var(--g);overflow:clip}
+#fade h2{font-size:clamp(44px,5.9vw,108px)!important}#fade h2,#preise h2,#buchen h2{font-size:clamp(44px,7vw,124px)}
+#fade p{max-width:27em;margin:24px 0 32px;font-size:clamp(17px,1.35vw,20px)}
+#head{width:calc(100% + var(--g));height:min(100svh,1000px);display:block;touch-action:pan-y}
+input[type=range]{appearance:none;width:min(100%,430px);height:54px;background:none;margin:0;cursor:grab;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:10px;border-radius:9px;background:var(--k)}input[type=range]::-moz-range-track{height:10px;border-radius:9px;background:var(--k)}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:46px;height:46px;border-radius:14px;background:var(--y);border:4px solid var(--k);margin-top:-18px}input[type=range]::-moz-range-thumb{width:38px;height:38px;border-radius:14px;background:var(--y);border:4px solid var(--k)}
+#fname{display:block;font-size:clamp(28px,3vw,48px);margin-bottom:6px}
+.band{padding:clamp(76px,9vw,150px) var(--g)}
+#preise{background:var(--k);color:var(--y)}
+#preise ul{list-style:none;padding:0;margin-top:clamp(32px,5vw,70px)}
+#preise li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:baseline;padding:20px 0;border-top:2px solid #ffd90055}
+#preise b{font-size:clamp(25px,4.4vw,72px);font-weight:900;transition:font-stretch .7s var(--out),letter-spacing .7s var(--out);font-stretch:80%;letter-spacing:-.02em;line-height:1}
+#preise li:hover b,#preise li.on b{font-stretch:150%;letter-spacing:-.035em}#preise small{grid-column:1/-1;font-size:16px;color:var(--w)}
+#preise>p{margin-top:24px;font-size:14px}
+#buchen{background:var(--w);--c:var(--y)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:34px clamp(32px,6vw,100px);margin-top:clamp(32px,4vw,60px)}form .wide{grid-column:1/-1}
+form button{min-height:66px;font-size:20px;padding:0 30px}#ok{font-weight:700;margin-top:16px;min-height:1.5em}
+footer{background:var(--y);padding:34px var(--g) 40px;display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;font-size:15px}
+@media(max-width:760px){
+ #under{inset:0 0 260px}#under h1{font-size:19vw}
+ #bar{flex-direction:column;align-items:stretch;gap:14px}#bar p{font-size:17px}.seg.g{flex-wrap:nowrap}.seg.g label{flex:1}.seg.g span{padding:0;min-width:0}
+ #fade{grid-template-columns:minmax(0,1fr);padding-top:76px}#head{height:112vw;width:100vw;margin-inline:calc(var(--g)*-1)}#fade h2{font-size:12.6vw!important}#fade p{margin:18px 0 22px}
+ #preise h2,#buchen h2{font-size:12.4vw}form{grid-template-columns:minmax(0,1fr)}#preise b{font-stretch:75%;font-size:29px}#preise li.on b,#preise li:hover b{font-stretch:112%}
+}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style></head><body>
+<header><a href="#fade">Der Fade</a><a href="#buchen">Termin buchen</a></header>
+<main>
+<section id="hero"><div id="pin"><div id="under"><h1>Steht dir</h1><p>Stoppel Barbershop, Rostock</p></div>
+<canvas id="hair" aria-label="Ein Feld aus Haaren mit dem Schriftzug Stoppel, das sich mit dem Finger abrasieren lässt" role="img"></canvas>
+<svg id="clip" viewBox="0 0 92 190" aria-hidden="true"><path d="M8 20h76v14H8z" fill="#f4efe2"/><path d="M8 20V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16zm9.500 0V4h5v16z" fill="#f4efe2" stroke="#15110b" stroke-width="1.500"/><path d="M6 32h80l-6 34H12z" fill="#e2dccb"/><path d="M12 64h68c2 34-4 60-6 126H18C16 124 10 98 12 64z" fill="#15110b"/><rect x="38" y="92" width="16" height="34" rx="8" fill="#ffd900"/><path d="M20 72c0 40 4 70 5 116" stroke="#4a4234" stroke-width="4" fill="none"/></svg>
+<div id="bar"><p id="hint">Wisch drüber. Einmal kurz, bitte.</p><fieldset><legend>Aufsatz</legend><div class="seg g" id="guards"></div></fieldset></div></div></section>
+<section id="fade"><div><h2>Wie hoch darf er sein?</h2><p>Beim Fade laufen die Haare von null bis lang ohne sichtbare Kante zusammen. Zieh den Regler und zeig uns, wo er anfangen soll.</p><label for="h"><output id="fname" class="x" for="h">Mid Fade</output>Höhe</label><input id="h" type="range" min="0" max="100" value="46"></div><canvas id="head" role="img" aria-label="Hinterkopf mit Fade, die Höhe folgt dem Regler"></canvas></section>
+<section id="preise" class="band"><h2>Preise. Punkt.</h2><ul id="pl"></ul><p>Beispielpreise für dieses Konzept.</p></section>
+<section id="buchen" class="band"><h2>Setz dich</h2><form id="f"><fieldset><legend>Was machen wir?</legend><div class="seg" id="q1"></div></fieldset><fieldset><legend>Welcher Tag?</legend><div class="seg" id="q2"></div></fieldset><fieldset class="wide"><legend>Wann?</legend><div class="seg" id="q3"></div></fieldset><div class="wide"><button id="go">Buchen</button><p id="ok" role="status"></p></div></form></section>
+</main>
+<footer><p>Stoppel ist ein erfundener Laden. Idee, Design und Code: <a href="https://oryxstudio.de">ORYX Studio</a>, Rostock.</p><p>Arbeitsprobe, Dezember 2026</p></footer>
+<script src="../lib/lenis.min.js"></script>
+<script type="module">
+import * as T from '../lib/three.module.min.js';
+const $=s=>document.querySelector(s),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),lerp=(a,b,t)=>a+(b-a)*t,ss=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x)};
+const radios=(id,name,list,on)=>$(id).innerHTML=list.map((l,i)=>`<label><input type="radio" name="${name}" value="${l}" id="${name}-${i}" ${i===on?'checked':''}><span>${l}</span></label>`).join('');
+radios('#guards','g',['0 mm','3 mm','6 mm','12 mm'],0);
+const menu=[['Haarschnitt','Waschen, schneiden, stylen, 40 Minuten','29 €'],['Skin Fade','Von der Haut bis oben, 50 Minuten','34 €'],['Bart','Form, Kontur, heißes Tuch, 25 Minuten','18 €'],['Haare und Bart','Beides in einem Sitz, 70 Minuten','44 €'],['Nassrasur','Messer, Schaum, Ruhe, 35 Minuten','26 €'],['Unter 12','Mit Geduld, 30 Minuten','19 €']];
+$('#pl').innerHTML=menu.map(([a,b,c])=>`<li><b>${a}</b><b>${c}</b><small>${b}</small></li>`).join('');
+radios('#q1','was',menu.map(m=>m[0]),1);
+{const d=new Date(),o=[];while(o.length<5){d.setDate(d.getDate()+1);if(d.getDay()&&!/^(2[4-6]|31)\.12\.|^1\.1\./.test(d.toLocaleDateString('de-DE')))o.push(d.toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'numeric'}))}radios('#q2','tag',o,0)}
+radios('#q3','zeit',['10:00','10:50','12:20','14:10','15:00','16:40','18:20'],4);
+const v=n=>document.querySelector(`[name=${n}]:checked`).value,sum=()=>$('#go').textContent=`${v('was')}, ${v('zeit')} Uhr buchen`;$('#f').addEventListener('change',()=>{sum();$('#ok').textContent=''});sum();
+$('#f').addEventListener('submit',e=>{e.preventDefault();$('#ok').textContent=`${v('was')} am ${v('tag')} um ${v('zeit')} Uhr. In der echten Website wäre der Stuhl jetzt reserviert.`});
+const lis=[...document.querySelectorAll('#pl li')];if(!matchMedia('(hover:hover)').matches)new IntersectionObserver((es)=>es.forEach(e=>e.target.classList.toggle('on',e.isIntersecting)),{rootMargin:'-44% 0px -44% 0px'}).observe(lis[0]),lis.slice(1).forEach(l=>new IntersectionObserver(es=>l.classList.toggle('on',es.at(-1).isIntersecting),{rootMargin:'-44% 0px -44% 0px'}).observe(l));
+const lenis=calm||!window.Lenis?null:new Lenis({anchors:true,lerp:.11});
+
+// ---------- Haarfeld: jede Strähne ist eine Instanz, ihre Länge steht in einer kleinen Textur
+const VS=`attribute vec4 aR;attribute vec4 aC;attribute vec2 aD;uniform vec2 uRes;uniform sampler2D uLen;uniform float uMax,uT,uW;uniform vec3 uP;varying vec3 vC,vD;varying vec2 vP;varying float vT,vS;
+float h(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+1.),f.x),f.y);}
+void main(){vec2 r=aR.xy*uRes;float L=texture2D(uLen,vec2(aR.x,aR.y)).r;float t=position.y,l=L*uMax*(.72+.56*aR.z);
+ float big=n(r*.0052+3.)-.5,lock=n(r*.021)-.5;
+ float a=atan(aD.y,aD.x)+big*1.5+lock*1.15+(aR.w-.5)*.42+sin(uT*1.1+r.x*.008+r.y*.006)*.05*L;
+ float curl=(big*1.6+(aR.z-.5)*.7)*t;
+ vec2 d=vec2(cos(a+curl),sin(a+curl)),p=r+d*l*t;
+ vec2 q=p-uP.xy;float k=exp(-dot(q,q)/(uP.z*uP.z*2.6))*uP.z*.55*t*min(1.,L*3.);p+=normalize(q+.001)*k;
+ float w=uW*(1.-t*t*.82)*(.7+.6*aR.w)*smoothstep(0.,.02,L);p+=vec2(-d.y,d.x)*position.x*w;
+ float sheen=smoothstep(.28,.0,abs(t-.42-lock*.5))*smoothstep(.1,.5,L);
+ vC=aC.rgb*(.34+.8*smoothstep(0.,.75,t)+(aR.z-.5)*.34)+(aC.rgb*.9+.10)*sheen*(.35+.65*aR.w)*aC.a;vD=vec3(sheen*(.35+.65*aR.w),.42+.74*smoothstep(0.,.7,t)+(aR.z-.5)*.34,0.);vP=(p+(aR.zw-.5)*vec2(9.,16.))/uRes;vT=t;vS=position.x;
+ gl_Position=vec4(p.x/uRes.x*2.-1.,1.-p.y/uRes.y*2.,0.,1.);}`;
+const FS=`varying vec3 vC,vD;varying vec2 vP;varying float vT,vS;uniform sampler2D uMask;void main(){float m=smoothstep(.35,.65,texture2D(uMask,vP).r);vec3 c=mix(vC,vec3(1.,.93,.62)*vD.y+vD.x*.12,m);gl_FragColor=vec4(c*(1.-.35*vS*vS*4.),1.);}`;
+class Hair{
+ constructor(c,o){this.c=c;this.o=o;this.R=new T.WebGLRenderer({canvas:c,alpha:true,antialias:true});this.R.outputColorSpace=T.LinearSRGBColorSpace;this.cam=new T.Camera();this.S=new T.Scene();this.dirty=true;
+  this.u={uRes:{value:new T.Vector2(1,1)},uLen:{value:null},uMask:{value:new T.DataTexture(new Uint8Array([0,0,0,255]),1,1)},uMax:{value:90},uT:{value:0},uW:{value:4},uP:{value:new T.Vector3(-999,-999,40)}}}
+ build(w,h){this.w=w;this.h=h;const dpr=Math.min(devicePixelRatio,2);this.R.setPixelRatio(dpr);this.R.setSize(w,h,false);this.u.uRes.value.set(w,h);
+  this.nx=192;this.ny=Math.max(32,Math.round(192*h/w));this.L=new Float32Array(this.nx*this.ny);this.D=new Uint8Array(this.nx*this.ny*4);
+  this.tex?.dispose();this.tex=new T.DataTexture(this.D,this.nx,this.ny);this.tex.magFilter=this.tex.minFilter=T.LinearFilter;this.u.uLen.value=this.tex;
+  const list=this.o.roots(w,h);// {x,y,c:[r,g,b,glanz],dx,dy}, unten zuerst gezeichnet
+  list.sort((a,b)=>(b.k??b.y)-(a.k??a.y));const N=list.length,R=new Float32Array(N*4),C=new Float32Array(N*4),D=new Float32Array(N*2);
+  list.forEach((s,i)=>{R.set([s.x/w,s.y/h,Math.random(),Math.random()],i*4);C.set(s.c,i*4);D.set([s.dx,s.dy],i*2)});
+  const g=new T.InstancedBufferGeometry(),P=[],I=[],n=5;for(let i=0;i<=n;i++){P.push(-.5,i/n,0,.5,i/n,0);if(i<n){const a=i*2;I.push(a,a+1,a+2,a+1,a+3,a+2)}}
+  g.setAttribute('position',new T.Float32BufferAttribute(P,3));g.setIndex(I);g.setAttribute('aR',new T.InstancedBufferAttribute(R,4));g.setAttribute('aC',new T.InstancedBufferAttribute(C,4));g.setAttribute('aD',new T.InstancedBufferAttribute(D,2));g.instanceCount=N;
+  if(this.m){this.m.geometry.dispose();this.m.geometry=g}else{this.m=new T.Mesh(g,new T.ShaderMaterial({vertexShader:VS,fragmentShader:FS,uniforms:this.u,depthTest:false,side:2}));this.m.frustumCulled=false;this.S.add(this.m)}
+  this.fill()}
+ fill(){for(let j=0;j<this.ny;j++)for(let i=0;i<this.nx;i++)this.L[j*this.nx+i]=this.o.len((i+.5)/this.nx,(j+.5)/this.ny,this.w,this.h);this.dirty=true}
+ upload(){if(!this.dirty)return;this.dirty=false;for(let i=0;i<this.L.length;i++)this.D[i*4]=cl(this.L[i])*255;this.tex.needsUpdate=true}
+ draw(t){this.upload();this.u.uT.value=calm?0:t;this.R.render(this.S,this.cam)}
+}
+// ---------- Startbild
+const DARK=[.115,.085,.06,.75],LIGHT=[1,.9,.5,.35];let hair,mask,small=innerWidth<=760;
+const pin=$('#pin'),cv=$('#hair'),clip=$('#clip');let barH=200;
+await document.fonts.load('900 100px Anybody').catch(()=>{});
+const mk=document.createElement('canvas');
+const edgeY=(u,h)=>1-(barH+(small?58:64)+Math.sin(u*9+1)*12+Math.sin(u*23)*7)/h;
+let ok=true;try{
+hair=new Hair(cv,{roots(w,h){small=w<=760;barH=$('#bar').offsetHeight;mk.width=w;mk.height=h;const x=mk.getContext('2d',{willReadFrequently:true});x.fillStyle='#000';x.fillRect(0,0,w,h);x.fillStyle='#fff';x.textAlign='center';x.textBaseline='middle';
+  const word=small?['STOP','PEL']:['STOPPEL'],H=h-barH;x.canvas.style.fontStretch='150%';let fs=300;x.font=`900 ${fs}px Anybody`;try{x.fontStretch='ultra-expanded'}catch{}const m=Math.max(...word.map(s=>x.measureText(s).width));fs*=w*(small?.86:.9)/m;const sy=small?Math.min(1.5,H*.40/fs/.72/1):Math.min(1.7,H*.62/(fs*.72));x.font=`900 ${fs}px Anybody`;try{x.fontStretch='ultra-expanded'}catch{}
+  word.forEach((s,i)=>{x.save();x.translate(w/2,H*(small?.31+.37*i:.5));x.scale(1,sy);x.fillText(s,0,0);x.restore()});const d=x.getImageData(0,0,w,h).data;
+  const n=small?24000:Math.min(62000,w*h/21),out=[],step=Math.sqrt(w*(h-barH+60)/n);for(let y=-70;y<h-barH+40;y+=step)for(let X=-30;X<w+30;X+=step){const px=X+(Math.random()-.5)*step*1.8,py=y+(Math.random()-.5)*step*1.8,i=(cl(py|0,0,h-1)*w+cl(px|0,0,w-1))*4;out.push({x:px,y:py,c:DARK,dx:.12,dy:1})}return out},
+ len:(u,v,w,h)=>1-ss(edgeY(u,h)-.05,edgeY(u,h),v)});
+}catch(e){ok=false;cv.remove();clip.remove()}
+// abgeschnittene Haare
+const NC=460,cg=new T.InstancedBufferGeometry(),cp=new Float32Array(NC*4),cc=new Float32Array(NC*4);let cuts=[],cutI=0;
+if(ok){cg.setAttribute('position',new T.Float32BufferAttribute([-.5,0,0,.5,0,0,-.4,.5,0,.4,.5,0,-.1,1,0,.1,1,0],3));cg.setIndex([0,1,2,1,3,2,2,3,4,3,5,4]);cg.setAttribute('aP',new T.InstancedBufferAttribute(cp,4));cg.setAttribute('aK',new T.InstancedBufferAttribute(cc,4));cg.instanceCount=NC;
+ const m=new T.Mesh(cg,new T.ShaderMaterial({depthTest:false,side:2,uniforms:hair.u,vertexShader:`attribute vec4 aP,aK;uniform vec2 uRes;uniform float uW;varying vec3 c;void main(){float t=position.y-.5,a=aP.z+t*t*.9*sign(t);vec2 d=vec2(cos(a),sin(a)),p=aP.xy+d*t*aP.w+vec2(-d.y,d.x)*position.x*uW*1.1;c=aK.rgb*(.7+.7*position.y);gl_Position=vec4(p.x/uRes.x*2.-1.,1.-p.y/uRes.y*2.,0.,1.);}`,fragmentShader:`varying vec3 c;void main(){gl_FragColor=vec4(c,1.);}`}));m.frustumCulled=false;m.renderOrder=2;hair.S.add(m);
+ for(let i=0;i<NC;i++)cuts.push({on:false})}
+const GUARD={'0 mm':0,'3 mm':.12,'6 mm':.24,'12 mm':.46};let guard=0;$('#guards').addEventListener('change',()=>guard=GUARD[v('g')]);
+function shave(x,y,r,g=guard,vx=0){const H=hair,sx=H.nx/H.w,sy=H.ny/H.h,R=r*1.12;let hit=0;for(let j=Math.max(0,((y-R)*sy)|0);j<=Math.min(H.ny-1,(y+R)*sy);j++)for(let i=Math.max(0,((x-R)*sx)|0);i<=Math.min(H.nx-1,(x+R)*sx);i++){const px=(i+.5)/sx,py=(j+.5)/sy,d=Math.hypot(px-x,(py-y)*1.25)/r;if(d>1.08)continue;const k=j*H.nx+i,to=g+ss(.9,1.08,d)*1;if(H.L[k]>to){const cut=H.L[k]-to;H.L[k]=to;hit+=cut;if(cut>.2&&Math.random()<.2&&!calm){const c=cuts[cutI=(cutI+1)%NC];const q=(cl(py|0,0,mk.height-1)*mk.width+cl(px|0,0,mk.width-1))*4;Object.assign(c,{on:true,x:px,y:py+20,a:1.57+(Math.random()-.5)*1.5,l:cut*H.u.uMax.value*(.4+Math.random()*.5),vx:vx*.25+(Math.random()-.5)*160,vy:-60-Math.random()*180,w:(Math.random()-.5)*9,c:maskData&&maskData[q]>120?LIGHT:DARK})}}}if(hit)H.dirty=true;return hit}
+let maskData=null;
+function layout(){const w=pin.offsetWidth,h=pin.offsetHeight;if(!ok)return;if(hair.w===w&&Math.abs(hair.h-h)<90)return;hair.u.uMax.value=w<=760?66:92;hair.u.uW.value=w<=760?3.6:4.4;hair.build(w,h);const mt=new T.CanvasTexture(mk);mt.flipY=false;mt.generateMipmaps=false;mt.minFilter=T.LinearFilter;hair.u.uMask.value.dispose();hair.u.uMask.value.needsUpdate=true;hair.u.uMask.value=mt;maskData=mk.getContext('2d').getImageData(0,0,mk.width,mk.height).data;auto=0}
+// Weg, den die Maschine beim Scrollen nimmt
+let auto=0,ptr=null,cx=-200,cy=-200,tilt=0,intro=0;
+const rows=()=>small?6:5,path=u=>{const n=rows(),r=Math.min(n-1,u*n|0),f=u*n-r,H=hair.h-barH*.72,x=(r%2?1-f:f)*(hair.w*1.16)-hair.w*.08;return[x,H*(1-(r+.5)/n)]};
+const brush=()=>small?46:62;
+if(ok){let lp=null;const mv=e=>{const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;if(e.pointerType!=='mouse'&&!e.buttons&&e.pressure===0)return;
+  if(lp){const d=Math.hypot(x-lp[0],y-lp[1]),n=Math.max(1,d/14|0);for(let i=1;i<=n;i++)shave(lerp(lp[0],x,i/n),lerp(lp[1],y,i/n),brush(),guard,(x-lp[0])*14)}else shave(x,y,brush());ptr=[x,y];lp=[x,y];done()};
+ cv.addEventListener('pointermove',mv);cv.addEventListener('pointerdown',e=>{lp=null;mv(e)});['pointerup','pointercancel','pointerleave'].forEach(n=>cv.addEventListener(n,()=>{lp=null;ptr=null}))}
+let told=0;function done(){if(told)return;told=1;setTimeout(()=>{$('#hint').innerHTML='<button id="re" type="button">Nachwachsen lassen</button>';$('#re').onclick=()=>{grow=1}},1500)}
+let grow=0;
+function regrow(dt){if(!grow)return;let more=false;for(let j=0;j<hair.ny;j++)for(let i=0;i<hair.nx;i++){const k=j*hair.nx+i,g=hair.o.len((i+.5)/hair.nx,(j+.5)/hair.ny,hair.w,hair.h);if(hair.L[k]<g-.004){hair.L[k]=Math.min(g,hair.L[k]+dt*(.55+.5*Math.sin(i*.7)*Math.sin(j*.9)));more=true}}hair.dirty=true;if(!more)grow=0}
+new ResizeObserver(layout).observe(pin);layout();
+
+// ---------- Hinterkopf
+let head,fadeV=.46,fadeT=.46;const hc=$('#head'),SK='#c98d5c';
+// Kopf in Einheiten: Mitte (0,0), Halbachsen .62 x .8
+const inHead=(x,y)=>{const w=y<.1?.62:.62-.13*ss(.1,.8,y);return (x/w)**2+((y+.02)/(y<0?.80:.86))**2<1};
+if(ok)try{
+ const skin=document.createElement('canvas');hc.before(skin);skin.id='skin';Object.assign(skin.style,{position:'absolute',pointerEvents:'none'});
+ const geo=(w,h)=>{const s=Math.min(w/1.75,h/2.35);return[w/2,h*.47,s]};
+ head=new Hair(hc,{roots(w,h){const [X,Y,s]=geo(w,h),out=[],n=w<=760?17000:30000,st=Math.sqrt(1.5*1.8/n);for(let y=-.86;y<.62;y+=st)for(let x=-.66;x<.66;x+=st){const a=x+(Math.random()-.5)*st*1.8,b=y+(Math.random()-.5)*st*1.8;if(!inHead(a,b)||b>.50-.10*Math.cos(a*7))continue;
+   // Wirbel: Haare laufen vom Scheitelpunkt nach außen und unten
+   const dx=a-.05,dy=b+.42,r=Math.hypot(dx,dy)+.02,sw=.9*Math.exp(-r*3.2);out.push({x:X+a*s,y:Y+b*s,c:[.12,.085,.06,.8],dx:dx/r-dy/r*sw,dy:dy/r+dx/r*sw+.55,k:r})}return out},
+  len(u,v,w,h){const [X,Y,s]=geo(w,h),x=(u*w-X)/s,y=(v*h-Y)/s,line=lerp(.62,-.2,fadeV);const e=line-.10*(x*x)*1.2;return Math.pow(1-ss(e-.42,e+.2,y),1.7)}});
+ const paint=()=>{const w=hc.clientWidth,h=hc.clientHeight,d=Math.min(devicePixelRatio,2),[X,Y,s]=geo(w,h);skin.width=w*d;skin.height=h*d;Object.assign(skin.style,{left:hc.offsetLeft+'px',top:hc.offsetTop+'px',width:w+'px',height:h+'px'});const x=skin.getContext('2d');x.scale(d,d);x.translate(X,Y);x.scale(s,s);
+  const sh=(f,p)=>{x.fillStyle=f;x.fill(new Path2D(p))};
+  sh('#15110b','M-1.3 1.7C-1.25 1.18-.9 1.08-.5 1L0 .92L.5 1C.9 1.08 1.25 1.18 1.3 1.7Z');// Umhang
+  sh('#b87c4d','M-.36 .5C-.35 .85-.37 .98-.5 1.04C-.2 1.2.2 1.2.5 1.04C.37 .98.35 .85.36 .5Z');sh('#a86e42','M-.36 .58C-.2 .78.2 .78.36 .58L.37 .74C.2 .9-.2 .9-.37 .74Z');
+  sh('#fffdf3','M-.47 1.0C-.2 1.17.2 1.17.47 1.0L.5 1.08C.2 1.26-.2 1.26-.5 1.08Z');
+  for(const k of[-1,1]){x.save();x.scale(k,1);sh('#b87c4d','M.55-.06C.66-.2.79-.12.76.06C.74.2.68.33.58.34C.52.33.52 0 .55-.06Z');sh('#9c6238','M.6 0C.67-.08.72-.02.70.07C.68.17.65.24.6.25Z');x.restore()}
+  x.fillStyle=SK;x.beginPath();for(let i=0;i<=120;i++){const a=i/120*6.2832;let lo=0,hi=1.2;for(let q=0;q<14;q++){const m=(lo+hi)/2;inHead(Math.sin(a)*m,Math.cos(a)*m)?lo=m:hi=m}x.lineTo(Math.sin(a)*lo,Math.cos(a)*lo)}x.fill();
+  const g=x.createLinearGradient(-.62,0,.62,0);g.addColorStop(0,'#fff0c81f');g.addColorStop(.45,'#fff0c800');g.addColorStop(1,'#5a2a1055');x.fillStyle=g;x.fill()};
+ const lay=()=>{const w=hc.clientWidth,h=hc.clientHeight,s=geo(w,h)[2];head.u.uMax.value=s*.2;head.u.uW.value=Math.max(2.2,s*.0085);head.build(w,h);paint()};hc.style.position='relative';new ResizeObserver(lay).observe(hc);
+}catch(e){console.warn(e)}
+const nameF=()=>{const x=+$('#h').value;$('#fname').textContent=x<30?'Low Fade':x<66?'Mid Fade':'High Fade';fadeT=x/100};$('#h').addEventListener('input',nameF);nameF();
+
+const near=(el,m=80)=>{const b=el.getBoundingClientRect();return b.bottom>-m&&b.top<innerHeight+m};
+let last=0,gone=false;
+function frame(n){const t=n/1000,dt=Math.min(.05,(n-last)/1000||.016);last=n;lenis?.raf(n);if(!ok)return;
+ if(near($('#hero'),0)){if(gone){gone=false;auto=0;grow=0;hair.fill()}
+  // kurzer Auftakt, danach führt der Scroll die Maschine
+  intro+=dt;const run=pin.offsetHeight,s=cl((scrollY-run*.06)/(run*1.0)),target=s;let ax=null;
+  if(target>auto){const n=Math.ceil((target-auto)*rows()*hair.w/18);for(let i=1;i<=n;i++){const p=path(lerp(auto,target,i/n));shave(p[0],p[1],(hair.h-barH*.72)/rows()*.78,0,900*(1-2*((auto*rows()|0)%2)))}auto=target;if(target>.02)done()}
+  if(s>0&&s<1)ax=path(s);else if(!ptr&&!told&&!calm&&intro>1&&intro<2.3){const u=(intro-1)/1.3;ax=[lerp(-60,hair.w*(small?.62:.34),1-(1-u)**3),(hair.h-barH)*(small?.72:.9)];shave(ax[0],ax[1],brush()*.8,0,500)}
+  const to=ptr||ax;if(to){const k=1-Math.exp(-(ptr?34:26)*dt);if(cx<-150){cx=to[0];cy=to[1]}tilt=lerp(tilt,cl((to[0]-cx)*.25,-22,22),.15);cx+=(to[0]-cx)*k;cy+=(to[1]-cy)*k;hair.u.uP.value.set(cx,cy,brush())}else hair.u.uP.value.x=-999;
+  clip.style.opacity=to?1:0;clip.style.transform=`translate(${cx-46}px,${cy-16}px) rotate(${tilt}deg)`;if(!to)cx=-200;
+  regrow(dt);
+  cuts.forEach((c,i)=>{if(c.on){c.vy+=1500*dt;c.x+=c.vx*dt;c.y+=c.vy*dt;c.a+=c.w*dt;if(c.y>hair.h+60)c.on=false;cp.set([c.x,c.y,c.a,c.l],i*4);cc.set(c.c,i*4)}else cp[i*4+3]=0});cg.attributes.aP.needsUpdate=cg.attributes.aK.needsUpdate=true;
+  hair.draw(t)}else gone=true;
+ if(head&&head.w&&near(hc)){if(Math.abs(fadeT-fadeV)>.0008){fadeV+=(fadeT-fadeV)*(1-Math.exp(-9*dt));head.fill()}head.draw(t)}}
+(function loop(n){requestAnimationFrame(loop);if(!document.hidden)frame(n)})(0);
+</script></body></html>

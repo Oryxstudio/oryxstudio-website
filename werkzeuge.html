@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gratis-Werkzeuge von ORYX Studio</title>
+<meta name="description" content="Feed-Score, Reel-Ideen, Bio-Generator und Feed-Vorschau. Kostenlos und ohne Anmeldung.">
+<meta name="theme-color" content="#354024">
+<link rel="canonical" href="https://oryxstudio.de/werkzeuge.html">
+<link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="assets/logo/favicon.ico">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="stylesheet" href="assets/tools.css">
+<script src="assets/site.js"></script>
+<script src="assets/i18n.js"></script>
+<script>ORYX.add({en:{title:'Free tools by ORYX Studio'},ar:{title:'أدوات مجانية من ORYX Studio'}})</script>
+</head>
+<body>
+<div data-site="header"></div>
+<main id="main" tabindex="-1">
+<section class="hero short" id="top"><div class="stage"><canvas id="cloth" aria-hidden="true"></canvas>
+<div class="wrap in"><h1 data-t="wzH" id="h1">Gratis-Werkzeuge für Ihren Auftritt.</h1>
+<p class="lead" data-t="wzP">Testen Sie Ihr Profil, sammeln Sie Reel-Ideen, schreiben Sie Ihre Bio. Ohne Anmeldung, und nichts wird gesendet.</p></div></div></section>
+<section class="sec milk on-light first" id="check">
+<div class="wrap"><h2 data-t="fsH">Wie stark ist Ihr Auftritt?</h2><p class="lead" data-t="fsP">Sechs kurze Fragen, ein Ergebnis in Sekunden. Nichts wird gespeichert oder gesendet.</p>
+
+<div class="tool">
+<div class="qs" id="qs">
+<div class="q" data-w="20"><p><span data-t="q1">Posten Sie mindestens einmal pro Woche?</span><small data-t="q1s">Regelmäßigkeit zählt mehr als Perfektion</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+<div class="q" data-w="20"><p><span data-t="q2">Gab es in den letzten 30 Tagen ein Reel?</span><small data-t="q2s">Videos erreichen die meisten neuen Leute</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+<div class="q" data-w="15"><p><span data-t="q3">Stehen Ort und Öffnungszeiten in Ihrer Bio?</span><small data-t="q3s">Gäste wollen sofort wissen, wo und wann</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+<div class="q" data-w="15"><p><span data-t="q4">Antworten Sie auf Google Bewertungen?</span><small data-t="q4s">Antworten zeigen, dass Ihnen Gäste wichtig sind</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+<div class="q" data-w="15"><p><span data-t="q5">Sind Ihre Google Fotos jünger als drei Monate?</span><small data-t="q5s">Alte Fotos wirken wie ein alter Laden</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+<div class="q" data-w="15"><p><span data-t="q6">Hat Ihr Feed einen einheitlichen Look?</span><small data-t="q6s">Farben und Schrift, die man wiedererkennt</small></p><div class="yn"><button class="y" aria-pressed="false" data-t="yes">Ja</button><button class="n" aria-pressed="false" data-t="no">Nein</button></div></div>
+</div>
+<aside class="res" aria-live="polite">
+<div class="ring"><svg viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="80"/><circle cx="90" cy="90" r="80" id="ringfg"/></svg><div class="val"><div><b id="score">0</b><span data-t="of">von 100</span></div></div></div>
+<p class="verdict" id="verdict" data-t="v0">Beantworten Sie die Fragen</p>
+<ul id="tips"></ul>
+<a class="btn" href="index.html#anfrage" id="scoreCta"><span data-t="scta">Ergebnis besprechen</span></a>
+<p class="hint" data-t="fsHint">Selbsteinschätzung, kein automatischer Scan</p>
+</aside>
+</div>
+</div>
+</section>
+<section class="sec sand on-light" id="werkstatt">
+<div class="wrap">
+
+<div class="ws">
+<div class="ws-side">
+<div class="tabs" role="tablist" aria-label="Werkstatt">
+<button role="tab" id="tb1" aria-controls="tp1" aria-selected="true"><span data-t="w_t1">Reel-Ideen</span></button>
+<button role="tab" id="tb2" aria-controls="tp2" aria-selected="false" tabindex="-1"><span data-t="w_t2">Bio-Generator</span></button>
+<button role="tab" id="tb3" aria-controls="tp3" aria-selected="false" tabindex="-1"><span data-t="w_t3">Feed-Vorschau</span></button>
+</div>
+<fieldset class="wtype"><legend data-t="w_type">Ihr Geschäft</legend><div class="chips" id="wtypes"></div></fieldset>
+</div>
+<div class="ws-main">
+<div class="tp" role="tabpanel" id="tp1" aria-labelledby="tb1">
+<ol class="ideas" id="ideas" aria-live="polite"></ol>
+<div class="tp-actions"><button class="btn btn-s" id="shuffle" type="button"><span data-t="w_gen">Neue Ideen</span></button><a class="btn btn-s" href="index.html#anfrage" id="ideasCta"><span data-t="w_send">Diese Ideen mit uns umsetzen</span></a></div>
+</div>
+<div class="tp" role="tabpanel" id="tp2" aria-labelledby="tb2" hidden>
+<div class="bio-grid">
+<div class="bio-in">
+<label class="f"><span data-t="w_name">Name des Geschäfts</span><input id="b-name" value="Café am Hafen" maxlength="40"></label>
+<label class="f"><span data-t="w_city">Stadt</span><input id="b-city" value="Rostock" maxlength="30"></label>
+<label class="f"><span data-t="w_hours">Öffnungszeiten</span><input id="b-hours" value="Mo–Sa 8–18 Uhr" maxlength="30"></label>
+<label class="f"><span data-t="w_offer">Was macht Sie besonders?</span><input id="b-offer" data-tp="w_offerPh" placeholder="Hausgemachte Kuchen seit 1998" maxlength="60"></label>
+</div>
+<div class="bio-out" id="bios"></div>
+</div>
+</div>
+<div class="tp" role="tabpanel" id="tp3" aria-labelledby="tb3" hidden>
+<div class="fp-grid">
+<div class="bio-in">
+<label class="f"><span data-t="w_handle">Instagram Name</span><input id="p-handle" value="cafe.am.hafen" maxlength="30"></label>
+<fieldset><legend class="f-l" data-t="w_color">Ihre Farbe</legend><div class="sw" id="swatches"></div></fieldset>
+<p class="fp-note" data-t="w_prevNote">So könnte Ihr Feed mit festen Farben und Vorlagen aussehen.</p>
+<button class="btn btn-s" id="dl" type="button"><span data-t="w_dl">Als Bild speichern</span></button>
+</div>
+<div class="fp" id="fp" aria-hidden="true"><div class="fp-head"><div class="fp-av" id="fpAv">C</div><div><b id="fpH">cafe.am.hafen</b><small id="fpT">Café · Rostock</small></div></div><div class="fp-tiles" id="fpTiles"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div data-site="footer"></div>
+<script src="vendor/lenis.min.js"></script>
+<script src="assets/cloth.js"></script>
+<script src="assets/tools.js"></script>
+</body>
+</html>
