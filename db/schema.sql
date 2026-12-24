@@ -8,13 +8,13 @@ create table if not exists public.contracts(
 create table if not exists public.photographers(
   ref text primary key check(ref ~ '^P-[A-Z0-9]{6}$'),
   user_id uuid unique references auth.users(id) on delete set null,
-  name text not null, email text not null, level text not null check(level in('talent','profi')), city text,
+  name text not null, email text not null, level text not null check(level in('talent','profi')), city text, country text not null check(country ~ '^[A-Z]{2}$'),
   status text not null default 'angenommen' check(status in('angenommen','gesperrt')),
   code_hash text, code_until timestamptz,
   contract_version text references public.contracts(version), signed_at timestamptz, signed_name text, signed_address text,
   created_at timestamptz not null default now());
 create table if not exists public.jobs(
-  id text primary key check(id ~ '^S-[A-Z0-9]{4,10}$'), title text not null, kind text not null, city text not null,
+  id text primary key check(id ~ '^S-[A-Z0-9]{4,10}$'), title text not null, kind text not null, city text not null, country text not null check(country ~ '^[A-Z]{2}$'),
   date text not null default 'flexibel' check(date='flexibel' or date ~ '^\d{4}-\d{2}-\d{2}$'), budget int check(budget>=0), text text not null default '',
   level text not null default 'alle' check(level in('alle','profi')), status text not null default 'offen' check(status in('offen','vergeben','zu')),
   scope text not null default 'public' check(scope in('public','members')), posted date not null default current_date);
@@ -41,7 +41,7 @@ revoke all on all functions in schema oryx from public;
 grant execute on function oryx.me(),oryx.signed() to anon,authenticated;
 grant select on public.jobs to anon,authenticated;
 grant select on public.contracts,public.applications to authenticated;
-grant select(ref,name,email,level,city,contract_version,signed_at,signed_name) on public.photographers to authenticated;
+grant select(ref,name,email,level,city,country,contract_version,signed_at,signed_name) on public.photographers to authenticated;
 
 drop policy if exists p on public.jobs;
 create policy p on public.jobs for select to anon,authenticated using(status in('offen','vergeben') and (scope='public' or (select oryx.signed())));
@@ -89,14 +89,14 @@ create or replace function oryx.run(b64 text) returns jsonb language plpgsql set
 declare a jsonb:=convert_from(decode(b64,'base64'),'UTF8')::jsonb;d text:=a->>'do';n int;
 begin
   if d='accept' then
-    insert into public.photographers(ref,name,email,level,city,code_hash,code_until)
-    values(a->>'ref',a->>'name',lower(a->>'email'),a->>'level',a->>'city',encode(sha256(convert_to(a->>'code','UTF8')),'hex'),now()+interval '30 days')
-    on conflict(ref) do update set name=excluded.name,email=excluded.email,level=excluded.level,city=excluded.city,status='angenommen',code_hash=excluded.code_hash,code_until=excluded.code_until;
+    insert into public.photographers(ref,name,email,level,city,country,code_hash,code_until)
+    values(a->>'ref',a->>'name',lower(a->>'email'),a->>'level',a->>'city',a->>'country',encode(sha256(convert_to(a->>'code','UTF8')),'hex'),now()+interval '30 days')
+    on conflict(ref) do update set name=excluded.name,email=excluded.email,level=excluded.level,city=excluded.city,country=excluded.country,status='angenommen',code_hash=excluded.code_hash,code_until=excluded.code_until;
   elsif d='block' then update public.photographers set status='gesperrt',code_hash=null,code_until=null where ref=a->>'ref';
   elsif d='job' then
-    insert into public.jobs(id,title,kind,city,date,budget,text,level,status,scope)
-    values(a->>'id',a->>'title',a->>'kind',a->>'city',coalesce(a->>'date','flexibel'),(a->>'budget')::int,coalesce(a->>'text',''),coalesce(a->>'level','alle'),coalesce(a->>'status','offen'),coalesce(a->>'scope','public'))
-    on conflict(id) do update set title=excluded.title,kind=excluded.kind,city=excluded.city,date=excluded.date,budget=excluded.budget,text=excluded.text,level=excluded.level,status=excluded.status,scope=excluded.scope;
+    insert into public.jobs(id,title,kind,city,country,date,budget,text,level,status,scope)
+    values(a->>'id',a->>'title',a->>'kind',a->>'city',a->>'country',coalesce(a->>'date','flexibel'),(a->>'budget')::int,coalesce(a->>'text',''),coalesce(a->>'level','alle'),coalesce(a->>'status','offen'),coalesce(a->>'scope','public'))
+    on conflict(id) do update set title=excluded.title,kind=excluded.kind,city=excluded.city,country=excluded.country,date=excluded.date,budget=excluded.budget,text=excluded.text,level=excluded.level,status=excluded.status,scope=excluded.scope;
   elsif d='job_status' then update public.jobs set status=a->>'status' where id=a->>'id';
   elsif d='application' then update public.applications set status=a->>'status' where ref=a->>'ref';
   elsif d='contract' then  -- text can change until it is released; after that a new version is needed

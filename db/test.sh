@@ -12,10 +12,10 @@ as(){ $P -c "set role $1;set test.uid='$2';$3" 2>&1|sed 's/^ERROR:  //'|head -1;
 is(){ if [[ "$2" == $3 ]];then echo "ok   $1";else echo "FAIL $1: got '$2', wanted '$3'";fail=1;fi; }
 $P -c "insert into auth.users values('$U1','a@x.de'),('$U2','b@x.de')"
 CODE=ABCDEFGHJKLMNPQRSTUV
-run '{"do":"accept","ref":"P-AAAAAA","name":"O'"'"'Neil; drop table jobs","email":"A@x.de","level":"talent","city":"Rostock","code":"'$CODE'"}' >/dev/null
-run '{"do":"job","id":"S-OPEN01","title":"offen","kind":"auto","city":"Köln","budget":200}' >/dev/null
-run '{"do":"job","id":"S-MEMB01","title":"intern","kind":"auto","city":"Köln","budget":200,"scope":"members"}' >/dev/null
-run '{"do":"job","id":"S-PROF01","title":"profi","kind":"auto","city":"Köln","budget":200,"level":"profi"}' >/dev/null
+run '{"do":"accept","ref":"P-AAAAAA","name":"O'"'"'Neil; drop table jobs","email":"A@x.de","level":"talent","city":"Rostock","country":"DE","code":"'$CODE'"}' >/dev/null
+run '{"do":"job","id":"S-OPEN01","title":"offen","kind":"auto","city":"Köln","country":"DE","budget":200}' >/dev/null
+run '{"do":"job","id":"S-MEMB01","title":"intern","kind":"auto","city":"Köln","country":"DE","budget":200,"scope":"members"}' >/dev/null
+run '{"do":"job","id":"S-PROF01","title":"profi","kind":"auto","city":"Köln","country":"DE","budget":200,"level":"profi"}' >/dev/null
 run '{"do":"contract","version":"v1","body":[["a","b"]]}' >/dev/null
 is "visitor sees public jobs only" "$(as anon '' 'select count(*) from jobs')" 2
 is "visitor cannot read photographers" "$(as anon '' 'select ref from photographers')" "permission denied*"
@@ -50,4 +50,5 @@ is "overview" "$(run '{"do":"overview"}')" '*"signed_name": "Anna Test"*'
 run '{"do":"block","ref":"P-AAAAAA"}' >/dev/null
 is "blocked loses everything" "$(as authenticated $U1 'select (select count(ref) from photographers)+(select count(*) from contracts)+(select count(*) from applications)+(select count(*) from jobs)')" 2
 is "unknown photographer is an error" "$(run '{"do":"block","ref":"P-ZZZZZZ"}' 2>&1|head -1)" "*nothing found*"
+is "job without a country is an error" "$(run '{"do":"job","id":"S-NOLAND","title":"x","kind":"auto","city":"Köln"}' 2>&1|head -1)" "*country*"
 exit $fail
