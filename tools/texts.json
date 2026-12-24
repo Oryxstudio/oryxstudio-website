@@ -2247,6 +2247,518 @@
    "es": "Abrir el correo ya preparado",
    "it": "Apri l’e-mail già pronta",
    "tr": "Hazır e-postayı aç"
+  },
+  "navWa": {
+   "en": "WhatsApp agent",
+   "de": "WhatsApp-Agent",
+   "fr": "Agent WhatsApp",
+   "es": "Agente de WhatsApp",
+   "it": "Agente WhatsApp",
+   "tr": "WhatsApp asistanı"
+  },
+  "navRo": {
+   "en": "In Rostock",
+   "de": "In Rostock",
+   "fr": "À Rostock",
+   "es": "En Rostock",
+   "it": "A Rostock",
+   "tr": "Rostock’ta"
+  },
+  "waMore": {
+   "en": "More about the WhatsApp agent",
+   "de": "Mehr zum WhatsApp-Agenten",
+   "fr": "En savoir plus sur l’agent WhatsApp",
+   "es": "Más sobre el agente de WhatsApp",
+   "it": "Scopri di più sull’agente WhatsApp",
+   "tr": "WhatsApp asistanı hakkında daha fazla"
+  },
+  "waH": {
+   "en": "An AI agent for your WhatsApp.",
+   "de": "Ein KI-Agent für Ihr WhatsApp.",
+   "fr": "Un agent IA pour votre WhatsApp.",
+   "es": "Un agente de IA para tu WhatsApp.",
+   "it": "Un agente IA per il tuo WhatsApp.",
+   "tr": "WhatsApp’ınız için yapay zekâ asistanı."
+  },
+  "waP": {
+   "en": "It answers your customers day and night, in their language, and takes bookings. When it does not know something, it hands over to you.",
+   "de": "Er antwortet Ihren Kunden Tag und Nacht in ihrer Sprache und nimmt Reservierungen auf. Weiß er etwas nicht, übergibt er an Sie.",
+   "fr": "Il répond à vos clients jour et nuit, dans leur langue, et prend les réservations. Quand il ne sait pas, il vous passe la main.",
+   "es": "Responde a tus clientes de día y de noche, en su idioma, y recoge reservas. Cuando no sabe algo, te pasa la conversación.",
+   "it": "Risponde ai tuoi clienti giorno e notte, nella loro lingua, e raccoglie prenotazioni. Quando non sa qualcosa, passa la parola a te.",
+   "tr": "Müşterilerinize gece gündüz kendi dillerinde yanıt verir ve rezervasyon alır. Bilmediği bir şey olursa size devreder."
+  },
+  "waDo": {
+   "en": "What the agent takes over",
+   "de": "Das übernimmt der Agent",
+   "fr": "Ce que l’agent prend en charge",
+   "es": "De qué se encarga el agente",
+   "it": "Che cosa fa l’agente",
+   "tr": "Asistanın üstlendiği işler"
+  },
+  "waDo1": {
+   "en": "Questions about opening hours, prices, menu and directions",
+   "de": "Fragen zu Öffnungszeiten, Preisen, Karte und Anfahrt",
+   "fr": "Les questions sur les horaires, les prix, la carte et l’accès",
+   "es": "Preguntas sobre horarios, precios, carta y cómo llegar",
+   "it": "Domande su orari, prezzi, menu e indicazioni",
+   "tr": "Çalışma saatleri, fiyatlar, menü ve adres soruları"
+  },
+  "waDo2": {
+   "en": "Appointments, table bookings and orders",
+   "de": "Termine, Tischreservierungen und Bestellungen",
+   "fr": "Les rendez-vous, réservations de table et commandes",
+   "es": "Citas, reservas de mesa y pedidos",
+   "it": "Appuntamenti, prenotazioni di tavoli e ordini",
+   "tr": "Randevular, masa rezervasyonları ve siparişler"
+  },
+  "waDo3": {
+   "en": "Messages at night, at weekends and during busy hours",
+   "de": "Nachrichten nachts, am Wochenende und wenn viel los ist",
+   "fr": "Les messages la nuit, le week-end et aux heures de pointe",
+   "es": "Mensajes de noche, en fin de semana y en horas punta",
+   "it": "Messaggi di notte, nel fine settimana e nelle ore di punta",
+   "tr": "Gece, hafta sonu ve yoğun saatlerde gelen mesajlar"
+  },
+  "waDo4": {
+   "en": "Customers who write in another language",
+   "de": "Kunden, die in einer anderen Sprache schreiben",
+   "fr": "Les clients qui écrivent dans une autre langue",
+   "es": "Clientes que escriben en otro idioma",
+   "it": "Clienti che scrivono in un’altra lingua",
+   "tr": "Başka bir dilde yazan müşteriler"
+  },
+  "waYou": {
+   "en": "What stays with you",
+   "de": "Das bleibt bei Ihnen",
+   "fr": "Ce qui reste entre vos mains",
+   "es": "Lo que sigue en tus manos",
+   "it": "Che cosa resta a te",
+   "tr": "Sizde kalanlar"
+  },
+  "waYou1": {
+   "en": "Complaints and anything personal",
+   "de": "Beschwerden und alles Persönliche",
+   "fr": "Les réclamations et tout ce qui est personnel",
+   "es": "Las quejas y todo lo personal",
+   "it": "Reclami e tutto ciò che è personale",
+   "tr": "Şikâyetler ve kişisel konular"
+  },
+  "waYou2": {
+   "en": "What the agent may say and promise",
+   "de": "Was der Agent sagen und zusagen darf",
+   "fr": "Ce que l’agent peut dire et promettre",
+   "es": "Lo que el agente puede decir y prometer",
+   "it": "Che cosa l’agente può dire e promettere",
+   "tr": "Asistanın ne söyleyip neye söz verebileceği"
+  },
+  "waYou3": {
+   "en": "Your number and your customer contacts",
+   "de": "Ihre Nummer und Ihre Kundenkontakte",
+   "fr": "Votre numéro et vos contacts clients",
+   "es": "Tu número y tus contactos de clientes",
+   "it": "Il tuo numero e i contatti dei clienti",
+   "tr": "Numaranız ve müşteri bilgileriniz"
+  },
+  "waHw": {
+   "en": "From first call to first reply.",
+   "de": "Vom ersten Gespräch zur ersten Antwort.",
+   "fr": "Du premier échange à la première réponse.",
+   "es": "De la primera charla a la primera respuesta.",
+   "it": "Dal primo contatto alla prima risposta.",
+   "tr": "İlk görüşmeden ilk yanıta."
+  },
+  "waS1h": {
+   "en": "Collect",
+   "de": "Sammeln",
+   "fr": "Rassembler",
+   "es": "Reunir",
+   "it": "Raccogliere",
+   "tr": "Toplama"
+  },
+  "waS1": {
+   "en": "You send us your prices, hours and the questions customers ask most.",
+   "de": "Sie schicken uns Preise, Zeiten und die Fragen, die Kunden am häufigsten stellen.",
+   "fr": "Vous nous envoyez vos prix, vos horaires et les questions les plus fréquentes.",
+   "es": "Nos envías tus precios, horarios y las preguntas más frecuentes.",
+   "it": "Ci mandi prezzi, orari e le domande più frequenti dei clienti.",
+   "tr": "Fiyatlarınızı, saatlerinizi ve müşterilerin en çok sorduğu soruları gönderirsiniz."
+  },
+  "waS2h": {
+   "en": "Set up",
+   "de": "Einrichten",
+   "fr": "Configurer",
+   "es": "Configurar",
+   "it": "Configurare",
+   "tr": "Kurulum"
+  },
+  "waS2": {
+   "en": "We connect the agent to your number and write its rules with you.",
+   "de": "Wir verbinden den Agenten mit Ihrer Nummer und legen die Regeln mit Ihnen fest.",
+   "fr": "Nous relions l’agent à votre numéro et fixons ses règles avec vous.",
+   "es": "Conectamos el agente a tu número y definimos las reglas contigo.",
+   "it": "Colleghiamo l’agente al tuo numero e definiamo le regole con te.",
+   "tr": "Asistanı numaranıza bağlar, kurallarını sizinle birlikte belirleriz."
+  },
+  "waS3h": {
+   "en": "Test",
+   "de": "Testen",
+   "fr": "Tester",
+   "es": "Probar",
+   "it": "Provare",
+   "tr": "Test"
+  },
+  "waS3": {
+   "en": "You write to it like a customer. It goes live only when you say yes.",
+   "de": "Sie schreiben ihm wie ein Kunde. Er geht erst online, wenn Sie Ja sagen.",
+   "fr": "Vous lui écrivez comme un client. Il n’est mis en service qu’avec votre accord.",
+   "es": "Le escribes como un cliente. Solo se activa cuando tú dices que sí.",
+   "it": "Gli scrivi come un cliente. Va online solo quando dici di sì.",
+   "tr": "Ona bir müşteri gibi yazarsınız. Siz onaylamadan yayına girmez."
+  },
+  "waS4h": {
+   "en": "Improve",
+   "de": "Verbessern",
+   "fr": "Améliorer",
+   "es": "Mejorar",
+   "it": "Migliorare",
+   "tr": "Geliştirme"
+  },
+  "waS4": {
+   "en": "We look at open questions and add the missing answers.",
+   "de": "Wir sehen uns offene Fragen an und ergänzen fehlende Antworten.",
+   "fr": "Nous examinons les questions restées ouvertes et ajoutons les réponses manquantes.",
+   "es": "Revisamos las preguntas sin resolver y añadimos las respuestas que faltan.",
+   "it": "Guardiamo le domande rimaste aperte e aggiungiamo le risposte mancanti.",
+   "tr": "Yanıtsız kalan sorulara bakar, eksik yanıtları ekleriz."
+  },
+  "waC": {
+   "en": "What a WhatsApp agent costs",
+   "de": "Was ein WhatsApp-Agent kostet",
+   "fr": "Combien coûte un agent WhatsApp",
+   "es": "Cuánto cuesta un agente de WhatsApp",
+   "it": "Quanto costa un agente WhatsApp",
+   "tr": "WhatsApp asistanı ne kadar?"
+  },
+  "waCp": {
+   "en": "Setup starts {KI-Agent:0}, running it {KI-Agent:1}. Up to 1,000 replies a month are included. You get a fixed price before we start.",
+   "de": "Die Einrichtung gibt es {KI-Agent:0}, den Betrieb {KI-Agent:1}. Bis zu 1.000 Antworten im Monat sind enthalten. Den Festpreis bekommen Sie, bevor wir anfangen.",
+   "fr": "La mise en place est proposée {KI-Agent:0}, le fonctionnement {KI-Agent:1}. Jusqu’à 1 000 réponses par mois sont comprises. Vous recevez un prix fixe avant le début.",
+   "es": "La configuración cuesta {KI-Agent:0} y el funcionamiento {KI-Agent:1}. Incluye hasta 1.000 respuestas al mes. Recibes un precio fijo antes de empezar.",
+   "it": "La configurazione costa {KI-Agent:0}, la gestione {KI-Agent:1}. Sono incluse fino a 1.000 risposte al mese. Ricevi un prezzo fisso prima di iniziare.",
+   "tr": "Kurulum {=KI-Agent:0}’dan, işletim aylık {=KI-Agent:1}’dan başlar. Ayda 1.000 yanıta kadar dahildir. Başlamadan önce sabit fiyat alırsınız."
+  },
+  "faqH": {
+   "en": "Good to know",
+   "de": "Gut zu wissen",
+   "fr": "Bon à savoir",
+   "es": "Bueno saberlo",
+   "it": "Buono a sapersi",
+   "tr": "Bilmekte fayda var"
+  },
+  "waQ1": {
+   "en": "What is a WhatsApp AI agent?",
+   "de": "Was ist ein KI-Agent für WhatsApp?",
+   "fr": "Qu’est-ce qu’un agent IA pour WhatsApp ?",
+   "es": "¿Qué es un agente de IA para WhatsApp?",
+   "it": "Che cos’è un agente IA per WhatsApp?",
+   "tr": "WhatsApp yapay zekâ asistanı nedir?"
+  },
+  "waA1": {
+   "en": "A program that reads your customers’ messages and answers in full sentences, using your information. Unlike a menu with fixed buttons, it understands free questions.",
+   "de": "Ein Programm, das Nachrichten Ihrer Kunden liest und mit Ihren Angaben in ganzen Sätzen antwortet. Anders als ein Menü mit festen Knöpfen versteht es frei gestellte Fragen.",
+   "fr": "Un programme qui lit les messages de vos clients et répond par des phrases complètes, à partir de vos informations. Contrairement à un menu à boutons, il comprend les questions libres.",
+   "es": "Un programa que lee los mensajes de tus clientes y responde con frases completas usando tu información. A diferencia de un menú con botones fijos, entiende preguntas libres.",
+   "it": "Un programma che legge i messaggi dei tuoi clienti e risponde con frasi complete, usando le tue informazioni. A differenza di un menu con pulsanti fissi, capisce le domande libere.",
+   "tr": "Müşterilerinizin mesajlarını okuyan ve sizin bilgilerinizle tam cümlelerle yanıt veren bir programdır. Sabit düğmeli menülerden farklı olarak serbestçe sorulan soruları anlar."
+  },
+  "waQ2": {
+   "en": "Can I keep my WhatsApp number?",
+   "de": "Kann ich meine WhatsApp-Nummer behalten?",
+   "fr": "Puis-je garder mon numéro WhatsApp ?",
+   "es": "¿Puedo conservar mi número de WhatsApp?",
+   "it": "Posso tenere il mio numero WhatsApp?",
+   "tr": "WhatsApp numaramı koruyabilir miyim?"
+  },
+  "waA2": {
+   "en": "In most cases yes. If you use the WhatsApp Business app, the agent can usually work on the same number while you keep the app. We check this with you before you order.",
+   "de": "Meistens ja. Nutzen Sie die WhatsApp Business App, kann der Agent in der Regel mit derselben Nummer arbeiten und Sie behalten die App. Das prüfen wir mit Ihnen vor dem Auftrag.",
+   "fr": "Le plus souvent, oui. Si vous utilisez l’application WhatsApp Business, l’agent peut en général travailler avec le même numéro et vous gardez l’application. Nous le vérifions avec vous avant la commande.",
+   "es": "En la mayoría de los casos, sí. Si usas la app WhatsApp Business, el agente suele poder trabajar con el mismo número y tú conservas la app. Lo comprobamos contigo antes del encargo.",
+   "it": "Nella maggior parte dei casi sì. Se usi l’app WhatsApp Business, di solito l’agente può lavorare con lo stesso numero e tu tieni l’app. Lo verifichiamo con te prima dell’ordine.",
+   "tr": "Çoğu durumda evet. WhatsApp Business uygulamasını kullanıyorsanız asistan genellikle aynı numarayla çalışabilir ve uygulamayı kullanmaya devam edersiniz. Bunu siparişten önce sizinle kontrol ederiz."
+  },
+  "waQ3": {
+   "en": "Do customers know they are talking to an AI?",
+   "de": "Wissen Kunden, dass sie mit einer KI schreiben?",
+   "fr": "Les clients savent-ils qu’ils parlent à une IA ?",
+   "es": "¿Saben los clientes que hablan con una IA?",
+   "it": "I clienti sanno di parlare con un’IA?",
+   "tr": "Müşteriler yapay zekâ ile yazıştıklarını biliyor mu?"
+  },
+  "waA3": {
+   "en": "Yes. The agent says so in its first message. In the EU this has been required since August 2026.",
+   "de": "Ja. Der Agent sagt es in seiner ersten Nachricht. In der EU ist das seit August 2026 Pflicht.",
+   "fr": "Oui. L’agent le dit dans son premier message. Dans l’UE, c’est obligatoire depuis août 2026.",
+   "es": "Sí. El agente lo dice en su primer mensaje. En la UE es obligatorio desde agosto de 2026.",
+   "it": "Sì. L’agente lo dice nel primo messaggio. Nell’UE è obbligatorio da agosto 2026.",
+   "tr": "Evet. Asistan bunu ilk mesajında söyler. AB’de bu, Ağustos 2026’dan beri zorunludur."
+  },
+  "waQ4": {
+   "en": "Are there other costs?",
+   "de": "Kommen weitere Kosten dazu?",
+   "fr": "Y a-t-il d’autres frais ?",
+   "es": "¿Hay otros costes?",
+   "it": "Ci sono altri costi?",
+   "tr": "Başka masraf var mı?"
+  },
+  "waA4": {
+   "en": "Above 1,000 replies a month you pay by usage. WhatsApp itself also charges for some messages, for example advertising you send out. We estimate both in your quote.",
+   "de": "Über 1.000 Antworten im Monat zahlen Sie nach Verbrauch. Auch WhatsApp selbst berechnet manche Nachrichten, zum Beispiel Werbung, die Sie verschicken. Beides schätzen wir in Ihrem Angebot.",
+   "fr": "Au-delà de 1 000 réponses par mois, vous payez selon l’usage. WhatsApp facture aussi certains messages, par exemple la publicité que vous envoyez. Nous estimons les deux dans votre devis.",
+   "es": "Por encima de 1.000 respuestas al mes pagas según el uso. WhatsApp también cobra algunos mensajes, por ejemplo la publicidad que envías. Calculamos ambas cosas en tu presupuesto.",
+   "it": "Oltre 1.000 risposte al mese paghi a consumo. Anche WhatsApp fa pagare alcuni messaggi, per esempio la pubblicità che invii. Nel preventivo stimiamo entrambi.",
+   "tr": "Ayda 1.000 yanıtın üstünde kullanıma göre ödersiniz. WhatsApp da bazı mesajları ücretlendirir, örneğin gönderdiğiniz reklamları. İkisini de teklifinizde tahmini olarak belirtiriz."
+  },
+  "waQ5": {
+   "en": "What if the agent does not know the answer?",
+   "de": "Was passiert, wenn der Agent keine Antwort weiß?",
+   "fr": "Que se passe-t-il si l’agent ne connaît pas la réponse ?",
+   "es": "¿Qué pasa si el agente no sabe la respuesta?",
+   "it": "Che cosa succede se l’agente non sa rispondere?",
+   "tr": "Asistan yanıtı bilmezse ne olur?"
+  },
+  "waA5": {
+   "en": "It says so and passes the conversation to you or your team. It is set up not to invent prices or appointments. AI can still make mistakes, so we test it with you before it goes live.",
+   "de": "Dann sagt er das und gibt das Gespräch an Sie oder Ihr Team weiter. Er ist so eingerichtet, dass er keine Preise oder Termine erfindet. Eine KI kann trotzdem Fehler machen, darum testen wir sie mit Ihnen vor dem Start.",
+   "fr": "Il le dit et vous transmet la conversation, à vous ou à votre équipe. Il est configuré pour ne pas inventer de prix ni de rendez-vous. Une IA peut quand même se tromper, c’est pourquoi nous la testons avec vous avant le lancement.",
+   "es": "Lo dice y te pasa la conversación a ti o a tu equipo. Está configurado para no inventar precios ni citas. Aun así, una IA puede equivocarse, por eso la probamos contigo antes de activarla.",
+   "it": "Lo dice e passa la conversazione a te o al tuo team. È configurato per non inventare prezzi o appuntamenti. Un’IA può comunque sbagliare, perciò la proviamo con te prima dell’avvio.",
+   "tr": "Bunu söyler ve konuşmayı size ya da ekibinize aktarır. Fiyat veya randevu uydurmayacak şekilde kurulur. Yapay zekâ yine de hata yapabilir, bu yüzden yayından önce sizinle test ederiz."
+  },
+  "roH": {
+   "en": "Websites, photos and ads from Rostock.",
+   "de": "Webdesign, Fotos und Werbung aus Rostock.",
+   "fr": "Sites web, photos et publicité depuis Rostock.",
+   "es": "Webs, fotos y publicidad desde Rostock.",
+   "it": "Siti web, foto e pubblicità da Rostock.",
+   "tr": "Rostock’tan web sitesi, fotoğraf ve reklam."
+  },
+  "roP": {
+   "en": "ORYX is a studio in Rostock for shops, cafés and small companies. We come to you with the camera and build your logo, website and ads.",
+   "de": "ORYX ist ein Studio in Rostock für Läden, Cafés und kleine Firmen. Wir kommen mit der Kamera zu Ihnen und bauen Logo, Website und Werbung.",
+   "fr": "ORYX est un studio de Rostock pour les commerces, cafés et petites entreprises. Nous venons chez vous avec la caméra et créons votre logo, votre site et vos publicités.",
+   "es": "ORYX es un estudio de Rostock para tiendas, cafés y pequeñas empresas. Vamos a tu local con la cámara y creamos tu logo, tu web y tus anuncios.",
+   "it": "ORYX è uno studio di Rostock per negozi, caffè e piccole imprese. Veniamo da te con la macchina fotografica e creiamo logo, sito e pubblicità.",
+   "tr": "ORYX, Rostock’ta dükkânlar, kafeler ve küçük şirketler için bir stüdyodur. Kameramızla size gelir, logonuzu, web sitenizi ve reklamlarınızı hazırlarız."
+  },
+  "roWh": {
+   "en": "What does your business need?",
+   "de": "Was braucht Ihr Geschäft?",
+   "fr": "De quoi votre entreprise a-t-elle besoin ?",
+   "es": "¿Qué necesita tu negocio?",
+   "it": "Di che cosa ha bisogno la tua attività?",
+   "tr": "İşletmenizin neye ihtiyacı var?"
+  },
+  "roWp": {
+   "en": "You get a fixed price before we start.",
+   "de": "Den Festpreis bekommen Sie, bevor wir anfangen.",
+   "fr": "Vous recevez un prix fixe avant le début.",
+   "es": "Recibes un precio fijo antes de empezar.",
+   "it": "Ricevi un prezzo fisso prima di iniziare.",
+   "tr": "Başlamadan önce sabit fiyat alırsınız."
+  },
+  "ro1": {
+   "en": "A website",
+   "de": "Eine Website",
+   "fr": "Un site web",
+   "es": "Una web",
+   "it": "Un sito web",
+   "tr": "Web sitesi"
+  },
+  "ro1p": {
+   "en": "One page {Website:0}, up to six pages {Website:1}.",
+   "de": "Eine Seite {Website:0}, bis sechs Seiten {Website:1}.",
+   "fr": "Une page {Website:0}, jusqu’à six pages {Website:1}.",
+   "es": "Una página {Website:0}, hasta seis páginas {Website:1}.",
+   "it": "Una pagina {Website:0}, fino a sei pagine {Website:1}.",
+   "tr": "Tek sayfa {=Website:0}’dan, altı sayfaya kadar {=Website:1}’dan başlar."
+  },
+  "ro2": {
+   "en": "Photos at your place",
+   "de": "Fotos bei Ihnen vor Ort",
+   "fr": "Des photos chez vous",
+   "es": "Fotos en tu local",
+   "it": "Foto da te",
+   "tr": "Sizin yerinizde fotoğraf"
+  },
+  "ro2p": {
+   "en": "Products and food {Foto:1}, portraits {Foto:0}. Editing is included.",
+   "de": "Produkte und Speisen {Foto:1}, Porträts {Foto:0}. Bearbeitung inklusive.",
+   "fr": "Produits et plats {Foto:1}, portraits {Foto:0}. Retouche comprise.",
+   "es": "Productos y platos {Foto:1}, retratos {Foto:0}. Edición incluida.",
+   "it": "Prodotti e piatti {Foto:1}, ritratti {Foto:0}. Ritocco incluso.",
+   "tr": "Ürün ve yemek {=Foto:1}’dan, portre {=Foto:0}’dan başlar. Düzenleme dahil."
+  },
+  "ro3": {
+   "en": "Reels for Instagram and TikTok",
+   "de": "Reels für Instagram und TikTok",
+   "fr": "Des reels pour Instagram et TikTok",
+   "es": "Reels para Instagram y TikTok",
+   "it": "Reel per Instagram e TikTok",
+   "tr": "Instagram ve TikTok için reels"
+  },
+  "ro3p": {
+   "en": "Four reels from half a day of filming {Video:1}.",
+   "de": "Vier Reels aus einem halben Drehtag {Video:1}.",
+   "fr": "Quatre reels en une demi-journée de tournage {Video:1}.",
+   "es": "Cuatro reels en media jornada de grabación {Video:1}.",
+   "it": "Quattro reel in mezza giornata di riprese {Video:1}.",
+   "tr": "Yarım günlük çekimden dört reels, {=Video:1}’dan başlar."
+  },
+  "ro4": {
+   "en": "Your Google profile",
+   "de": "Ihr Google-Profil",
+   "fr": "Votre profil Google",
+   "es": "Tu perfil de Google",
+   "it": "Il tuo profilo Google",
+   "tr": "Google profiliniz"
+  },
+  "ro4p": {
+   "en": "Set up for {Marketing:1}, so that people nearby can find you on the map.",
+   "de": "Einrichtung für {Marketing:1}, damit Leute in der Nähe Sie auf der Karte finden.",
+   "fr": "Mise en place pour {Marketing:1}, afin que les gens du quartier vous trouvent sur la carte.",
+   "es": "Configuración por {Marketing:1}, para que la gente de la zona te encuentre en el mapa.",
+   "it": "Configurazione a {Marketing:1}, così chi è in zona ti trova sulla mappa.",
+   "tr": "Kurulum {Marketing:1}. Böylece yakındaki insanlar sizi haritada bulabilir."
+  },
+  "ro5": {
+   "en": "A logo",
+   "de": "Ein Logo",
+   "fr": "Un logo",
+   "es": "Un logo",
+   "it": "Un logo",
+   "tr": "Logo"
+  },
+  "ro5p": {
+   "en": "In every file format you need, {Marke:0}.",
+   "de": "In allen Dateiformaten, die Sie brauchen, {Marke:0}.",
+   "fr": "Dans tous les formats nécessaires, {Marke:0}.",
+   "es": "En todos los formatos que necesitas, {Marke:0}.",
+   "it": "In tutti i formati che ti servono, {Marke:0}.",
+   "tr": "İhtiyacınız olan tüm dosya biçimlerinde, {=Marke:0}’dan başlar."
+  },
+  "roO": {
+   "en": "At your place, in the region",
+   "de": "Bei Ihnen vor Ort, in der Region",
+   "fr": "Chez vous, dans la région",
+   "es": "En tu local, en la región",
+   "it": "Da te, nella regione",
+   "tr": "Bölgede, sizin yerinizde"
+  },
+  "roO1": {
+   "en": "Travel up to 30 km from Rostock is included",
+   "de": "Anfahrt bis 30 km ab Rostock ist inklusive",
+   "fr": "Déplacement compris jusqu’à 30 km de Rostock",
+   "es": "Desplazamiento incluido hasta 30 km desde Rostock",
+   "it": "Trasferta inclusa fino a 30 km da Rostock",
+   "tr": "Rostock’tan 30 km’ye kadar yol dahil"
+  },
+  "roO2": {
+   "en": "For example Warnemünde, Bad Doberan and Graal-Müritz",
+   "de": "Zum Beispiel Warnemünde, Bad Doberan und Graal-Müritz",
+   "fr": "Par exemple Warnemünde, Bad Doberan et Graal-Müritz",
+   "es": "Por ejemplo Warnemünde, Bad Doberan y Graal-Müritz",
+   "it": "Per esempio Warnemünde, Bad Doberan e Graal-Müritz",
+   "tr": "Örneğin Warnemünde, Bad Doberan ve Graal-Müritz"
+  },
+  "roO3": {
+   "en": "Further away €0.50 per km, listed in your quote",
+   "de": "Weiter weg 0,50 € pro km, steht in Ihrem Angebot",
+   "fr": "Au-delà, 0,50 € par km, indiqué dans votre devis",
+   "es": "Más lejos, 0,50 € por km, indicado en tu presupuesto",
+   "it": "Più lontano 0,50 € al km, indicato nel preventivo",
+   "tr": "Daha uzakta km başına 0,50 €, teklifinizde yazar"
+  },
+  "roF": {
+   "en": "What you can count on",
+   "de": "Darauf können Sie sich verlassen",
+   "fr": "Ce sur quoi vous pouvez compter",
+   "es": "Con qué puedes contar",
+   "it": "Su che cosa puoi contare",
+   "tr": "Neye güvenebilirsiniz"
+  },
+  "roF1": {
+   "en": "An answer within 48 hours",
+   "de": "Antwort innerhalb von 48 Stunden",
+   "fr": "Une réponse sous 48 heures",
+   "es": "Respuesta en 48 horas",
+   "it": "Risposta entro 48 ore",
+   "tr": "48 saat içinde yanıt"
+  },
+  "roF2": {
+   "en": "Nothing goes online without your okay",
+   "de": "Nichts geht ohne Ihr Okay online",
+   "fr": "Rien n’est mis en ligne sans votre accord",
+   "es": "Nada se publica sin tu visto bueno",
+   "it": "Niente va online senza il tuo ok",
+   "tr": "Onayınız olmadan hiçbir şey yayına girmez"
+  },
+  "roF3": {
+   "en": "Monthly services can be cancelled monthly",
+   "de": "Monatliche Leistungen sind monatlich kündbar",
+   "fr": "Les services mensuels sont résiliables chaque mois",
+   "es": "Los servicios mensuales se pueden cancelar cada mes",
+   "it": "I servizi mensili si possono disdire ogni mese",
+   "tr": "Aylık hizmetler her ay iptal edilebilir"
+  },
+  "roQ1": {
+   "en": "What does a website from Rostock cost?",
+   "de": "Was kostet eine Website aus Rostock?",
+   "fr": "Combien coûte un site web depuis Rostock ?",
+   "es": "¿Cuánto cuesta una web desde Rostock?",
+   "it": "Quanto costa un sito web da Rostock?",
+   "tr": "Rostock’tan bir web sitesi ne kadar?"
+  },
+  "roA1": {
+   "en": "At ORYX a one-page website is available {Website:0}, a website with up to six pages {Website:1} and an online shop {Website:3}. The fixed price comes before the start.",
+   "de": "Bei ORYX gibt es einen Einseiter {Website:0}, eine Website mit bis zu sechs Seiten {Website:1} und einen Online-Shop {Website:3}. Der Festpreis steht vor dem Start.",
+   "fr": "Chez ORYX, un site d’une page est proposé {Website:0}, un site jusqu’à six pages {Website:1} et une boutique en ligne {Website:3}. Le prix fixe est connu avant le début.",
+   "es": "En ORYX, una web de una página cuesta {Website:0}, una de hasta seis páginas {Website:1} y una tienda online {Website:3}. El precio fijo se acuerda antes de empezar.",
+   "it": "Da ORYX un sito di una pagina costa {Website:0}, un sito fino a sei pagine {Website:1} e un negozio online {Website:3}. Il prezzo fisso arriva prima dell’inizio.",
+   "tr": "ORYX’te tek sayfalık site {=Website:0}’dan, altı sayfaya kadar site {=Website:1}’dan, online mağaza {=Website:3}’dan başlar. Sabit fiyat başlamadan önce belli olur."
+  },
+  "roQ2": {
+   "en": "Do you come to my shop to take photos and film?",
+   "de": "Kommen Sie für Fotos und Videos zu mir ins Geschäft?",
+   "fr": "Venez-vous dans mon commerce pour les photos et vidéos ?",
+   "es": "¿Venís a mi local para hacer fotos y vídeos?",
+   "it": "Venite nel mio negozio per foto e video?",
+   "tr": "Fotoğraf ve video için dükkânıma geliyor musunuz?"
+  },
+  "roA2": {
+   "en": "Yes. We shoot at your place, in Rostock and the area around it. Travel up to 30 km is included.",
+   "de": "Ja. Wir fotografieren und filmen bei Ihnen, in Rostock und Umgebung. Die Anfahrt bis 30 km ist inklusive.",
+   "fr": "Oui. Nous travaillons chez vous, à Rostock et dans les environs. Le déplacement est compris jusqu’à 30 km.",
+   "es": "Sí. Hacemos fotos y grabamos en tu local, en Rostock y alrededores. El desplazamiento está incluido hasta 30 km.",
+   "it": "Sì. Fotografiamo e filmiamo da te, a Rostock e dintorni. La trasferta è inclusa fino a 30 km.",
+   "tr": "Evet. Rostock ve çevresinde sizin yerinizde çekim yaparız. 30 km’ye kadar yol dahildir."
+  },
+  "roQ3": {
+   "en": "Do you also work outside Rostock?",
+   "de": "Arbeiten Sie auch außerhalb von Rostock?",
+   "fr": "Travaillez-vous aussi en dehors de Rostock ?",
+   "es": "¿Trabajáis también fuera de Rostock?",
+   "it": "Lavorate anche fuori Rostock?",
+   "tr": "Rostock dışında da çalışıyor musunuz?"
+  },
+  "roA3": {
+   "en": "Yes, across Europe. Design, websites and ads work remotely. For photos and video we travel, and you see the travel cost in the quote first.",
+   "de": "Ja, in ganz Europa. Design, Websites und Werbung gehen aus der Ferne. Für Fotos und Videos reisen wir an, und die Reisekosten sehen Sie vorher im Angebot.",
+   "fr": "Oui, dans toute l’Europe. Le design, les sites et la publicité se font à distance. Pour les photos et vidéos, nous nous déplaçons, et le coût du trajet figure d’abord dans le devis.",
+   "es": "Sí, en toda Europa. El diseño, las webs y los anuncios se hacen a distancia. Para fotos y vídeo viajamos, y antes ves el coste del viaje en el presupuesto.",
+   "it": "Sì, in tutta Europa. Design, siti e pubblicità si fanno a distanza. Per foto e video ci spostiamo, e il costo del viaggio lo vedi prima nel preventivo.",
+   "tr": "Evet, tüm Avrupa’da. Tasarım, web sitesi ve reklam uzaktan yapılır. Fotoğraf ve video için geliriz, yol masrafını önce teklifte görürsünüz."
   }
  },
  "tools": {

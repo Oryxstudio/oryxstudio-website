@@ -38,6 +38,11 @@ for s in D['services']:
     i = s['key'].lower(); o = s['options'][0]; T['fr_' + i] = {l: plain(o, l, len(s['options']) > 1 or o['from']) for l in LANGS}
     ops = ''.join(f'<li><a href="anfrage.html?leistung={s["key"]}&amp;wahl={n_}">{t(o["name"])}{t({l: plain(o, l, o["from"]) for l in LANGS})}<i></i></a></li>' for n_, o in enumerate(s['options']))
     rows += f'<details class="pr" id="p-{i}"><summary><h3>{t(s["name"])}</h3><span class="from" data-t="fr_{i}">{T["fr_" + i]["en"]}</span></summary><div class="in">{dots(s["points"])}<ul class="ops">{ops}</ul></div></details>\n'
+# {Website:0} in einem Text wird zum Ab-Preis der ersten Zeile von Website in prices.json, {=Website:0} nur zum Betrag
+OPT = {s['key']: s['options'] for s in D['services']}
+def price(m, l): o = OPT[m[2]][int(m[3])]; return money(o['price'], l) if m[1] else plain(o, l, o['from'])
+for v in T.values():
+    for l in LANGS: v[l] = re.sub(r'\{(=?)([\w-]+):(\d)\}', lambda m: price(m, l), v[l])
 einzel = f'''<section class="sec milk on-light" id="einzeln"><div class="wrap">
 <div class="head"><h2 data-t="pxH"></h2><p class="lead" data-t="pxP"></p></div>
 <div class="prs">{rows}</div>
