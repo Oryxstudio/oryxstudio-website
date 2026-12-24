@@ -38,5 +38,6 @@ const cloth=(word,place)=>{const c=new Cloth($('cloth'),{word,hem:.92,place});le
  ORYX.onFrame((dt,now)=>{if(c.ready)p=Math.min(1,p+dt/2.4);c.progress=1-Math.pow(1-p,2);c.tick(dt,now)});document.addEventListener('oryx:lang',()=>c.gl&&c.draw())};
 const top=()=>innerWidth<820?[1.6,.5,.1,.1]:[.8,.47,.3,.66];
 if($('note'))$('note').hidden=LIVE;
-ORYX.req={LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top};
+const loc=()=>({de:'de-DE',en:'en-GB'})[ORYX.lang]||ORYX.lang;
+ORYX.req={LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top,loc};
 }

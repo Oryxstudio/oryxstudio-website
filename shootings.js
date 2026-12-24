@@ -2,7 +2,7 @@
    Public jobs come from the shoot database (approved by ORYX, never with contact data), or from offers.json when it cannot be reached. Each page starts only the parts it has. */
 {
 const FEE=15;
-const {LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top}=ORYX.req;
+const {LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top,loc}=ORYX.req;
 const $=i=>document.getElementById(i);
 
 /* ---------- words ---------- */
@@ -27,10 +27,10 @@ aH:'Apply for this job',aName:'Your name',aMail:'Email',aCity:'Your city',aPort:
 eOk:'We cannot arrange a shoot without this consent.',
 pDh:'ORYX has your job',pDp:'We read it and email you before it appears on the page. Your number:',aDh:'ORYX has your application',aDp:'We email you as soon as there is a decision. Your number:',again:'Post another job',tEx:'Your title',
 faq:[['What does a job cost?','Posting is free. You agree the fee directly with the person who takes the photos. ORYX receives 15% of it, paid by the photographer.'],['Which jobs does ORYX accept?','There must be a real job with a clear subject, place and purpose. Private people and companies are welcome. We decline nude shoots, pictures of children without their parents’ consent and anything unlawful.'],['What does TFP mean?','TFP stands for “time for prints”. Nobody pays a fee. Both sides bring their time and may use the finished pictures. ORYX takes no commission on these.'],['Who sees my contact details?','The page shows only subject, city, date, budget and description. Your contact goes only to the person you choose.'],['Does ORYX take photos too?','Yes. Say in the description that you would like ORYX, and we will contact you directly.']]}};
-/* plain texts go to the shared language switch, which also fills every data-t in the page */
-for(const l in T)ORYX.add({[l]:Object.fromEntries(Object.entries(T[l]).filter(([,v])=>typeof v==='string'))});
+/* all words go to the shared language switch; a further language needs only one more ORYX.add with the same keys */
+ORYX.add(T);
 let L=ORYX.lang;
-const t=k=>T[L][k]??ORYX.t(k);
+const t=ORYX.t;
 
 /* ---------- compositions: format, ground, line, drawing ---------- */
 const G='#354024',N='#1C2313',O='#CFAC7F',M='#4A5733',S='#F0DFC1',B='#765628';
@@ -46,8 +46,8 @@ sonstiges:[1.5,G,S,'0 0 150 100','<circle cx="104" cy="30" r="10"/><path d="M0 8
 const kindOf=k=>KIND[k]?k:'sonstiges';
 const frame=(k,taken)=>{const [r,f,l,v,d]=KIND[kindOf(k)];return `<span class="sh-frame" style="--r:${r};--f:${f};--l:${l}"><svg viewBox="${v}" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg><i class="sh-af"></i>${taken?`<span class="sh-taken">${esc(t('taken'))}</span>`:''}</span>`};
 
-const eur=n=>new Intl.NumberFormat(L==='en'?'en-GB':'de-DE',{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
-const day=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')?new Intl.DateTimeFormat(L==='en'?'en-GB':'de-DE',{day:'numeric',month:'long',year:'numeric'}).format(new Date(s+'T12:00')):t('flex');
+const eur=n=>new Intl.NumberFormat(loc(),{style:'currency',currency:'EUR',maximumFractionDigits:0}).format(n);
+const day=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')?new Intl.DateTimeFormat(loc(),{day:'numeric',month:'long',year:'numeric'}).format(new Date(s+'T12:00')):t('flex');
 const money=b=>b===0?t('free'):b>0?eur(b):t('offers');
 const facts=o=>`<span class="sh-facts"><b>${esc(money(o.budget))}</b><span>${esc(o.city)}</span><span>${esc(day(o.date))}</span>${o.level==='profi'?`<span>${esc(t('lv').profi)}</span>`:''}</span>`;
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
@@ -94,7 +94,7 @@ function drawSheet(){const o=cur,x=o.status==='vergeben',tfp=o.budget===0;
  for(const [i,v] of Object.entries(keep)){const el=$(i);if(el&&sheet.contains(el))typeof v==='boolean'?el.checked=v:el.value=v}
  $('s-close').onclick=()=>sheet.close();const f=$('apply');if(!f)return;
  const me=mine();if(me)for(const [i,k] of [['a-name','name'],['a-mail','mail'],['a-prof','ref']])if(!$(i).value)$(i).value=String(me[k]||'');
- const fee=()=>{const p=$('a-price');if(!p)return;const n=whole(p)?+p.value:0,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(L==='en'?'en-GB':'de-DE',{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('a-fee').textContent=n?t('aPriceH').replace('{f}',q(c)).replace('{n}',q(n-c)):''};
+ const fee=()=>{const p=$('a-price');if(!p)return;const n=whole(p)?+p.value:0,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(loc(),{minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('a-fee').textContent=n?t('aPriceH').replace('{f}',q(c)).replace('{n}',q(n-c)):''};
  fee();f.addEventListener('input',fee);f.addEventListener('submit',apply)}
 async function apply(e){e.preventDefault();if($('a-honey').value||$('a-send').disabled)return;const o=cur,tfp=o.budget===0;
  const rules=[['a-name','a-name-e',filled,'eReq'],['a-mail','a-mail-e',mailOk,'eMail'],['a-prof','a-prof-e',el=>/^P-[A-Z0-9]{6}$/i.test(el.value.trim()),'eProf']];
