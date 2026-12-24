@@ -1,7 +1,6 @@
 /* erzeugt von tools/build.py */
 ORYX.add({
 "de": {
-"navWork": "Projekte",
 "navServices": "Leistungen",
 "navShoots": "Shootings",
 "navPrices": "Preise",
