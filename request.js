@@ -10,14 +10,16 @@ const ref=p=>{const a='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';return p+'-'+[...crypto
 const line=s=>String(s||'').replace(/\s*\n\s*/g,' / ').trim();
 async function deliver(tag,mark,who,rows){
  if(!LIVE){await new Promise(r=>setTimeout(r,500));return}
- const toMail=async()=>{const r=await fetch('https://formsubmit.co/ajax/'+INBOX,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({Aktion:tag,...rows,Name:who.name,Mail:who.email,_subject:`${tag}: ${rows.Titel||rows.Auftragstitel||rows.Leistungen||who.name} (${rows.Ref})`,_template:'table',_replyto:who.email})});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==='false')throw 0};
+ const toMail=async()=>{const r=await fetch('https://formsubmit.co/ajax/'+INBOX,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({Aktion:tag,...rows,Name:who.name,Mail:who.email,_subject:`${tag}: ${rows.Titel||rows.Auftragstitel||rows.Leistungen||who.name} (${rows.Ref})`,_template:'table',_replyto:who.email})});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==='false')throw 0};
  const toHub=async()=>{const p=who.name.trim().split(/\s+/),last=p.slice(1).join(' ');
-  const post=f=>fetch(`https://api-eu1.hsforms.com/submissions/v3/integration/submit/${PORTAL}/${FORM}`,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:Object.entries(f).map(([name,value])=>({name,value})),context:{pageUri:location.href,pageName:document.title}})});
-  const base={firstname:p[0],email:who.email};
-  let r=await post({...base,lastname:last,phone:who.phone||'',...(who.company?{company:who.company}:{}),message:[tag,...Object.entries(rows).map(([k,v])=>`${k}: ${line(v)||'-'}`)].join('\n')});
-  if(r.status===400)r=await post({...base,lastname:`${last} [${mark}]`.trim()});
+  const post=f=>fetch(`https://api-eu1.hsforms.com/submissions/v3/integration/submit/${PORTAL}/${FORM}`,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:Object.entries(f).map(([name,value])=>({name,value})),context:{pageUri:location.href,pageName:document.title}})});
+  const base={firstname:p[0],lastname:`${last} [${mark}]`.trim(),email:who.email};
+  let r=await post({...base,phone:who.phone||'',...(who.company?{company:who.company}:{}),message:[tag,...Object.entries(rows).map(([k,v])=>`${k}: ${line(v)||'-'}`)].join('\n')});
+  if(r.status===400)r=await post(base);
   if(!r.ok)throw 0};
- const done=await Promise.allSettled([toMail(),toHub()]);if(!done.some(x=>x.status==='fulfilled'))throw 0}
+ /* the mail service often needs almost a minute: one confirmed way is enough, keepalive lets the other finish.
+    HubSpot drops fields its form does not have without an error, so the kind of request is always on the last name too */
+ await Promise.any([toMail(),toHub()])}
 /* the shoot database. The key is made to be public: what it may read is decided by the access rules in db/schema.sql. */
 const DB='https://cbkuzeenaihvlnyzqtzt.supabase.co',KEY='sb_publishable_kvbGLwrzK-3BvkEOQkqCHA_wFSZUse7';
 async function db(path,body,token){const r=await fetch(DB+path,{method:body?'POST':'GET',headers:{apikey:KEY,...(token?{Authorization:'Bearer '+token}:{}),...(body?{'Content-Type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});
