@@ -7,7 +7,6 @@ ORYX.add({
 "navTools": "Strumenti gratuiti",
 "navCta": "Richiedi un preventivo",
 "navFree": "Riprese gratuite",
-"navLogin": "Accedi",
 "navLoginL": "Area fotografi",
 "skip": "Vai al contenuto",
 "footAbout": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Con sede a Rostock, in Germania, al lavoro in tutta Europa.",
