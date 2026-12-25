@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "Tüm fiyatlar avro cinsindendir. Başlangıç fiyatları belirtilen kapsam içindir, işe başlamadan önce sabit fiyat alırsınız.",
 "px130": "Yerinizde fotoğraf ve video için yol masrafını önce teklifte görürsünüz.",
 "px131": "Aylık hizmetler her ay iptal edilebilir.",
-"px132": "Çekim ilanı vermek ücretsiz. Fotoğrafçı ücretinin %15’i ORYX’e gider."
+"px132": "Hizmetlerimiz işletmeler, serbest çalışanlar ve kuruluşlar içindir. Bireyler ücretsiz çekim ilanı verebilir.",
+"px133": "Çekim ilanı vermek ücretsiz. Fotoğrafçı ücretinin %15’i ORYX’e gider."
 }
 });

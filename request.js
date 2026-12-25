@@ -11,6 +11,9 @@ const line=s=>String(s||'').replace(/\s*\n\s*/g,' / ').trim();
 let trail=null;
 async function deliver(tag,mark,who,rows){
  trail=null;if(!LIVE){await new Promise(r=>setTimeout(r,500));return}
+ /* first the ORYX database, which keeps every detail. Without its clear yes the request goes by mail and HubSpot as below */
+ try{const r=await fetch(DB+'/functions/v1/request',{method:'POST',signal:AbortSignal.timeout(8000),headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({tag,mark,ref:rows.Ref,who:{name:who.name,email:who.email,phone:who.phone||'',company:who.company||''},rows,page:location.pathname,lang:ORYX.lang})});
+  if(r.ok&&(await r.json()).ok===true){trail={mail:Promise.resolve(),href:''};return}}catch(e){}
  const toMail=async()=>{const r=await fetch('https://formsubmit.co/ajax/'+INBOX,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({Aktion:tag,...rows,Name:who.name,Mail:who.email,_subject:`${tag}: ${rows.Titel||rows.Auftragstitel||rows.Leistungen||who.name} (${rows.Ref})`,_template:'table',_replyto:who.email})});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==='false')throw 0};
  const toHub=async()=>{const p=who.name.trim().split(/\s+/),last=p.slice(1).join(' ');
   const post=f=>fetch(`https://api-eu1.hsforms.com/submissions/v3/integration/submit/${PORTAL}/${FORM}`,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:Object.entries(f).map(([name,value])=>({name,value})),context:{pageUri:location.href,pageName:document.title}})});

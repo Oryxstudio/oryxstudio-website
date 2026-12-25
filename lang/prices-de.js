@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "Alle Preise in Euro. Ab-Preise gelten für den genannten Umfang, den Festpreis bekommen Sie vor dem Start.",
 "px130": "Bei Foto und Video vor Ort sehen Sie die Kosten für die Anfahrt vorher im Angebot.",
 "px131": "Monatliche Leistungen sind monatlich kündbar.",
-"px132": "Shooting-Auftrag einstellen: kostenlos. 15 % des Fotohonorars gehen an ORYX."
+"px132": "Unsere Leistungen richten sich an Unternehmen, Selbstständige und Organisationen. Privatpersonen können kostenlos einen Shooting-Auftrag aufgeben.",
+"px133": "Shooting-Auftrag einstellen: kostenlos. 15 % des Fotohonorars gehen an ORYX."
 }
 });

@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "Todos los precios en euros. Los precios «desde» valen para lo indicado; recibes un precio fijo antes de empezar.",
 "px130": "Para foto y vídeo en tu local, ves antes el coste del desplazamiento en el presupuesto.",
 "px131": "Los servicios mensuales se pueden cancelar cada mes.",
-"px132": "Publicar una sesión: gratis. El 15 % de los honorarios del fotógrafo es para ORYX."
+"px132": "Nuestros servicios son para empresas, autónomos y organizaciones. Los particulares pueden publicar una sesión gratis.",
+"px133": "Publicar una sesión: gratis. El 15 % de los honorarios del fotógrafo es para ORYX."
 }
 });

@@ -1074,32 +1074,38 @@
   "de": [
    "Alle Preise in Euro. Ab-Preise gelten für den genannten Umfang, den Festpreis bekommen Sie vor dem Start.",
    "Bei Foto und Video vor Ort sehen Sie die Kosten für die Anfahrt vorher im Angebot.",
-   "Monatliche Leistungen sind monatlich kündbar."
+   "Monatliche Leistungen sind monatlich kündbar.",
+   "Unsere Leistungen richten sich an Unternehmen, Selbstständige und Organisationen. Privatpersonen können kostenlos einen Shooting-Auftrag aufgeben."
   ],
   "en": [
    "All prices in euros. \"From\" prices cover the scope shown; you get a fixed price before we start.",
    "For photo and video on site, you see the travel cost in the quote first.",
-   "Monthly services can be cancelled monthly."
+   "Monthly services can be cancelled monthly.",
+   "Our services are for businesses, the self-employed and organisations. Private people can post a shoot for free."
   ],
   "fr": [
    "Tous les prix sont en euros. Les prix « dès » valent pour l’étendue indiquée ; vous recevez un prix fixe avant le début.",
    "Pour la photo et la vidéo sur place, le coût du déplacement figure d’abord dans le devis.",
-   "Les services mensuels sont résiliables chaque mois."
+   "Les services mensuels sont résiliables chaque mois.",
+   "Nos services s’adressent aux entreprises, aux indépendants et aux organisations. Les particuliers peuvent publier un shooting gratuitement."
   ],
   "es": [
    "Todos los precios en euros. Los precios «desde» valen para lo indicado; recibes un precio fijo antes de empezar.",
    "Para foto y vídeo en tu local, ves antes el coste del desplazamiento en el presupuesto.",
-   "Los servicios mensuales se pueden cancelar cada mes."
+   "Los servicios mensuales se pueden cancelar cada mes.",
+   "Nuestros servicios son para empresas, autónomos y organizaciones. Los particulares pueden publicar una sesión gratis."
   ],
   "it": [
    "Tutti i prezzi in euro. I prezzi «da» valgono per quanto indicato; ricevi un prezzo fisso prima dell’inizio.",
    "Per foto e video da te, vedi prima il costo della trasferta nel preventivo.",
-   "I servizi mensili si possono disdire ogni mese."
+   "I servizi mensili si possono disdire ogni mese.",
+   "I nostri servizi sono per aziende, lavoratori autonomi e organizzazioni. I privati possono pubblicare uno shooting gratis."
   ],
   "tr": [
    "Tüm fiyatlar avro cinsindendir. Başlangıç fiyatları belirtilen kapsam içindir, işe başlamadan önce sabit fiyat alırsınız.",
    "Yerinizde fotoğraf ve video için yol masrafını önce teklifte görürsünüz.",
-   "Aylık hizmetler her ay iptal edilebilir."
+   "Aylık hizmetler her ay iptal edilebilir.",
+   "Hizmetlerimiz işletmeler, serbest çalışanlar ve kuruluşlar içindir. Bireyler ücretsiz çekim ilanı verebilir."
   ]
  },
  "shootings": {

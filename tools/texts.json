@@ -1889,12 +1889,12 @@
    "tr": "Onayımızdan sonraki 14 gün içinde metinlerinizi, fotoğraflarınızı ve bilgilerinizi gönderin. Aksi hâlde yer sıradaki işletmeye geçer."
   },
   "fwT4": {
-   "en": "The website is ready within 14 days once we have all your texts and photos.",
-   "de": "Die Website ist innerhalb von 14 Tagen fertig, sobald wir alle Texte und Fotos haben.",
-   "fr": "Le site est prêt dans les 14 jours dès que nous avons tous vos textes et photos.",
-   "es": "La web está lista en 14 días desde que tengamos todos tus textos y fotos.",
-   "it": "Il sito è pronto entro 14 giorni da quando abbiamo tutti i testi e le foto.",
-   "tr": "Tüm metin ve fotoğraflar elimize geçtikten sonra site 14 gün içinde hazır olur."
+   "en": "We agree the start date with each business. The website is ready within 14 days of that date, once we have all your texts and photos.",
+   "de": "Den Starttermin vereinbaren wir mit jedem Betrieb. Ab diesem Termin ist die Website innerhalb von 14 Tagen fertig, sobald wir alle Texte und Fotos haben.",
+   "fr": "Nous convenons de la date de début avec chaque entreprise. Le site est prêt dans les 14 jours suivant cette date, dès que nous avons tous vos textes et photos.",
+   "es": "Acordamos la fecha de inicio con cada negocio. La web está lista en los 14 días siguientes a esa fecha, cuando tengamos todos tus textos y fotos.",
+   "it": "Concordiamo la data di inizio con ogni attività. Il sito è pronto entro 14 giorni da quella data, quando abbiamo tutti i testi e le foto.",
+   "tr": "Başlangıç tarihini her işletmeyle birlikte belirleriz. Tüm metin ve fotoğraflar elimize geçmişse site bu tarihten itibaren 14 gün içinde hazır olur."
   },
   "fwT5": {
    "en": "We may show the finished result as our work.",
@@ -3135,6 +3135,22 @@
    "es": "{Marke:1}",
    "it": "{Marke:1}",
    "tr": "{Marke:1}"
+  },
+  "fwB5": {
+   "en": "We agree the start date with each business.",
+   "de": "Den Starttermin vereinbaren wir mit jedem Betrieb.",
+   "fr": "Nous convenons de la date de début avec chaque entreprise.",
+   "es": "Acordamos la fecha de inicio con cada negocio.",
+   "it": "Concordiamo la data di inizio con ogni attività.",
+   "tr": "Başlangıç tarihini her işletmeyle birlikte belirleriz."
+  },
+  "bizOnly": {
+   "en": "Our services are for businesses, the self-employed and organisations.",
+   "de": "Unsere Leistungen richten sich an Unternehmen, Selbstständige und Organisationen.",
+   "fr": "Nos services s’adressent aux entreprises, aux indépendants et aux organisations.",
+   "es": "Nuestros servicios son para empresas, autónomos y organizaciones.",
+   "it": "I nostri servizi sono per aziende, lavoratori autonomi e organizzazioni.",
+   "tr": "Hizmetlerimiz işletmeler, serbest çalışanlar ve kuruluşlar içindir."
   }
  },
  "tools": {

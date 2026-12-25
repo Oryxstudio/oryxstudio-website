@@ -76,7 +76,7 @@ function drawSheet(){const o=cur,x=o.status==='vergeben',tfp=o.budget===0;
  <label class="sh-f"><span>${esc(t('aMsg'))}</span><textarea id="a-msg" maxlength="600"></textarea></label>
  <label class="sh-check"><input type="checkbox" id="a-ok"><span>${esc(t(tfp?'aOkF':'aOk'))} <a href="datenschutz.html">${esc(t('ds'))}</a></span><span class="sh-e" id="a-ok-e" role="alert"></span></label>
  <label class="sh-hp" aria-hidden="true">x<input type="text" id="a-honey" tabindex="-1" autocomplete="off"></label>
- <p class="sh-fail" id="a-fail" role="alert" hidden></p><div><button class="btn" id="a-send">${esc(t('aSend'))}</button></div></form>`}</div>`;
+ <p class="sh-fail" id="a-fail" role="alert" hidden></p><div><button class="btn" id="a-send">${esc(t('aSend'))}</button></div></form>`}<p class="sh-hint"><a href="mailto:hallo@oryxstudio.de?subject=${encodeURIComponent(t('repL')+': '+o.id)}&amp;body=${encodeURIComponent(`https://oryxstudio.de/shootings.html#${o.id}\n\n${t('repR')}: \n\n${t('aName')}: `)}">${esc(t('repL'))}</a></p></div>`;
  for(const [i,v] of Object.entries(keep)){const el=$(i);if(el&&sheet.contains(el))typeof v==='boolean'?el.checked=v:el.value=v}
  $('s-close').onclick=()=>sheet.close();const f=$('apply');if(!f)return;
  const me=mine();if(me)for(const [i,k] of [['a-name','name'],['a-mail','mail'],['a-prof','ref']])if(!$(i).value)$(i).value=String(me[k]||'');
