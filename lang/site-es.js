@@ -7,7 +7,6 @@ ORYX.add({
 "navTools": "Herramientas gratis",
 "navCta": "Pedir presupuesto",
 "navFree": "Grabación gratis",
-"navLogin": "Acceso",
 "navLoginL": "Acceso para fotógrafos",
 "skip": "Ir al contenido",
 "footAbout": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Con base en Rostock, Alemania, y trabajo en toda Europa.",
