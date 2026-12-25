@@ -47,8 +47,14 @@ is "stranger sees no applications" "$(as authenticated $U2 'select count(*) from
 is "photographer cannot change data" "$(as authenticated $U1 "update jobs set title='x'")" "permission denied*"
 is "photographer cannot promote itself" "$(as authenticated $U1 "update photographers set level='profi'")" "permission denied*"
 is "overview" "$(run '{"do":"overview"}')" '*"signed_name": "Anna Test"*'
+run '{"do":"accept","ref":"P-AAAAAA","name":"Anna","email":"a@x.de","level":"talent","city":"Rostock","country":"DE","code":"'$CODE'"}' >/dev/null
+is "a new link keeps the signature" "$(as authenticated $U1 'select count(*) from jobs')" 3
 run '{"do":"block","ref":"P-AAAAAA"}' >/dev/null
 is "blocked loses everything" "$(as authenticated $U1 'select (select count(ref) from photographers)+(select count(*) from contracts)+(select count(*) from applications)+(select count(*) from jobs)')" 2
+run '{"do":"accept","ref":"P-AAAAAA","name":"Anna","email":"a@x.de","level":"talent","city":"Rostock","country":"DE","code":"'$CODE'"}' >/dev/null
+is "back after a block: must sign again" "$(as authenticated $U1 'select (select count(*) from jobs),signed_at is null from photographers')" "2|t"
+is "old signature is kept" "$($P -c 'select signed_name from oryx.old_signatures')" "Anna Test"
+is "old signatures stay hidden" "$(as authenticated $U1 'select * from oryx.old_signatures')" "permission denied*"
 is "unknown photographer is an error" "$(run '{"do":"block","ref":"P-ZZZZZZ"}' 2>&1|head -1)" "*nothing found*"
 is "job without a country is an error" "$(run '{"do":"job","id":"S-NOLAND","title":"x","kind":"auto","city":"Köln"}' 2>&1|head -1)" "*country*"
 exit $fail

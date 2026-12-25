@@ -25,6 +25,11 @@ create table if not exists public.applications(
   status text not null default 'neu' check(status in('neu','gewaehlt','abgelehnt')), created_at timestamptz not null default now(),
   unique(job,photographer));
 
+-- signatures of contracts that ended with a block; no web role can reach this table
+create table if not exists oryx.old_signatures(ref text not null,contract_version text,signed_at timestamptz not null,signed_name text,signed_address text,ended_at timestamptz not null default now());
+alter table oryx.old_signatures enable row level security;
+revoke all on oryx.old_signatures from public,anon,authenticated;
+
 -- who is asking? an accepted photographer, and one with a signed current contract
 create or replace function oryx.me() returns text language sql stable security definer set search_path='' as
 $$select ref from public.photographers where user_id=auth.uid() and status='angenommen'$$;
@@ -88,7 +93,10 @@ grant execute on function public.check_code(text,text),public.link_user(text,tex
 create or replace function oryx.run(b64 text) returns jsonb language plpgsql set search_path='' as $$
 declare a jsonb:=convert_from(decode(b64,'base64'),'UTF8')::jsonb;d text:=a->>'do';n int;
 begin
-  if d='accept' then
+  if d='accept' then  -- back after a block: the old signature moves to the archive, the contract has to be signed again
+    with old as(select ref,contract_version,signed_at,signed_name,signed_address from public.photographers where ref=a->>'ref' and status='gesperrt' and signed_at is not null for update),
+      kept as(insert into oryx.old_signatures(ref,contract_version,signed_at,signed_name,signed_address) select * from old returning ref)
+    update public.photographers p set contract_version=null,signed_at=null,signed_name=null,signed_address=null from kept where p.ref=kept.ref;
     insert into public.photographers(ref,name,email,level,city,country,code_hash,code_until)
     values(a->>'ref',a->>'name',lower(a->>'email'),a->>'level',a->>'city',a->>'country',encode(sha256(convert_to(a->>'code','UTF8')),'hex'),now()+interval '30 days')
     on conflict(ref) do update set name=excluded.name,email=excluded.email,level=excluded.level,city=excluded.city,country=excluded.country,status='angenommen',code_hash=excluded.code_hash,code_until=excluded.code_until;
