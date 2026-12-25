@@ -2439,6 +2439,702 @@
    "es": "Un logo empieza en {=Marke:0}, una página web en {=Website:0} y una aplicación web en {=App:1}. Te decimos el precio fijo de tu proyecto antes de empezar.",
    "it": "Un logo parte da {=Marke:0}, un sito web da {=Website:0} e una web app da {=App:1}. Ti diciamo il prezzo fisso del tuo progetto prima di iniziare.",
    "tr": "Logo {=Marke:0}’dan, web sitesi {=Website:0}’dan, web uygulaması {=App:1}’dan başlar. Projenizin sabit fiyatını başlamadan önce söyleriz."
+  },
+  "navWeb": {
+   "en": "Website prices",
+   "de": "Website-Preise",
+   "fr": "Prix d’un site web",
+   "es": "Precios de webs",
+   "it": "Prezzi dei siti web",
+   "tr": "Web sitesi fiyatları"
+  },
+  "navLogo": {
+   "en": "Logo and identity",
+   "de": "Logo und Identität",
+   "fr": "Logo et identité",
+   "es": "Logo e identidad",
+   "it": "Logo e identità",
+   "tr": "Logo ve kimlik"
+  },
+  "weMore": {
+   "en": "What a website costs",
+   "de": "Was eine Website kostet",
+   "fr": "Combien coûte un site",
+   "es": "Cuánto cuesta una web",
+   "it": "Quanto costa un sito",
+   "tr": "Web sitesi ne kadar?"
+  },
+  "loMore": {
+   "en": "What a logo costs",
+   "de": "Was ein Logo kostet",
+   "fr": "Combien coûte un logo",
+   "es": "Cuánto cuesta un logo",
+   "it": "Quanto costa un logo",
+   "tr": "Logo ne kadar?"
+  },
+  "weH": {
+   "en": "What a website costs.",
+   "de": "Was eine Website kostet.",
+   "fr": "Combien coûte un site web.",
+   "es": "Cuánto cuesta una web.",
+   "it": "Quanto costa un sito web.",
+   "tr": "Web sitesi ne kadar?"
+  },
+  "weP": {
+   "en": "A one-page website at ORYX starts {Website:0}, one with up to six pages {Website:1}. You get a fixed price before we start.",
+   "de": "Bei ORYX gibt es eine Website mit einer Seite {Website:0}, mit bis zu sechs Seiten {Website:1}. Den Festpreis bekommen Sie, bevor wir anfangen.",
+   "fr": "Chez ORYX, un site d’une page est proposé {Website:0}, un site jusqu’à six pages {Website:1}. Vous recevez un prix fixe avant le début.",
+   "es": "En ORYX, una web de una página cuesta {Website:0} y una de hasta seis páginas, {Website:1}. Recibes un precio fijo antes de empezar.",
+   "it": "Da ORYX un sito di una pagina costa {Website:0}, uno fino a sei pagine {Website:1}. Ricevi un prezzo fisso prima di iniziare.",
+   "tr": "ORYX’te tek sayfalık site {=Website:0}’dan, altı sayfaya kadar site {=Website:1}’dan başlar. Başlamadan önce sabit fiyat alırsınız."
+  },
+  "weCta": {
+   "en": "Request a website",
+   "de": "Website anfragen",
+   "fr": "Demander un site",
+   "es": "Pedir una web",
+   "it": "Richiedi un sito",
+   "tr": "Web sitesi isteyin"
+  },
+  "weW": {
+   "en": "Which one fits you?",
+   "de": "Welche passt zu Ihnen?",
+   "fr": "Lequel vous convient ?",
+   "es": "¿Cuál te encaja?",
+   "it": "Quale fa per te?",
+   "tr": "Size hangisi uyar?"
+  },
+  "weWp": {
+   "en": "Choose one and it is already selected in the request.",
+   "de": "Wählen Sie eine aus, dann ist sie in der Anfrage schon angekreuzt.",
+   "fr": "Choisissez, et votre choix est déjà coché dans la demande.",
+   "es": "Elige una y ya estará marcada en la solicitud.",
+   "it": "Scegline uno e sarà già selezionato nella richiesta.",
+   "tr": "Birini seçin, talep formunda hazır işaretli gelir."
+  },
+  "we1": {
+   "en": "One page",
+   "de": "Eine Seite",
+   "fr": "Une page",
+   "es": "Una página",
+   "it": "Una pagina",
+   "tr": "Tek sayfa"
+  },
+  "we1p": {
+   "en": "Everything important on one page, for a café, salon or trade.",
+   "de": "Alles Wichtige auf einer Seite, für Café, Salon oder Handwerk.",
+   "fr": "L’essentiel sur une page, pour un café, un salon ou un artisan.",
+   "es": "Lo importante en una página, para una cafetería, un salón o un oficio.",
+   "it": "L’essenziale in una pagina, per un bar, un salone o un artigiano.",
+   "tr": "Önemli her şey tek sayfada; kafe, salon veya usta için."
+  },
+  "we2": {
+   "en": "Up to six pages",
+   "de": "Bis zu sechs Seiten",
+   "fr": "Jusqu’à six pages",
+   "es": "Hasta seis páginas",
+   "it": "Fino a sei pagine",
+   "tr": "Altı sayfaya kadar"
+  },
+  "we2p": {
+   "en": "When you have several services and want a page for each.",
+   "de": "Wenn Sie mehrere Leistungen haben und jede ihre Seite braucht.",
+   "fr": "Si vous avez plusieurs services et voulez une page pour chacun.",
+   "es": "Si tienes varios servicios y quieres una página para cada uno.",
+   "it": "Se hai più servizi e vuoi una pagina per ognuno.",
+   "tr": "Birden çok hizmetiniz varsa ve her birine sayfa istiyorsanız."
+  },
+  "we3": {
+   "en": "Animation and 3D",
+   "de": "Animation und 3D",
+   "fr": "Animation et 3D",
+   "es": "Animación y 3D",
+   "it": "Animazione e 3D",
+   "tr": "Animasyon ve 3D"
+  },
+  "we3p": {
+   "en": "For brands that want to be remembered.",
+   "de": "Für Marken, die in Erinnerung bleiben wollen.",
+   "fr": "Pour les marques qui veulent rester en mémoire.",
+   "es": "Para marcas que quieren quedarse en la memoria.",
+   "it": "Per i marchi che vogliono farsi ricordare.",
+   "tr": "Akılda kalmak isteyen markalar için."
+  },
+  "we4": {
+   "en": "Online shop",
+   "de": "Online-Shop",
+   "fr": "Boutique en ligne",
+   "es": "Tienda online",
+   "it": "Negozio online",
+   "tr": "Online mağaza"
+  },
+  "we4p": {
+   "en": "Products, cart and payment.",
+   "de": "Produkte, Warenkorb und Bezahlung.",
+   "fr": "Produits, panier et paiement.",
+   "es": "Productos, carrito y pago.",
+   "it": "Prodotti, carrello e pagamento.",
+   "tr": "Ürünler, sepet ve ödeme."
+  },
+  "we5": {
+   "en": "Care and updates",
+   "de": "Pflege und Updates",
+   "fr": "Maintenance et mises à jour",
+   "es": "Mantenimiento y cambios",
+   "it": "Manutenzione e aggiornamenti",
+   "tr": "Bakım ve güncelleme"
+  },
+  "we5p": {
+   "en": "Optional, and you can cancel monthly.",
+   "de": "Freiwillig und monatlich kündbar.",
+   "fr": "Facultatif et résiliable chaque mois.",
+   "es": "Opcional, y se cancela mes a mes.",
+   "it": "Facoltativa, con disdetta mensile.",
+   "tr": "İsteğe bağlı, her ay iptal edilebilir."
+  },
+  "weIn": {
+   "en": "What is included",
+   "de": "Das ist enthalten",
+   "fr": "Ce qui est compris",
+   "es": "Qué incluye",
+   "it": "Cosa è incluso",
+   "tr": "Neler dahil"
+  },
+  "weIn1": {
+   "en": "A design made for you, no template builder",
+   "de": "Ein eigenes Design, kein Baukasten",
+   "fr": "Un design fait pour vous, sans modèle préfabriqué",
+   "es": "Un diseño hecho para ti, sin plantillas",
+   "it": "Un design fatto per te, senza modelli pronti",
+   "tr": "Size özel tasarım, hazır şablon yok"
+  },
+  "weIn2": {
+   "en": "Fast on phone and computer",
+   "de": "Schnell auf Handy und Computer",
+   "fr": "Rapide sur téléphone et ordinateur",
+   "es": "Rápida en móvil y ordenador",
+   "it": "Veloce su telefono e computer",
+   "tr": "Telefonda ve bilgisayarda hızlı"
+  },
+  "weIn3": {
+   "en": "A form for contact or bookings",
+   "de": "Ein Formular für Kontakt oder Buchungen",
+   "fr": "Un formulaire de contact ou de réservation",
+   "es": "Un formulario de contacto o reservas",
+   "it": "Un modulo per contatti o prenotazioni",
+   "tr": "İletişim veya rezervasyon formu"
+  },
+  "weIn4": {
+   "en": "A walkthrough after handover",
+   "de": "Eine Einweisung nach der Übergabe",
+   "fr": "Une prise en main après la livraison",
+   "es": "Una explicación tras la entrega",
+   "it": "Una spiegazione dopo la consegna",
+   "tr": "Teslimden sonra kullanım anlatımı"
+  },
+  "weEx": {
+   "en": "What is extra",
+   "de": "Das kommt dazu",
+   "fr": "Ce qui s’ajoute",
+   "es": "Qué va aparte",
+   "it": "Cosa si aggiunge",
+   "tr": "Ek olarak"
+  },
+  "weEx1": {
+   "en": "Your domain and hosting, paid by you directly to the provider",
+   "de": "Domain und Hosting, die Sie direkt beim Anbieter zahlen",
+   "fr": "Le nom de domaine et l’hébergement, payés directement au fournisseur",
+   "es": "El dominio y el alojamiento, que pagas directamente al proveedor",
+   "it": "Dominio e hosting, che paghi direttamente al fornitore",
+   "tr": "Alan adı ve barındırma; ücretini doğrudan sağlayıcıya ödersiniz"
+  },
+  "weEx2": {
+   "en": "New photos and videos, if you need them",
+   "de": "Neue Fotos und Videos, wenn Sie welche brauchen",
+   "fr": "De nouvelles photos et vidéos, si besoin",
+   "es": "Fotos y vídeos nuevos, si los necesitas",
+   "it": "Nuove foto e nuovi video, se ti servono",
+   "tr": "Gerekirse yeni fotoğraf ve videolar"
+  },
+  "weEx3": {
+   "en": "Legal texts such as the privacy policy, from your lawyer or a legal text service",
+   "de": "Rechtstexte wie die Datenschutzerklärung, von Ihrem Anwalt oder einem Anbieter für Rechtstexte",
+   "fr": "Les textes juridiques, comme la politique de confidentialité, par votre avocat ou un service spécialisé",
+   "es": "Los textos legales, como la política de privacidad, de tu abogado o de un servicio especializado",
+   "it": "I testi legali, come l’informativa sulla privacy, dal tuo avvocato o da un servizio specializzato",
+   "tr": "Gizlilik politikası gibi hukuki metinler; avukatınızdan veya bu işi yapan bir hizmetten"
+  },
+  "weHw": {
+   "en": "From first message to launch.",
+   "de": "Von der ersten Nachricht bis online.",
+   "fr": "Du premier message à la mise en ligne.",
+   "es": "Del primer mensaje a la publicación.",
+   "it": "Dal primo messaggio alla pubblicazione.",
+   "tr": "İlk mesajdan yayına."
+  },
+  "weS1h": {
+   "en": "Request",
+   "de": "Anfrage",
+   "fr": "Demande",
+   "es": "Solicitud",
+   "it": "Richiesta",
+   "tr": "Talep"
+  },
+  "weS1": {
+   "en": "You tell us what the website should do. You get an answer within 48 hours.",
+   "de": "Sie sagen uns, was die Website leisten soll. Die Antwort kommt innerhalb von 48 Stunden.",
+   "fr": "Vous nous dites à quoi doit servir le site. Réponse sous 48 heures.",
+   "es": "Nos cuentas para qué quieres la web. Respondemos en 48 horas.",
+   "it": "Ci dici a cosa deve servire il sito. Rispondiamo entro 48 ore.",
+   "tr": "Sitenin ne yapmasını istediğinizi yazarsınız. 48 saat içinde yanıt alırsınız."
+  },
+  "weS2h": {
+   "en": "Fixed price",
+   "de": "Festpreis",
+   "fr": "Prix fixe",
+   "es": "Precio fijo",
+   "it": "Prezzo fisso",
+   "tr": "Sabit fiyat"
+  },
+  "weS2": {
+   "en": "The quote says what you get, what it costs and when it is ready.",
+   "de": "Im Angebot steht, was Sie bekommen, was es kostet und wann es fertig ist.",
+   "fr": "Le devis indique ce que vous recevez, le prix et la date.",
+   "es": "El presupuesto dice qué recibes, cuánto cuesta y cuándo está listo.",
+   "it": "Il preventivo dice cosa ricevi, quanto costa e quando è pronto.",
+   "tr": "Teklifte ne alacağınız, fiyatı ve ne zaman biteceği yazar."
+  },
+  "weS3h": {
+   "en": "Build",
+   "de": "Umsetzung",
+   "fr": "Création",
+   "es": "Desarrollo",
+   "it": "Realizzazione",
+   "tr": "Yapım"
+  },
+  "weS3": {
+   "en": "You see the design first and tell us what to change.",
+   "de": "Sie sehen zuerst das Design und sagen, was anders sein soll.",
+   "fr": "Vous voyez d’abord le design et dites ce qu’il faut changer.",
+   "es": "Primero ves el diseño y nos dices qué cambiar.",
+   "it": "Prima vedi il design e ci dici cosa cambiare.",
+   "tr": "Önce tasarımı görür, neyin değişeceğini söylersiniz."
+  },
+  "weS4h": {
+   "en": "Launch",
+   "de": "Online",
+   "fr": "Mise en ligne",
+   "es": "Publicación",
+   "it": "Pubblicazione",
+   "tr": "Yayın"
+  },
+  "weS4": {
+   "en": "The website goes online only when you say yes.",
+   "de": "Die Website geht erst online, wenn Sie Ja sagen.",
+   "fr": "Le site n’est mis en ligne que lorsque vous dites oui.",
+   "es": "La web se publica solo cuando dices que sí.",
+   "it": "Il sito va online solo quando dici di sì.",
+   "tr": "Site ancak siz evet deyince yayına girer."
+  },
+  "weF": {
+   "en": "One page, free.",
+   "de": "Eine Seite, gratis.",
+   "fr": "Une page, gratuite.",
+   "es": "Una página, gratis.",
+   "it": "Una pagina, gratis.",
+   "tr": "Tek sayfa, ücretsiz."
+  },
+  "weFp": {
+   "en": "ORYX is new and builds 5 one-page websites for free, for the first businesses that sign up.",
+   "de": "ORYX ist neu und baut 5 One-Page-Websites kostenlos, für die ersten Betriebe, die sich anmelden.",
+   "fr": "ORYX est nouveau et crée gratuitement 5 sites d’une page pour les premières entreprises inscrites.",
+   "es": "ORYX es nuevo y crea gratis 5 webs de una página para los primeros negocios que se apunten.",
+   "it": "ORYX è nuovo e realizza gratis 5 siti di una pagina per le prime attività che si iscrivono.",
+   "tr": "ORYX yeni ve ilk kaydolan işletmelere 5 tek sayfalık siteyi ücretsiz yapıyor."
+  },
+  "weQ1": {
+   "en": "What does a website cost for a small business?",
+   "de": "Was kostet eine Website für ein kleines Unternehmen?",
+   "fr": "Combien coûte un site pour une petite entreprise ?",
+   "es": "¿Cuánto cuesta una web para un negocio pequeño?",
+   "it": "Quanto costa un sito per una piccola attività?",
+   "tr": "Küçük bir işletme için web sitesi ne kadar?"
+  },
+  "weA1": {
+   "en": "At ORYX a one-page website starts {Website:0}, a website with up to six pages {Website:1} and an online shop {Website:3}. The price depends on the number of pages, the functions and whether texts and photos already exist.",
+   "de": "Bei ORYX gibt es eine Website mit einer Seite {Website:0}, mit bis zu sechs Seiten {Website:1} und einen Online-Shop {Website:3}. Der Preis hängt von der Zahl der Seiten, den Funktionen und davon ab, ob Texte und Fotos schon da sind.",
+   "fr": "Chez ORYX, un site d’une page est proposé {Website:0}, un site jusqu’à six pages {Website:1} et une boutique en ligne {Website:3}. Le prix dépend du nombre de pages, des fonctions et des textes et photos déjà disponibles.",
+   "es": "En ORYX, una web de una página cuesta {Website:0}, una de hasta seis páginas {Website:1} y una tienda online {Website:3}. El precio depende del número de páginas, de las funciones y de si ya hay textos y fotos.",
+   "it": "Da ORYX un sito di una pagina costa {Website:0}, uno fino a sei pagine {Website:1} e un negozio online {Website:3}. Il prezzo dipende dal numero di pagine, dalle funzioni e dal fatto che testi e foto ci siano già.",
+   "tr": "ORYX’te tek sayfalık site {=Website:0}’dan, altı sayfaya kadar site {=Website:1}’dan, online mağaza {=Website:3}’dan başlar. Fiyat; sayfa sayısına, işlevlere, metin ve fotoğrafların hazır olup olmadığına bağlıdır."
+  },
+  "weQ2": {
+   "en": "What does a website cost per month?",
+   "de": "Was kostet eine Website im Monat?",
+   "fr": "Combien coûte un site par mois ?",
+   "es": "¿Cuánto cuesta una web al mes?",
+   "it": "Quanto costa un sito al mese?",
+   "tr": "Web sitesinin aylık masrafı ne kadar?"
+  },
+  "weA2": {
+   "en": "You pay domain and hosting directly to the provider. Care by ORYX is optional and starts {Website:4}. Without it you pay only when you order a change.",
+   "de": "Domain und Hosting zahlen Sie direkt beim Anbieter. Die Pflege durch ORYX ist freiwillig und kostet {Website:4}. Ohne Pflege zahlen Sie nur, wenn Sie eine Änderung beauftragen.",
+   "fr": "Vous payez le domaine et l’hébergement directement au fournisseur. La maintenance par ORYX est facultative et proposée {Website:4}. Sans elle, vous ne payez que les changements que vous commandez.",
+   "es": "El dominio y el alojamiento los pagas directamente al proveedor. El mantenimiento de ORYX es opcional y cuesta {Website:4}. Sin él, solo pagas los cambios que encargues.",
+   "it": "Dominio e hosting li paghi direttamente al fornitore. La manutenzione di ORYX è facoltativa e costa {Website:4}. Senza, paghi solo le modifiche che ordini.",
+   "tr": "Alan adı ve barındırmayı doğrudan sağlayıcıya ödersiniz. ORYX bakımı isteğe bağlıdır ve aylık {=Website:4}’dan başlar. Bakım almazsanız yalnızca istediğiniz değişiklikler için ödersiniz."
+  },
+  "weQ3": {
+   "en": "How long does a website take?",
+   "de": "Wie lange dauert eine Website?",
+   "fr": "Combien de temps faut-il pour un site ?",
+   "es": "¿Cuánto se tarda en hacer una web?",
+   "it": "Quanto tempo serve per un sito?",
+   "tr": "Web sitesi ne kadar sürede biter?"
+  },
+  "weA3": {
+   "en": "That depends on its size and on how quickly your texts and photos arrive. The date is in your quote before you order.",
+   "de": "Das hängt vom Umfang ab und davon, wie schnell Ihre Texte und Fotos da sind. Der Termin steht im Angebot, bevor Sie beauftragen.",
+   "fr": "Cela dépend de la taille du site et de la rapidité avec laquelle vos textes et photos arrivent. La date figure dans le devis avant la commande.",
+   "es": "Depende del tamaño y de lo rápido que lleguen tus textos y fotos. La fecha está en el presupuesto antes de que encargues nada.",
+   "it": "Dipende dalle dimensioni e da quanto in fretta arrivano testi e foto. La data è nel preventivo, prima dell’ordine.",
+   "tr": "Kapsama ve metin ile fotoğrafların ne kadar hızlı geldiğine bağlıdır. Tarih, sipariş vermeden önce teklifte yazar."
+  },
+  "weQ4": {
+   "en": "Can the website have several languages?",
+   "de": "Kann die Website mehrere Sprachen haben?",
+   "fr": "Le site peut-il être en plusieurs langues ?",
+   "es": "¿Puede tener la web varios idiomas?",
+   "it": "Il sito può avere più lingue?",
+   "tr": "Site birden çok dilde olabilir mi?"
+  },
+  "weA4": {
+   "en": "Yes. Each language gets its own pages, so that search engines can find them. Tell us the languages in your request, and the quote includes them.",
+   "de": "Ja. Jede Sprache bekommt eigene Seiten, damit Suchmaschinen sie finden können. Nennen Sie die Sprachen in der Anfrage, dann stehen sie im Angebot.",
+   "fr": "Oui. Chaque langue a ses propres pages, pour que les moteurs de recherche puissent les trouver. Indiquez les langues dans la demande, et le devis les comprendra.",
+   "es": "Sí. Cada idioma tiene sus propias páginas, para que los buscadores puedan encontrarlas. Di los idiomas en la solicitud y estarán en el presupuesto.",
+   "it": "Sì. Ogni lingua ha le sue pagine, così i motori di ricerca possono trovarle. Indica le lingue nella richiesta e saranno nel preventivo.",
+   "tr": "Evet. Arama motorları bulabilsin diye her dilin kendi sayfaları olur. Dilleri talepte yazın, teklife ekleyelim."
+  },
+  "weQ5": {
+   "en": "Will my website be number one on Google?",
+   "de": "Komme ich mit der Website bei Google auf Platz eins?",
+   "fr": "Mon site sera-t-il premier sur Google ?",
+   "es": "¿Mi web saldrá la primera en Google?",
+   "it": "Il mio sito sarà primo su Google?",
+   "tr": "Sitem Google’da birinci sırada çıkar mı?"
+  },
+  "weA5": {
+   "en": "Nobody can promise that. We build the website so that Google and AI services can read it well: clear titles, fast pages and answers to the questions your customers ask.",
+   "de": "Das kann niemand versprechen. Wir bauen die Website so, dass Google und KI-Dienste sie gut lesen können: klare Titel, schnelle Seiten und Antworten auf die Fragen Ihrer Kunden.",
+   "fr": "Personne ne peut le promettre. Nous créons le site pour que Google et les services d’IA le lisent bien : titres clairs, pages rapides et réponses aux questions de vos clients.",
+   "es": "Nadie puede prometerlo. Hacemos la web para que Google y los servicios de IA la lean bien: títulos claros, páginas rápidas y respuestas a lo que preguntan tus clientes.",
+   "it": "Nessuno può prometterlo. Costruiamo il sito in modo che Google e i servizi di IA lo leggano bene: titoli chiari, pagine veloci e risposte alle domande dei tuoi clienti.",
+   "tr": "Bunu kimse vaat edemez. Siteyi Google ve yapay zekâ servisleri iyi okusun diye kurarız: net başlıklar, hızlı sayfalar ve müşterilerinizin sorularına yanıtlar."
+  },
+  "loH": {
+   "en": "What a logo costs.",
+   "de": "Was ein Logo kostet.",
+   "fr": "Combien coûte un logo.",
+   "es": "Cuánto cuesta un logo.",
+   "it": "Quanto costa un logo.",
+   "tr": "Logo ne kadar?"
+  },
+  "loP": {
+   "en": "A logo at ORYX starts {Marke:0}, a full visual identity {Marke:1}. You get a fixed price before we start.",
+   "de": "Bei ORYX gibt es ein Logo {Marke:0}, eine komplette visuelle Identität {Marke:1}. Den Festpreis bekommen Sie, bevor wir anfangen.",
+   "fr": "Chez ORYX, un logo est proposé {Marke:0}, une identité visuelle complète {Marke:1}. Vous recevez un prix fixe avant le début.",
+   "es": "En ORYX, un logo cuesta {Marke:0} y una identidad visual completa, {Marke:1}. Recibes un precio fijo antes de empezar.",
+   "it": "Da ORYX un logo costa {Marke:0}, un’identità visiva completa {Marke:1}. Ricevi un prezzo fisso prima di iniziare.",
+   "tr": "ORYX’te logo {=Marke:0}’dan, tam görsel kimlik {=Marke:1}’dan başlar. Başlamadan önce sabit fiyat alırsınız."
+  },
+  "loCta": {
+   "en": "Request a logo",
+   "de": "Logo anfragen",
+   "fr": "Demander un logo",
+   "es": "Pedir un logo",
+   "it": "Richiedi un logo",
+   "tr": "Logo isteyin"
+  },
+  "loL": {
+   "en": "A logo",
+   "de": "Ein Logo",
+   "fr": "Un logo",
+   "es": "Un logo",
+   "it": "Un logo",
+   "tr": "Logo"
+  },
+  "loL0": {
+   "en": "For a start, or when only the sign is missing.",
+   "de": "Für den Start, oder wenn nur das Zeichen fehlt.",
+   "fr": "Pour démarrer, ou s’il ne manque que le signe.",
+   "es": "Para empezar, o si solo falta el símbolo.",
+   "it": "Per iniziare, o se manca solo il segno.",
+   "tr": "Başlangıç için veya yalnızca işaret eksikse."
+  },
+  "loL1": {
+   "en": "Three drafts to choose from",
+   "de": "Drei Entwürfe zur Auswahl",
+   "fr": "Trois propositions au choix",
+   "es": "Tres propuestas para elegir",
+   "it": "Tre proposte tra cui scegliere",
+   "tr": "Seçebileceğiniz üç taslak"
+  },
+  "loL2": {
+   "en": "Two rounds of changes",
+   "de": "Zwei Korrekturrunden",
+   "fr": "Deux séries de modifications",
+   "es": "Dos rondas de cambios",
+   "it": "Due giri di modifiche",
+   "tr": "İki düzeltme turu"
+  },
+  "loL3": {
+   "en": "All formats for web, print and social media",
+   "de": "Alle Formate für Web, Druck und Social Media",
+   "fr": "Tous les formats pour le web, l’impression et les réseaux",
+   "es": "Todos los formatos para web, impresión y redes",
+   "it": "Tutti i formati per web, stampa e social",
+   "tr": "Web, baskı ve sosyal medya için tüm biçimler"
+  },
+  "loI": {
+   "en": "A visual identity",
+   "de": "Eine visuelle Identität",
+   "fr": "Une identité visuelle",
+   "es": "Una identidad visual",
+   "it": "Un’identità visiva",
+   "tr": "Görsel kimlik"
+  },
+  "loI0": {
+   "en": "When everything should look like one brand.",
+   "de": "Wenn alles nach einer Marke aussehen soll.",
+   "fr": "Quand tout doit ressembler à une seule marque.",
+   "es": "Cuando todo debe parecer una sola marca.",
+   "it": "Quando tutto deve sembrare un solo marchio.",
+   "tr": "Her şey tek bir marka gibi görünsün diye."
+  },
+  "loI1": {
+   "en": "Everything that belongs to the logo",
+   "de": "Alles, was zum Logo gehört",
+   "fr": "Tout ce qui est compris avec le logo",
+   "es": "Todo lo que incluye el logo",
+   "it": "Tutto ciò che è compreso nel logo",
+   "tr": "Logoya dahil olan her şey"
+  },
+  "loI2": {
+   "en": "Colours and typefaces",
+   "de": "Farben und Schriften",
+   "fr": "Couleurs et typographies",
+   "es": "Colores y tipografías",
+   "it": "Colori e caratteri",
+   "tr": "Renkler ve yazı tipleri"
+  },
+  "loI3": {
+   "en": "Templates for posts and documents",
+   "de": "Vorlagen für Posts und Dokumente",
+   "fr": "Modèles pour posts et documents",
+   "es": "Plantillas para publicaciones y documentos",
+   "it": "Modelli per post e documenti",
+   "tr": "Gönderi ve belge şablonları"
+  },
+  "loI4": {
+   "en": "A brand guide, so that others can use it correctly",
+   "de": "Ein Markenhandbuch, damit auch andere es richtig nutzen",
+   "fr": "Un guide de marque, pour que d’autres l’utilisent bien",
+   "es": "Un manual de marca, para que otros lo usen bien",
+   "it": "Un manuale del marchio, così anche altri lo usano bene",
+   "tr": "Başkaları da doğru kullansın diye marka rehberi"
+  },
+  "loHw": {
+   "en": "From idea to finished files.",
+   "de": "Von der Idee zu fertigen Dateien.",
+   "fr": "De l’idée aux fichiers finis.",
+   "es": "De la idea a los archivos listos.",
+   "it": "Dall’idea ai file pronti.",
+   "tr": "Fikirden hazır dosyalara."
+  },
+  "loS1h": {
+   "en": "Tell us",
+   "de": "Erzählen",
+   "fr": "Raconter",
+   "es": "Contar",
+   "it": "Raccontare",
+   "tr": "Anlatın"
+  },
+  "loS1": {
+   "en": "Who you are, who your customers are and what you like.",
+   "de": "Wer Sie sind, wer Ihre Kunden sind und was Ihnen gefällt.",
+   "fr": "Qui vous êtes, qui sont vos clients et ce que vous aimez.",
+   "es": "Quién eres, quiénes son tus clientes y qué te gusta.",
+   "it": "Chi sei, chi sono i tuoi clienti e cosa ti piace.",
+   "tr": "Kim olduğunuzu, müşterilerinizi ve neleri sevdiğinizi."
+  },
+  "loS2h": {
+   "en": "Three drafts",
+   "de": "Drei Entwürfe",
+   "fr": "Trois propositions",
+   "es": "Tres propuestas",
+   "it": "Tre proposte",
+   "tr": "Üç taslak"
+  },
+  "loS2": {
+   "en": "You see three different directions and can compare them at your own pace.",
+   "de": "Sie sehen drei verschiedene Richtungen und vergleichen sie in Ruhe.",
+   "fr": "Vous voyez trois directions différentes et les comparez à votre rythme.",
+   "es": "Ves tres direcciones distintas y las comparas con calma.",
+   "it": "Vedi tre direzioni diverse e le confronti con calma.",
+   "tr": "Üç farklı yön görür, acele etmeden karşılaştırırsınız."
+  },
+  "loS3h": {
+   "en": "Changes",
+   "de": "Korrekturen",
+   "fr": "Modifications",
+   "es": "Cambios",
+   "it": "Modifiche",
+   "tr": "Düzeltmeler"
+  },
+  "loS3": {
+   "en": "You choose one, and we refine it in two rounds.",
+   "de": "Sie wählen eine, und wir feilen in zwei Runden daran.",
+   "fr": "Vous en choisissez une, et nous l’affinons en deux séries.",
+   "es": "Eliges una y la afinamos en dos rondas.",
+   "it": "Ne scegli una e la perfezioniamo in due giri.",
+   "tr": "Birini seçersiniz, iki turda geliştiririz."
+  },
+  "loS4h": {
+   "en": "Files",
+   "de": "Dateien",
+   "fr": "Fichiers",
+   "es": "Archivos",
+   "it": "File",
+   "tr": "Dosyalar"
+  },
+  "loS4": {
+   "en": "You get every format, ready for printers and websites.",
+   "de": "Sie bekommen alle Formate, fertig für Druckerei und Website.",
+   "fr": "Vous recevez tous les formats, prêts pour l’imprimeur et le site.",
+   "es": "Recibes todos los formatos, listos para imprenta y web.",
+   "it": "Ricevi tutti i formati, pronti per la tipografia e il sito.",
+   "tr": "Matbaa ve web sitesi için hazır tüm biçimleri alırsınız."
+  },
+  "loQ1": {
+   "en": "What does a logo cost for a small business?",
+   "de": "Was kostet ein Logo für ein kleines Unternehmen?",
+   "fr": "Combien coûte un logo pour une petite entreprise ?",
+   "es": "¿Cuánto cuesta un logo para un negocio pequeño?",
+   "it": "Quanto costa un logo per una piccola attività?",
+   "tr": "Küçük bir işletme için logo ne kadar?"
+  },
+  "loA1": {
+   "en": "At ORYX a logo starts {Marke:0}. That includes three drafts, two rounds of changes and all file formats. A visual identity with colours, typefaces, templates and a brand guide starts {Marke:1}.",
+   "de": "Bei ORYX gibt es ein Logo {Marke:0}. Darin sind drei Entwürfe, zwei Korrekturrunden und alle Dateiformate. Eine visuelle Identität mit Farben, Schriften, Vorlagen und Markenhandbuch gibt es {Marke:1}.",
+   "fr": "Chez ORYX, un logo est proposé {Marke:0}, avec trois propositions, deux séries de modifications et tous les formats de fichier. Une identité visuelle avec couleurs, typographies, modèles et guide de marque est proposée {Marke:1}.",
+   "es": "En ORYX, un logo cuesta {Marke:0}, con tres propuestas, dos rondas de cambios y todos los formatos de archivo. Una identidad visual con colores, tipografías, plantillas y manual de marca cuesta {Marke:1}.",
+   "it": "Da ORYX un logo costa {Marke:0}, con tre proposte, due giri di modifiche e tutti i formati. Un’identità visiva con colori, caratteri, modelli e manuale del marchio costa {Marke:1}.",
+   "tr": "ORYX’te logo {=Marke:0}’dan başlar; üç taslak, iki düzeltme turu ve tüm dosya biçimleri dahildir. Renkler, yazı tipleri, şablonlar ve marka rehberiyle görsel kimlik {=Marke:1}’dan başlar."
+  },
+  "loQ2": {
+   "en": "What is the difference between a logo and a visual identity?",
+   "de": "Was ist der Unterschied zwischen Logo und visueller Identität?",
+   "fr": "Quelle est la différence entre un logo et une identité visuelle ?",
+   "es": "¿Qué diferencia hay entre un logo y una identidad visual?",
+   "it": "Che differenza c’è tra un logo e un’identità visiva?",
+   "tr": "Logo ile görsel kimlik arasındaki fark nedir?"
+  },
+  "loA2": {
+   "en": "The logo is the sign. The identity is everything around it: colours, typefaces, image style and templates. With an identity, your posts, menu and website look like they belong together.",
+   "de": "Das Logo ist das Zeichen. Die Identität ist alles darum herum: Farben, Schriften, Bildstil und Vorlagen. Mit ihr passen Posts, Karte und Website zusammen.",
+   "fr": "Le logo est le signe. L’identité est tout ce qui l’entoure : couleurs, typographies, style d’image et modèles. Grâce à elle, vos posts, votre carte et votre site vont ensemble.",
+   "es": "El logo es el símbolo. La identidad es todo lo que lo rodea: colores, tipografías, estilo de imagen y plantillas. Con ella, tus publicaciones, tu carta y tu web van juntas.",
+   "it": "Il logo è il segno. L’identità è tutto ciò che lo circonda: colori, caratteri, stile delle immagini e modelli. Con lei post, menù e sito stanno bene insieme.",
+   "tr": "Logo işarettir. Kimlik ise çevresindeki her şeydir: renkler, yazı tipleri, görsel stil ve şablonlar. Kimlikle gönderileriniz, menünüz ve siteniz birbirine uyar."
+  },
+  "loQ3": {
+   "en": "Can you renew my old logo?",
+   "de": "Können Sie mein altes Logo erneuern?",
+   "fr": "Pouvez-vous rénover mon ancien logo ?",
+   "es": "¿Podéis renovar mi logo antiguo?",
+   "it": "Potete rinnovare il mio vecchio logo?",
+   "tr": "Eski logomu yenileyebilir misiniz?"
+  },
+  "loA3": {
+   "en": "Yes. Tell us about it in your request and what should stay. You then get a price for the renewal.",
+   "de": "Ja. Beschreiben Sie es in der Anfrage und sagen Sie, was bleiben soll. Dann bekommen Sie einen Preis für die Erneuerung.",
+   "fr": "Oui. Décrivez-le dans votre demande et dites ce qui doit rester. Vous recevez ensuite un prix pour la rénovation.",
+   "es": "Sí. Cuéntalo en la solicitud y di qué debe quedarse. Después recibes un precio por la renovación.",
+   "it": "Sì. Scrivilo nella richiesta e dicci cosa deve restare. Poi ricevi un prezzo per il rinnovo.",
+   "tr": "Evet. Talepte yazın ve neyin kalması gerektiğini söyleyin. Sonra yenileme için fiyat alırsınız."
+  },
+  "loQ4": {
+   "en": "Is my logo protected automatically?",
+   "de": "Ist mein Logo automatisch geschützt?",
+   "fr": "Mon logo est-il protégé automatiquement ?",
+   "es": "¿Mi logo está protegido automáticamente?",
+   "it": "Il mio logo è protetto automaticamente?",
+   "tr": "Logom kendiliğinden korunur mu?"
+  },
+  "loA4": {
+   "en": "A logo is not a registered trademark. You register it yourself, for example at the EUIPO for the whole EU. We do not check trademark registers, so ask a lawyer before you register.",
+   "de": "Ein Logo ist noch keine eingetragene Marke. Die melden Sie selbst an, zum Beispiel beim EUIPO für die ganze EU. Wir prüfen keine Markenregister, fragen Sie darum vor der Anmeldung einen Anwalt.",
+   "fr": "Un logo n’est pas une marque déposée. Vous la déposez vous-même, par exemple à l’EUIPO pour toute l’UE. Nous ne vérifions pas les registres : demandez conseil à un avocat avant le dépôt.",
+   "es": "Un logo no es una marca registrada. La registras tú, por ejemplo en la EUIPO para toda la UE. No revisamos los registros de marcas, así que consulta a un abogado antes.",
+   "it": "Un logo non è un marchio registrato. Lo registri tu, per esempio all’EUIPO per tutta l’UE. Noi non controlliamo i registri, quindi chiedi prima a un avvocato.",
+   "tr": "Logo, tescilli marka değildir. Tescili siz yaparsınız, örneğin tüm AB için EUIPO’da. Marka sicillerini biz kontrol etmeyiz, bu yüzden tescilden önce bir avukata danışın."
+  },
+  "we1pf": {
+   "en": "{Website:0}",
+   "de": "{Website:0}",
+   "fr": "{Website:0}",
+   "es": "{Website:0}",
+   "it": "{Website:0}",
+   "tr": "{Website:0}"
+  },
+  "we2pf": {
+   "en": "{Website:1}",
+   "de": "{Website:1}",
+   "fr": "{Website:1}",
+   "es": "{Website:1}",
+   "it": "{Website:1}",
+   "tr": "{Website:1}"
+  },
+  "we3pf": {
+   "en": "{Website:2}",
+   "de": "{Website:2}",
+   "fr": "{Website:2}",
+   "es": "{Website:2}",
+   "it": "{Website:2}",
+   "tr": "{Website:2}"
+  },
+  "we4pf": {
+   "en": "{Website:3}",
+   "de": "{Website:3}",
+   "fr": "{Website:3}",
+   "es": "{Website:3}",
+   "it": "{Website:3}",
+   "tr": "{Website:3}"
+  },
+  "we5pf": {
+   "en": "{Website:4}",
+   "de": "{Website:4}",
+   "fr": "{Website:4}",
+   "es": "{Website:4}",
+   "it": "{Website:4}",
+   "tr": "{Website:4}"
+  },
+  "loL0f": {
+   "en": "{Marke:0}",
+   "de": "{Marke:0}",
+   "fr": "{Marke:0}",
+   "es": "{Marke:0}",
+   "it": "{Marke:0}",
+   "tr": "{Marke:0}"
+  },
+  "loI0f": {
+   "en": "{Marke:1}",
+   "de": "{Marke:1}",
+   "fr": "{Marke:1}",
+   "es": "{Marke:1}",
+   "it": "{Marke:1}",
+   "tr": "{Marke:1}"
   }
  },
  "tools": {

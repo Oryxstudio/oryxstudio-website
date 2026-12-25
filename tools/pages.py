@@ -8,7 +8,7 @@ SITE = 'https://oryxstudio.de/'
 SEARCH = False
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
-PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent']
+PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
 CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
 esc = lambda s: html.escape(s, False)
@@ -22,7 +22,9 @@ def shoot_words():
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
 LINKS = [('leistungen', 'navServices'), ('preise', 'navPrices'), ('shootings', 'navShoots'), ('free-website', 'navSite')]
 MORE = LINKS + [('werkzeuge', 'navTools')]
-FOOT = MORE + [('whatsapp-agent', 'navWa')]
+FOOT = MORE + [('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo')]
+# Seiten zu einer Leistung: welche Leistung und wie viele ihrer Preise dort stehen
+ONE = {'whatsapp-agent': ('KI-Agent', 2), 'website-kosten': ('Website', 5), 'logo-kosten': ('Marke', 2)}
 
 def frame(p, l, t):
     """Kopf und Fuß. Den Eingang für Fotografen setzt assets/site.js dazu, solange er dort eingeschaltet ist."""
@@ -55,15 +57,15 @@ def data(p, l, t, meta, prices):
                 {'@type': 'WebSite', '@id': url(p, l) + '#site', 'name': 'ORYX Studio', 'url': url(p, l), 'inLanguage': l, 'publisher': org}]
     elif p in PUBLIC:
         out.append({'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'ORYX Studio', 'item': url('index', l)}, {'@type': 'ListItem', 'position': 2, 'name': meta[p][l][0].split(' | ')[0], 'item': url(p, l)}]})
-    if p in ('preise', 'whatsapp-agent'):
+    if p == 'preise' or p in ONE:
         def offer(o):
             s = {'@type': 'UnitPriceSpecification', 'priceCurrency': 'EUR', ('minPrice' if o['from'] else 'price'): o['price']}
             if o['per'] == 'month': s.update(unitCode='MON', referenceQuantity={'@type': 'QuantitativeValue', 'value': 1, 'unitCode': 'MON'})
             return {'@type': 'Offer', 'name': o['name'][l], 'priceSpecification': s}
         for s in prices['services']:
-            if p == 'whatsapp-agent':  # dort stehen nur die zwei Preise für WhatsApp
-                if s['key'] != 'KI-Agent': continue
-                s = {**s, 'options': s['options'][:2]}
+            if p in ONE:
+                if s['key'] != ONE[p][0]: continue
+                s = {**s, 'options': s['options'][:ONE[p][1]]}
             out.append({'@type': 'Service', 'name': s['name'][l], 'description': '. '.join(s['points'][l]), 'url': f'{url("preise", l)}#p-{s["key"].lower()}', 'provider': {'@type': 'ProfessionalService', **org, 'name': 'ORYX Studio', 'url': SITE}, 'areaServed': {'@type': 'Place', 'name': 'Europe'}, 'offers': [offer(o) for o in s['options']]})
     return '<script type="application/ld+json">' + json.dumps({'@context': 'https://schema.org', '@graph': out}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + '</script>\n' if out else ''
 
