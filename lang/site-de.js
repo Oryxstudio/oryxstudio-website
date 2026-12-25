@@ -20,6 +20,8 @@ ORYX.add({
 "a_lang": "Sprache",
 "a_nav": "Hauptnavigation",
 "a_home": "ORYX, Startseite",
-"navSite": "Gratis-Website"
+"navSite": "Gratis-Website",
+"navWa": "WhatsApp-Agent",
+"navRo": "In Rostock"
 }
 });

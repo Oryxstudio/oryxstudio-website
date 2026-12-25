@@ -20,6 +20,8 @@ ORYX.add({
 "a_lang": "Dil",
 "a_nav": "Ana menü",
 "a_home": "ORYX, ana sayfa",
-"navSite": "Ücretsiz site"
+"navSite": "Ücretsiz site",
+"navWa": "WhatsApp asistanı",
+"navRo": "Rostock’ta"
 }
 });

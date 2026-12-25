@@ -20,6 +20,8 @@ ORYX.add({
 "a_lang": "Langue",
 "a_nav": "Navigation principale",
 "a_home": "ORYX, page d’accueil",
-"navSite": "Site offert"
+"navSite": "Site offert",
+"navWa": "Agent WhatsApp",
+"navRo": "À Rostock"
 }
 });
