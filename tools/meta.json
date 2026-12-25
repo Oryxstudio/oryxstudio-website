@@ -2,11 +2,11 @@
  "index": {
   "en": [
    "ORYX Studio | Branding, websites, apps and AI agents",
-   "Logo, website, app, WhatsApp AI agent, photos, video and ads from one studio. Fixed price before we start. Based in Rostock, working across Europe."
+   "Logo, website, app, WhatsApp AI agent, photos, video and ads from one studio. Fixed price before we start. Working across Europe."
   ],
   "de": [
    "ORYX Studio | Marke, Website, App und KI-Agent",
-   "Logo, Website, App, KI-Agent für WhatsApp, Fotos, Video und Werbung aus einem Studio. Festpreis vor dem Start. Aus Rostock, für ganz Europa."
+   "Logo, Website, App, KI-Agent für WhatsApp, Fotos, Video und Werbung aus einem Studio. Festpreis vor dem Start. Für ganz Europa."
   ],
   "fr": [
    "ORYX Studio | Marque, site web, application et agent IA",
@@ -181,32 +181,6 @@
    "İşinizin yanında ya da tam zamanlı fotoğraf işleri. Profilinizi bir kez oluşturun, ORYX inceler, sonra kendi fiyatınızla başvurun."
   ]
  },
- "gratis-dreh": {
-  "en": [
-   "Free reel for shops in Rostock | ORYX Studio",
-   "A finished reel for the first 20 businesses in Rostock, filmed in your shop. Free, without a contract or subscription."
-  ],
-  "de": [
-   "Gratis-Reel für Geschäfte in Rostock | ORYX Studio",
-   "Ein fertiges Reel für die ersten 20 Geschäfte in Rostock, gedreht bei Ihnen im Laden. Kostenlos, ohne Vertrag und ohne Abo."
-  ],
-  "fr": [
-   "Reel gratuit pour les commerces de Rostock | ORYX Studio",
-   "Un reel terminé pour les 20 premiers commerces de Rostock, tourné chez vous. Gratuit, sans contrat ni abonnement."
-  ],
-  "es": [
-   "Reel gratis para negocios de Rostock | ORYX Studio",
-   "Un reel terminado para los primeros 20 negocios de Rostock, grabado en tu local. Gratis, sin contrato ni suscripción."
-  ],
-  "it": [
-   "Reel gratuito per i negozi di Rostock | ORYX Studio",
-   "Un reel finito per le prime 20 attività di Rostock, girato nel tuo locale. Gratis, senza contratto né abbonamento."
-  ],
-  "tr": [
-   "Rostock’taki işletmeler için ücretsiz reel | ORYX Studio",
-   "Rostock’taki ilk 20 işletmeye, kendi mekânınızda çekilen hazır bir reel. Ücretsiz, sözleşmesiz ve aboneliksiz."
-  ]
- },
  "werkzeuge": {
   "en": [
    "Free Instagram tools: profile check, reel ideas, bio | ORYX Studio",
@@ -313,28 +287,28 @@
  },
  "free-website": {
   "en": [
-   "5 free websites for the first 5 businesses | ORYX Studio",
-   "ORYX builds 5 one-page websites for free, for the first 5 businesses in Europe that sign up. Own design, no subscription."
+   "Free website or WhatsApp agent for the first businesses | ORYX Studio",
+   "ORYX builds 5 one-page websites and 2 WhatsApp agents for free, for the first businesses in Europe that sign up. See the terms and sign up."
   ],
   "de": [
-   "5 kostenlose Websites für die ersten 5 Betriebe | ORYX Studio",
-   "ORYX baut 5 One-Page-Websites kostenlos, für die ersten 5 Betriebe in Europa, die sich anmelden. Eigenes Design, kein Abo."
+   "Gratis-Website oder WhatsApp-Agent für die ersten Betriebe | ORYX Studio",
+   "ORYX baut 5 One-Page-Websites und 2 WhatsApp-Agenten kostenlos, für die ersten Betriebe in Europa, die sich anmelden. Bedingungen und Anmeldung."
   ],
   "fr": [
-   "5 sites web gratuits pour les 5 premières entreprises | ORYX Studio",
-   "ORYX crée gratuitement 5 sites d’une page pour les 5 premières entreprises d’Europe qui s’inscrivent. Design sur mesure, sans abonnement."
+   "Site web ou agent WhatsApp gratuit pour les premières entreprises | ORYX Studio",
+   "ORYX crée gratuitement 5 sites d’une page et 2 agents WhatsApp pour les premières entreprises d’Europe qui s’inscrivent. Conditions et inscription."
   ],
   "es": [
-   "5 webs gratis para los primeros 5 negocios | ORYX Studio",
-   "ORYX crea gratis 5 webs de una página para los primeros 5 negocios de Europa que se apunten. Diseño propio, sin suscripción."
+   "Web o agente de WhatsApp gratis para los primeros negocios | ORYX Studio",
+   "ORYX crea gratis 5 webs de una página y 2 agentes de WhatsApp para los primeros negocios de Europa que se apunten. Condiciones e inscripción."
   ],
   "it": [
-   "5 siti web gratis per le prime 5 attività | ORYX Studio",
-   "ORYX realizza gratis 5 siti di una pagina per le prime 5 attività in Europa che si iscrivono. Design su misura, nessun abbonamento."
+   "Sito web o agente WhatsApp gratis per le prime attività | ORYX Studio",
+   "ORYX realizza gratis 5 siti di una pagina e 2 agenti WhatsApp per le prime attività in Europa che si iscrivono. Condizioni e iscrizione."
   ],
   "tr": [
-   "İlk 5 işletmeye 5 ücretsiz web sitesi | ORYX Studio",
-   "ORYX, Avrupa’da kaydolan ilk 5 işletmeye 5 tek sayfalık web sitesini ücretsiz yapıyor. Özel tasarım, abonelik yok."
+   "İlk işletmelere ücretsiz web sitesi veya WhatsApp asistanı | ORYX Studio",
+   "ORYX, Avrupa’da ilk kaydolan işletmelere 5 tek sayfalık site ve 2 WhatsApp asistanını ücretsiz yapıyor. Koşullar ve kayıt."
   ]
  },
  "whatsapp-agent": {
@@ -363,30 +337,56 @@
    "Yapay zekâ asistanı müşterilerinize WhatsApp’ta gece gündüz yanıt verir, rezervasyon alır ve size devreder. Nasıl çalışır, ne kadar?"
   ]
  },
- "rostock": {
+ "website-kosten": {
   "en": [
-   "Web design, photography and ads in Rostock | ORYX Studio",
-   "Studio in Rostock for websites, logos, photos, reels and advertising. We come to your shop, travel up to 30 km is included. Fixed price before we start."
+   "Website cost for small businesses: prices | ORYX Studio",
+   "What a website costs: prices for one page, up to six pages, animation and online shops, what is included and what comes on top."
   ],
   "de": [
-   "Webdesign, Fotograf und Werbung in Rostock | ORYX Studio",
-   "Studio in Rostock für Websites, Logos, Fotos, Reels und Werbung. Wir kommen zu Ihnen, Anfahrt bis 30 km inklusive. Festpreis vor dem Start."
+   "Was kostet eine Website? Preise für Betriebe | ORYX Studio",
+   "Website erstellen lassen: Preise für eine Seite, bis zu sechs Seiten, Animation und Online-Shop, was enthalten ist und was dazukommt."
   ],
   "fr": [
-   "Site web, photo et publicité à Rostock | ORYX Studio",
-   "Studio à Rostock pour sites web, logos, photos, reels et publicité. Nous venons chez vous, déplacement compris jusqu’à 30 km. Prix fixe avant le début."
+   "Prix d’un site web pour petite entreprise | ORYX Studio",
+   "Combien coûte un site : prix pour une page, jusqu’à six pages, animation et boutique en ligne, ce qui est compris et ce qui s’ajoute."
   ],
   "es": [
-   "Diseño web, fotos y publicidad en Rostock | ORYX Studio",
-   "Estudio en Rostock para webs, logos, fotos, reels y publicidad. Vamos a tu local, desplazamiento incluido hasta 30 km. Precio fijo antes de empezar."
+   "Cuánto cuesta una página web: precios | ORYX Studio",
+   "Precios de una web de una página, de hasta seis páginas, con animación o tienda online, qué incluye y qué va aparte."
   ],
   "it": [
-   "Siti web, foto e pubblicità a Rostock | ORYX Studio",
-   "Studio a Rostock per siti web, loghi, foto, reel e pubblicità. Veniamo da te, trasferta inclusa fino a 30 km. Prezzo fisso prima di iniziare."
+   "Quanto costa un sito web? I prezzi | ORYX Studio",
+   "Prezzi per un sito di una pagina, fino a sei pagine, con animazione o negozio online, cosa è incluso e cosa si aggiunge."
   ],
   "tr": [
-   "Rostock’ta web tasarım, fotoğraf ve reklam | ORYX Studio",
-   "Rostock’ta web sitesi, logo, fotoğraf, reels ve reklam stüdyosu. Size geliriz, 30 km’ye kadar yol dahil. Başlamadan önce sabit fiyat."
+   "Web sitesi fiyatları: küçük işletmeler | ORYX Studio",
+   "Tek sayfa, altı sayfaya kadar, animasyonlu site ve online mağaza fiyatları, neler dahil ve neler ek."
+  ]
+ },
+ "logo-kosten": {
+  "en": [
+   "Logo design cost and visual identity: prices | ORYX Studio",
+   "What a logo and a visual identity cost, how many drafts and changes are included and how the work goes from idea to files."
+  ],
+  "de": [
+   "Was kostet ein Logo? Preise für Logo und Identität | ORYX Studio",
+   "Logo erstellen lassen: Preise für Logo und visuelle Identität, wie viele Entwürfe und Korrekturen enthalten sind und wie es abläuft."
+  ],
+  "fr": [
+   "Prix d’un logo et d’une identité visuelle | ORYX Studio",
+   "Combien coûtent un logo et une identité visuelle, combien de propositions et de modifications sont comprises et comment cela se passe."
+  ],
+  "es": [
+   "Cuánto cuesta un logo: precios e identidad | ORYX Studio",
+   "Precio de un logo y de una identidad visual, cuántas propuestas y cambios incluye y cómo es el proceso."
+  ],
+  "it": [
+   "Quanto costa un logo? Prezzi e identità | ORYX Studio",
+   "Prezzi di un logo e di un’identità visiva, quante proposte e modifiche sono incluse e come si svolge il lavoro."
+  ],
+  "tr": [
+   "Logo tasarım fiyatları ve görsel kimlik | ORYX Studio",
+   "Logo ve görsel kimlik fiyatları, kaç taslak ve düzeltme dahil, iş fikirden dosyalara nasıl ilerliyor."
   ]
  }
 }

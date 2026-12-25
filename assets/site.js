@@ -33,10 +33,10 @@ const login = () => {
   $('#sheet > div').insertAdjacentHTML('beforeend', a); $('.foot ul').insertAdjacentHTML('beforeend', `<li>${a}</li>`); };
 
 /* Freie Plätze der Gratis-Angebote, die einzige Stelle dafür: nach jeder Bestätigung im Dashboard hier von Hand senken.
-   data-places="site" zeigt die Zahl, data-open verschwindet bei 0, data-full erscheint dann. */
-const PLACES = {site: {total: 5, free: 5}, reel: {total: 20, free: 20}};
-const places = () => { $$('[data-places]').forEach(e => { const {total, free} = PLACES[e.dataset.places]; e.querySelector('[data-left]').textContent = free; e.querySelector('.marks').innerHTML = Array.from({length: total}, (_, i) => `<i${i < free ? '' : ' class="t"'}></i>`).join('');
-  if (free < 1) { $$('[data-open]').forEach(x => x.hidden = true); $$('[data-full]').forEach(x => x.hidden = false); } }); };
+   data-places="site" zeigt die Zahl. Sind alle vergeben, verschwindet data-open und data-full erscheint. */
+const PLACES = {site: {total: 5, free: 5}, agent: {total: 2, free: 2}};
+const places = () => { $$('[data-places]').forEach(e => { const {total, free} = PLACES[e.dataset.places]; e.querySelector('[data-left]').textContent = free; e.querySelector('.marks').innerHTML = Array.from({length: total}, (_, i) => `<i${i < free ? '' : ' class="t"'}></i>`).join(''); });
+  if (Object.values(PLACES).every(p => p.free < 1)) { $$('[data-open]').forEach(x => x.hidden = true); $$('[data-full]').forEach(x => x.hidden = false); } };
 
 /* Wer eine andere Sprache liest, bekommt einen Hinweis statt einer Weiterleitung. Nach der Wahl kommt er nicht wieder */
 const HINT = {en: ['This page is also available in English.', 'Read in English', 'Close'], de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Schließen'], fr: ['Cette page existe aussi en français.', 'Lire en français', 'Fermer'], es: ['Esta página también está en español.', 'Leer en español', 'Cerrar'], it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano', 'Chiudi'], tr: ['Bu sayfanın Türkçesi de var.', 'Türkçe oku', 'Kapat']};

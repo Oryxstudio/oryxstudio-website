@@ -6,10 +6,9 @@ ORYX.add({
 "navPrices": "Prezzi",
 "navTools": "Strumenti gratuiti",
 "navCta": "Richiedi un preventivo",
-"navFree": "Riprese gratuite",
 "navLoginL": "Area fotografi",
 "skip": "Vai al contenuto",
-"footAbout": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Con sede a Rostock, in Germania, al lavoro in tutta Europa.",
+"footAbout": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Al lavoro in tutta Europa.",
 "footPages": "Pagine",
 "footContact": "Contatti",
 "footLegal": "Note legali",
@@ -19,8 +18,9 @@ ORYX.add({
 "a_lang": "Lingua",
 "a_nav": "Navigazione principale",
 "a_home": "ORYX, pagina iniziale",
-"navSite": "Sito gratis",
+"navSite": "Offerte gratis",
 "navWa": "Agente WhatsApp",
-"navRo": "A Rostock"
+"navWeb": "Prezzi dei siti web",
+"navLogo": "Logo e identità"
 }
 });
