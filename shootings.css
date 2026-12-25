@@ -258,3 +258,4 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
 
 /* payouts in the members' area */
 .sh-bank{display:grid;gap:18px;justify-items:start;margin-bottom:48px}.sh-bank .sh-nil{margin-top:0}
+.sh-ofr p+.sh-acts,.sh-ofr p+p{margin-top:18px}

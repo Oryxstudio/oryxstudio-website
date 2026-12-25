@@ -136,7 +136,7 @@ Deno.serve(async (req) => {
   if (sig) try { return reply(on ? await hook(await req.text(), sig) : 400, {}); } catch (e) { console.error('hook', String(e)); return reply(500, {}); }   // Stripe sends it again
   const a: Row = (await req.json().catch(() => null)) ?? {}, lang = LANGS.includes(a.lang) ? a.lang : 'en';
   try {
-    if (a.do === 'sync') { if (on) await sync(); return reply(200, {ok: true}); }
+    if (a.do === 'sync') { if (on) await sync(); return reply(200, {ok: true, on, test, hooks: hooks.length}); }
     if (a.do === 'show' || a.do === 'pay') {
       const get = () => /^[0-9a-f]{32}$/.test(a.token) ? db('pay_get', {p_token: a.token}) : null;
       let p = await get();

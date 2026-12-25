@@ -181,7 +181,7 @@ begin
     if not exists(select 1 from public.applications x join public.photographers p on p.ref=x.photographer where x.ref=a->>'application' and p.stripe_ready and p.status='angenommen') then raise exception 'the photographer has not set up payouts yet'; end if;
     if exists(select 1 from public.applications x join public.jobs j on j.id=x.job where x.ref=a->>'application' and j.date<>'flexibel' and j.date::date>current_date+60) then raise exception 'the shoot is more than 60 days away'; end if;
     insert into oryx.payments(ref,amount,fee,test) select ref,price*100,price*15,photographer like 'P-TEST%' from public.applications where ref=a->>'application'
-    on conflict(ref) do update set status='offen',session=null,session_at=null,error=null where oryx.payments.status='storniert';
+    on conflict(ref) do update set status='offen',session=null,session_at=null,refund=null,error=null where oryx.payments.status='storniert';
     select token into k from oryx.payments where ref=a->>'application';
     return jsonb_build_object('ok',true,'token',k);
   elsif d='payment_done' then update oryx.payments set status='erledigt',done_at=coalesce(done_at,now()),error=null where ref=a->>'application' and status in('bezahlt','problem');
