@@ -19,6 +19,8 @@ ORYX.add({
 "a_nav": "Hauptnavigation",
 "a_home": "ORYX, Startseite",
 "navSite": "Gratis-Angebote",
-"navWa": "WhatsApp-Agent"
+"navWa": "WhatsApp-Agent",
+"navWeb": "Website-Preise",
+"navLogo": "Logo und Identität"
 }
 });

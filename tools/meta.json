@@ -336,5 +336,57 @@
    "WhatsApp yapay zekâ asistanı: fiyat ve kurulum | ORYX Studio",
    "Yapay zekâ asistanı müşterilerinize WhatsApp’ta gece gündüz yanıt verir, rezervasyon alır ve size devreder. Nasıl çalışır, ne kadar?"
   ]
+ },
+ "website-kosten": {
+  "en": [
+   "Website cost for small businesses: prices | ORYX Studio",
+   "What a website costs: prices for one page, up to six pages, animation and online shops, what is included and what comes on top."
+  ],
+  "de": [
+   "Was kostet eine Website? Preise für Betriebe | ORYX Studio",
+   "Website erstellen lassen: Preise für eine Seite, bis zu sechs Seiten, Animation und Online-Shop, was enthalten ist und was dazukommt."
+  ],
+  "fr": [
+   "Prix d’un site web pour petite entreprise | ORYX Studio",
+   "Combien coûte un site : prix pour une page, jusqu’à six pages, animation et boutique en ligne, ce qui est compris et ce qui s’ajoute."
+  ],
+  "es": [
+   "Cuánto cuesta una página web: precios | ORYX Studio",
+   "Precios de una web de una página, de hasta seis páginas, con animación o tienda online, qué incluye y qué va aparte."
+  ],
+  "it": [
+   "Quanto costa un sito web? I prezzi | ORYX Studio",
+   "Prezzi per un sito di una pagina, fino a sei pagine, con animazione o negozio online, cosa è incluso e cosa si aggiunge."
+  ],
+  "tr": [
+   "Web sitesi fiyatları: küçük işletmeler | ORYX Studio",
+   "Tek sayfa, altı sayfaya kadar, animasyonlu site ve online mağaza fiyatları, neler dahil ve neler ek."
+  ]
+ },
+ "logo-kosten": {
+  "en": [
+   "Logo design cost and visual identity: prices | ORYX Studio",
+   "What a logo and a visual identity cost, how many drafts and changes are included and how the work goes from idea to files."
+  ],
+  "de": [
+   "Was kostet ein Logo? Preise für Logo und Identität | ORYX Studio",
+   "Logo erstellen lassen: Preise für Logo und visuelle Identität, wie viele Entwürfe und Korrekturen enthalten sind und wie es abläuft."
+  ],
+  "fr": [
+   "Prix d’un logo et d’une identité visuelle | ORYX Studio",
+   "Combien coûtent un logo et une identité visuelle, combien de propositions et de modifications sont comprises et comment cela se passe."
+  ],
+  "es": [
+   "Cuánto cuesta un logo: precios e identidad | ORYX Studio",
+   "Precio de un logo y de una identidad visual, cuántas propuestas y cambios incluye y cómo es el proceso."
+  ],
+  "it": [
+   "Quanto costa un logo? Prezzi e identità | ORYX Studio",
+   "Prezzi di un logo e di un’identità visiva, quante proposte e modifiche sono incluse e come si svolge il lavoro."
+  ],
+  "tr": [
+   "Logo tasarım fiyatları ve görsel kimlik | ORYX Studio",
+   "Logo ve görsel kimlik fiyatları, kaç taslak ve düzeltme dahil, iş fikirden dosyalara nasıl ilerliyor."
+  ]
  }
 }

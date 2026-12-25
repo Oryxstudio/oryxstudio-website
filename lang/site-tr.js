@@ -19,6 +19,8 @@ ORYX.add({
 "a_nav": "Ana menü",
 "a_home": "ORYX, ana sayfa",
 "navSite": "Ücretsiz teklifler",
-"navWa": "WhatsApp asistanı"
+"navWa": "WhatsApp asistanı",
+"navWeb": "Web sitesi fiyatları",
+"navLogo": "Logo ve kimlik"
 }
 });

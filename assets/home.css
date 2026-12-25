@@ -27,6 +27,7 @@
 .ways li a:hover{background:var(--milk);padding-inline:18px}
 .ways i,.jump i{width:11px;height:11px;justify-self:end;border:solid var(--bronze);border-width:2px 2px 0 0;transform:rotate(45deg)}
 @media(max-width:1020px){.ways{grid-template-columns:1fr}}
+.cost{display:block;font-weight:600}
 /* Übersicht am Anfang langer Seiten */
 .jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(20px,3vw,48px);padding-bottom:clamp(48px,5vw,80px);margin-bottom:clamp(48px,5vw,80px);border-bottom:1px solid color-mix(in srgb,var(--sand) 22%,transparent)}
 .jump h2{font-size:1.35rem;color:var(--gold);margin-bottom:6px}
