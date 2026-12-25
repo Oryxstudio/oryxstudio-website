@@ -388,5 +388,31 @@
    "Logo tasarım fiyatları ve görsel kimlik | ORYX Studio",
    "Logo ve görsel kimlik fiyatları, kaç taslak ve düzeltme dahil, iş fikirden dosyalara nasıl ilerliyor."
   ]
+ },
+ "zahlung": {
+  "en": [
+   "Your photo shoot | ORYX Studio",
+   ""
+  ],
+  "de": [
+   "Ihr Fotoshooting | ORYX Studio",
+   ""
+  ],
+  "fr": [
+   "Votre séance photo | ORYX Studio",
+   ""
+  ],
+  "es": [
+   "Tu sesión de fotos | ORYX Studio",
+   ""
+  ],
+  "it": [
+   "Il tuo servizio fotografico | ORYX Studio",
+   ""
+  ],
+  "tr": [
+   "Fotoğraf çekiminiz | ORYX Studio",
+   ""
+  ]
  }
 }

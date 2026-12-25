@@ -255,3 +255,6 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
  .sh-go .btn{flex:1}.sh-go [data-last]:not([hidden]){flex:1;display:flex}.sh-est{padding:16px;margin-bottom:24px}.sh-est li{font-size:.9375rem;padding:7px 0}
  .sh-calc{margin-top:16px}.sh-calc output,.sh-calc dl>div:last-child dd{font-size:1.375rem}.sh-calc p{font-size:.875rem}
 }
+
+/* payouts in the members' area */
+.sh-bank{display:grid;gap:18px;justify-items:start;margin-bottom:48px}.sh-bank .sh-nil{margin-top:0}

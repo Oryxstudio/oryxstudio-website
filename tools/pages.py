@@ -10,13 +10,13 @@ NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 
 LANGS = list(NAMES)
 PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
-CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
+CLOSED = ['fotografen-bereich', 'zahlung']  # nie in Suchmaschinen
 esc = lambda s: html.escape(s, False)
 attr = lambda s: html.escape(s, True)
 url = lambda p, l: SITE + ('' if l == 'en' else l + '/') + ('' if p == 'index' else p + '.html')
 
 def shoot_words():
-    js = "const o={};globalThis.ORYX={add:x=>Object.assign(o,x)};for(const l of %s)require('./lang/shoot-'+l+'.js');console.log(JSON.stringify(o))" % json.dumps(LANGS)
+    js = "const o={};globalThis.ORYX={add:x=>{for(const l in x)o[l]={...o[l],...x[l]}}};for(const l of %s)for(const f of['shoot','pay'])require('./lang/'+f+'-'+l+'.js');console.log(JSON.stringify(o))" % json.dumps(LANGS)
     return json.loads(subprocess.run(['node', '-e', js], check=True, capture_output=True, text=True).stdout)
 
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
@@ -91,7 +91,7 @@ def write(texts, prices):
         for p in PUBLIC + LEGAL + CLOSED:
             src = open(p + '.html').read()
             # die Seiten rund um Shootings nutzen eigene Schlüssel, die mit denen der anderen Seiten zusammenfallen können
-            w = {**words, **{k: v for k, v in shoot[l].items() if isinstance(v, str)}} if re.search('data-texts="shoot( cat)?"', src) else words
+            w = {**words, **{k: v for k, v in shoot[l].items() if isinstance(v, str)}} if re.search('data-texts="shoot( cat| pay)?"', src) else words
             t = w.__getitem__
             h = src.replace('<html lang="en">', f'<html lang="{l}">', 1)
             a, b = frame(p, l, t)

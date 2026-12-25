@@ -17,19 +17,22 @@ const real={
  login:async(email,password)=>keep(await db('/auth/v1/token?grant_type=password',{email,password})),
  async join(r,code,password){const {email}=await db('/functions/v1/join',{ref:r,code,password});await this.login(email,password)},
  async load(){const k=await token(),q=p=>db('/rest/v1/'+p,null,k),[me]=await q('photographers?select=ref,name,email,level,city,country,contract_version,signed_at,signed_name');
-  if(!me)return {};const [contracts,jobs,apps]=await Promise.all([q('contracts?select=version,body&order=created_at.desc'),q('jobs?select=id,title,kind,city,country,date,budget,text,level,status,scope,posted&status=eq.offen&order=posted.desc'),q('applications?select=ref,job,price,status,created_at&order=created_at.desc')]);
-  return {me,contracts,jobs,apps}},
+  if(!me)return {};const [contracts,jobs,apps,pays,bank]=await Promise.all([q('contracts?select=version,body&order=created_at.desc'),q('jobs?select=id,title,kind,city,country,date,budget,text,level,status,scope,posted&status=eq.offen&order=posted.desc'),q('applications?select=ref,job,price,status,created_at&order=created_at.desc'),q('rpc/my_payments').catch(()=>[]),me.signed_at?db('/functions/v1/pay',{do:'account'},k).catch(()=>null):null]);
+  return {me,contracts,jobs,apps,pays,bank}},
+ onboard:async()=>(await db('/functions/v1/pay',{do:'onboard',lang:ORYX.lang},await token())).url,
+ done:async r=>db('/rest/v1/rpc/shoot_done',{p_ref:r},await token()),
  sign:async(v,n,a)=>db('/rest/v1/rpc/sign_contract',{p_version:v,p_name:n,p_address:a},await token()),
  apply:async(r,j,p,m)=>db('/rest/v1/rpc/apply_job',{p_ref:r,p_job:j,p_price:p,p_message:m},await token()),
  async out(){const a=ses&&ses.a;forget();if(a)await db('/auth/v1/logout',{},a).catch(()=>{})}};
 /* preview: same steps, nothing leaves the browser */
-const demo=(()=>{const me={ref:'P-DEMO22',name:'Lena Sample',email:'lena@example.com',level:'talent',city:'Vienna',country:'AT',contract_version:null,signed_at:null,signed_name:null},apps=[];const w=()=>new Promise(r=>setTimeout(r,350));
+const demo=(()=>{const me={ref:'P-DEMO22',name:'Lena Sample',email:'lena@example.com',level:'talent',city:'Vienna',country:'AT',contract_version:null,signed_at:null,signed_name:null},apps=[],bank={open:true,state:'none'};const w=()=>new Promise(r=>setTimeout(r,350));
  return {async login(){await w();ses={}},async join(){await w();ses={}},
- async load(){const o=(await(await fetch(ORYX.base+'shootings-demo.json')).json()).offers;return {me:{...me},apps:[...apps],jobs:o.filter(x=>x.status==='offen').map((x,i)=>({...x,scope:i===1?'members':'public'})),
+ async load(){const o=(await(await fetch(ORYX.base+'shootings-demo.json')).json()).offers;return {me:{...me},apps:[...apps],pays:[],bank:{...bank},jobs:o.filter(x=>x.status==='offen').map((x,i)=>({...x,scope:i===1?'members':'public'})),
   contracts:[{version:'Sample',body:{de:[['Beispieltext',['An dieser Stelle steht der Vertrag zwischen ORYX und der Fotografin oder dem Fotografen. Den echten Text sehen nur aufgenommene Personen nach der Anmeldung.']],['§ 4 Provision',['Für jeden vermittelten und durchgeführten Auftrag erhält ORYX 15 % des vereinbarten Honorars. Bei freien Shootings ohne Honorar fällt nichts an.']]],
   en:[['Sample text',['The contract between ORYX and the photographer appears here. Only accepted photographers see the real text after logging in.']],['§ 4 Commission',['ORYX receives 15% of the agreed fee for every job it arranged and that took place. Free shoots without a fee cost nothing.']]]}}]}},
+ async onboard(){await w();bank.state='ready';return ''},async done(){await w()},
  async sign(v,n){await w();Object.assign(me,{contract_version:v,signed_at:new Date().toISOString(),signed_name:n})},
- async apply(r,j,p){await w();apps.unshift({ref:r,job:j,price:p,status:'neu',created_at:new Date().toISOString()})},async out(){ses=null;me.signed_at=me.contract_version=null;apps.length=0}}})();
+ async apply(r,j,p){await w();apps.unshift({ref:r,job:j,price:p,status:'neu',created_at:new Date().toISOString()})},async out(){ses=null;me.signed_at=me.contract_version=null;apps.length=0;bank.state='none'}}})();
 const api=LIVE?real:demo;
 
 /* ---------- views ---------- */
@@ -58,8 +61,11 @@ const V={
   const jobs=open(),done=new Set(data.apps.map(a=>a.job)),name=a=>{const j=data.jobs.find(x=>x.id===a.job);return j?j.title:a.job};
   area.innerHTML=`<section class="sh-board"><div class="wrap"><div class="sh-bh"><h2>${esc(t('jobsH'))}</h2>${outBtn()}</div>
   ${jobs.length?`<ul class="sh-wall">${jobs.map(o=>`<li class="sh-print" style="--r:${KIND[kindOf(o.kind)][0]}"><button type="button" data-job="${esc(o.id)}">${frame(o.kind)}<span><h3>${esc(o.title)}</h3>${facts(o)}${o.scope==='members'||done.has(o.id)?`<span class="sh-tag">${[o.scope==='members'?t('priv'):'',done.has(o.id)?t('done'):''].filter(Boolean).map(x=>`<b>${esc(x)}</b>`).join('')}</span>`:''}</span></button></li>`).join('')}</ul>`:`<p class="sh-nil">${esc(t('jobs0'))}</p>`}</div></section>
-  <section class="sh-prof"><div class="wrap"><div><h2>${esc(t('appH'))}</h2>${data.apps.length?`<ul class="sh-apps">${data.apps.map(a=>`<li><b>${esc(name(a))}</b><span>${esc(money(a.price))}</span><span>${esc(t('st_'+a.status))}</span></li>`).join('')}</ul>`:`<p class="sh-nil">${esc(t('app0'))}</p>`}</div>
-  <div><h2>${esc(t('conH'))}</h2><p class="sh-nil">${fill('conP',{n:data.me.signed_name,d,v:data.me.contract_version})}</p>${s?`<details class="sh-con"><summary>${esc(t('conL'))}</summary>${text(s)}<button type="button" class="link" data-print>${esc(t('conPrint'))}</button></details>`:''}</div></div></section>${newest()&&newest()!==s?signForm(newest(),true):''}`}};
+  <section class="sh-prof"><div class="wrap"><div><h2>${esc(t('appH'))}</h2>${data.apps.length?`<ul class="sh-apps">${data.apps.map(a=>`<li><b>${esc(name(a))}</b><span>${esc(money(a.price))}</span><span>${esc(t(payOf(a)?'ps_'+(PS[payOf(a)]||payOf(a)):'st_'+a.status))}</span>${payOf(a)==='bezahlt'?`<button type="button" class="link" data-done="${esc(a.ref)}">${esc(t('pyDone'))}</button><span class="sh-e" role="alert"></span>`:''}</li>`).join('')}</ul>`:`<p class="sh-nil">${esc(t('app0'))}</p>`}</div>
+  <div>${bankBox()}<h2>${esc(t('conH'))}</h2><p class="sh-nil">${fill('conP',{n:data.me.signed_name,d,v:data.me.contract_version})}</p>${s?`<details class="sh-con"><summary>${esc(t('conL'))}</summary>${text(s)}<button type="button" class="link" data-print>${esc(t('conPrint'))}</button></details>`:''}</div></div></section>${newest()&&newest()!==s?signForm(newest(),true):''}`}};
+/* payments: Stripe keeps the bank details, the database only the state */
+const PS={stornieren:'storno',storniert:'storno',erstatten:'storno',erstattet:'storno'},payOf=a=>((data.pays||[]).find(x=>x.ref===a.ref)||{}).status;
+const bankBox=()=>{const b=data.bank;if(!b||!b.open)return '';const [p,go]={none:['pyM0','pyMGo'],started:['pyM1','pyMGo1'],ready:['pyM2']}[b.state];return `<div class="sh-bank"><h2>${esc(t('pyMH'))}</h2><p class="sh-nil">${esc(t(p))}</p>${go?`<p class="sh-fail" role="alert" hidden></p><button type="button" class="btn" data-bank="${go}">${esc(t(go))}</button>`:''}</div>`};
 /* a talent sees only what a talent may take */
 const open=()=>data.jobs.filter(o=>!(/^\d{4}-/.test(o.date)&&o.date<today())&&(o.level!=='profi'||data.me.level==='profi'));
 function draw(focus){const old={};area.querySelectorAll('input:not([hidden])').forEach(i=>old[i.id]=i.type==='checkbox'?i.checked:i.value);if(focus)for(const k in old)delete old[k];
@@ -91,6 +97,8 @@ document.addEventListener('click',async e=>{const b=e.target.closest('button');i
  else if('login' in b.dataset){invite=null;view='login';fresh=true;draw(true)}
  else if(b.dataset.con){conLang=b.dataset.con;const o=area.querySelector('.sh-con');const was=o&&o.open;draw();if(was)area.querySelector('.sh-con').open=true;area.querySelector(`[data-con=${conLang}]`).focus()}
  else if('demo' in b.dataset){invite=['P-DEMO22','X'];view='join';fresh=true;draw(true)}
+ else if(b.dataset.bank){const f=b.previousElementSibling;let to='';if(await send(b,f,b.dataset.bank,async()=>{to=await api.onboard()}))to?location.href=to:enter()}
+ else if(b.dataset.done){const e2=b.nextElementSibling;b.disabled=true;try{await api.done(b.dataset.done);data.pays=data.pays.map(x=>x.ref===b.dataset.done?{...x,status:'erledigt'}:x);draw()}catch(x){b.disabled=false;e2.textContent=t(x.info&&x.info.message==='not open'?'pyDoneE':'fail')+(x.info&&x.info.message==='not open'?'':' hallo@oryxstudio.de')}}
  else if('retry' in b.dataset)enter();else if('print' in b.dataset)print();
  else if('out' in b.dataset){b.disabled=true;await api.out();data=null;view='login';fresh=true;draw(true)}
  else if(b.dataset.job){cur=data.jobs.find(o=>o.id===b.dataset.job);sent=false;sheet.innerHTML='';job();sheet.showModal();sheet.scrollTop=0;if(ORYX.lenis)ORYX.lenis.stop()}});
