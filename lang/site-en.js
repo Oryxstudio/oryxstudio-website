@@ -7,7 +7,6 @@ ORYX.add({
 "navTools": "Free tools",
 "navCta": "Request a quote",
 "navFree": "Free shoot",
-"navLogin": "Login",
 "navLoginL": "Photographer login",
 "skip": "Skip to content",
 "footAbout": "Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.",

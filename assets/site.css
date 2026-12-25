@@ -77,7 +77,6 @@ html:not([lang=de]) [data-only=de],html[lang=de] [data-only=en]{display:none}
 .nav ul{display:flex;gap:clamp(14px,1.8vw,30px)}
 .nav ul a{text-decoration:none;padding:12px 0;display:block;font-size:.95rem;background:linear-gradient(var(--gold),var(--gold)) 0 calc(100% - 8px)/0 2px no-repeat;transition:background-size .45s var(--out)}
 .nav ul a:hover,.nav ul a[aria-current=page]{background-size:100% 2px}
-.login a{display:block;padding:12px 0;font-size:.95rem;text-decoration:none}.login a:hover{color:var(--gold)}
 /* Sprache: oben eine Auswahl, die auch mit mehr Sprachen gleich breit bleibt, im Menü und im Fuß alle Namen */
 .pick{position:relative;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;font-size:.95rem;cursor:pointer;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--sand) 38%,transparent);transition:box-shadow .2s}
 .pick svg{flex:none;color:var(--gold)}
@@ -105,7 +104,7 @@ html:not([lang=de]) [data-only=de],html[lang=de] [data-only=en]{display:none}
 .sheet.open{visibility:visible;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:clip-path .7s var(--out),visibility 0s}
 .sheet>div:first-child a{display:block;font:700 clamp(1.5rem,5.2svh,2.2rem)/1.2 var(--display);text-decoration:none;padding:9px 0}
 .sheet .btn{align-self:flex-start}
-@media(max-width:1020px){.nav ul,.nav .btn,.nav .login{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.nav .in{gap:10px}}
+@media(max-width:1020px){.nav ul,.nav .btn{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.nav .in{gap:10px}}
 
 /* Fuß */
 .foot{background:var(--night);color:var(--sand);padding-block:clamp(56px,6vw,92px) 28px;position:relative;overflow:hidden}

@@ -26,13 +26,11 @@ const t = k => T[L][k] ?? T.en[k] ?? T.de[k] ?? k;
 const files = ['site', ...(document.currentScript.dataset.texts || '').split(' ').filter(Boolean)];
 for (const l of new Set(['en', L])) files.forEach(f => document.write(`<script src="${base}lang/${f}-${l}.js"><\/script>`));
 
-/* Bereich für angenommene Fotografen. Auf oryxstudio.de bleibt der Eintrag aus, bis die Datenbank dahinter getestet ist;
-   danach nur noch: const LOGIN = 'fotografen-bereich.html'; */
-const LOGIN = /(^|\.)oryxstudio\.de$/.test(location.hostname) ? '' : 'fotografen-bereich.html';
-const login = () => { if (!LOGIN) return;
-  const a = k => `<a href="${LOGIN}" data-t="${k}"${location.pathname.endsWith('/' + LOGIN) ? ' aria-current="page"' : ''}></a>`;
-  $('.pick').insertAdjacentHTML('beforebegin', `<span class="login">${a('navLogin')}</span>`);
-  $('#sheet > div').insertAdjacentHTML('beforeend', a('navLoginL')); $('.foot ul').insertAdjacentHTML('beforeend', `<li>${a('navLoginL')}</li>`); };
+/* Bereich für angenommene Fotografen: nur unten und im Menü auf dem Telefon, denn neue Leute kommen über ihren Einladungslink dorthin. */
+const LOGIN = 'fotografen-bereich.html';
+const login = () => {
+  const a = `<a href="${LOGIN}" data-t="navLoginL"${location.pathname.endsWith('/' + LOGIN) ? ' aria-current="page"' : ''}></a>`;
+  $('#sheet > div').insertAdjacentHTML('beforeend', a); $('.foot ul').insertAdjacentHTML('beforeend', `<li>${a}</li>`); };
 
 /* Freie Plätze der Gratis-Angebote, die einzige Stelle dafür: nach jeder Bestätigung im Dashboard hier von Hand senken.
    data-places="site" zeigt die Zahl, data-open verschwindet bei 0, data-full erscheint dann. */

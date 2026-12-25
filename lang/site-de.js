@@ -7,7 +7,6 @@ ORYX.add({
 "navTools": "Gratis-Werkzeuge",
 "navCta": "Angebot anfragen",
 "navFree": "Gratis-Dreh",
-"navLogin": "Login",
 "navLoginL": "Fotografen-Login",
 "skip": "Zum Inhalt springen",
 "footAbout": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Zu Hause in Rostock, im Einsatz in ganz Europa.",

@@ -7,7 +7,6 @@ ORYX.add({
 "navTools": "Ücretsiz araçlar",
 "navCta": "Teklif isteyin",
 "navFree": "Ücretsiz çekim",
-"navLogin": "Giriş",
 "navLoginL": "Fotoğrafçı girişi",
 "skip": "İçeriğe geç",
 "footAbout": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Merkezimiz Almanya’nın Rostock kentinde, tüm Avrupa için çalışıyoruz.",
