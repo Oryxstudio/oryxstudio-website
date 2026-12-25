@@ -2,15 +2,15 @@
 ORYX.add({
 "it": {
 "pxFrom": "da",
-"fr_marke": "da 790 €",
-"fr_website": "da 1.490 €",
-"fr_app": "da 1.490 €",
-"fr_ki-agent": "da 1.490 €",
-"fr_foto": "da 190 €",
-"fr_video": "da 99 €",
-"fr_marketing": "da 690 € al mese",
-"fr_werbung": "da 490 €",
-"fr_print": "da 190 €",
+"fr_marke": "da 490 €",
+"fr_website": "da 890 €",
+"fr_app": "da 890 €",
+"fr_ki-agent": "da 890 €",
+"fr_foto": "da 149 €",
+"fr_video": "da 69 €",
+"fr_marketing": "da 490 € al mese",
+"fr_werbung": "da 290 €",
+"fr_print": "da 120 €",
 "cat": [
 {
 "k": "Marke",
@@ -18,13 +18,13 @@ ORYX.add({
 "o": [
 [
 "Logo",
-790,
+490,
 false,
 true
 ],
 [
 "Identità visiva",
-2490,
+1490,
 false,
 true
 ]
@@ -36,31 +36,31 @@ true
 "o": [
 [
 "Sito di una pagina",
-1490,
+890,
 false,
 true
 ],
 [
 "Sito fino a 6 pagine",
-2990,
+1790,
 false,
 true
 ],
 [
 "Sito con animazione e 3D",
-4900,
+2990,
 false,
 true
 ],
 [
 "Negozio online",
-4900,
+2990,
 false,
 true
 ],
 [
 "Manutenzione e aggiornamenti",
-79,
+49,
 true,
 true
 ]
@@ -72,19 +72,19 @@ true
 "o": [
 [
 "Prototipo cliccabile",
-1490,
+890,
 false,
 true
 ],
 [
 "Web app",
-7900,
+4900,
 false,
 true
 ],
 [
 "App per iPhone e Android",
-14900,
+9900,
 false,
 true
 ]
@@ -96,37 +96,37 @@ true
 "o": [
 [
 "Agente WhatsApp, configurazione",
-1490,
+890,
 false,
 true
 ],
 [
 "Agente WhatsApp, gestione",
-199,
-true,
-true
-],
-[
-"Agente per sito e Instagram, configurazione",
-990,
-false,
-true
-],
-[
-"Agente per sito e Instagram, gestione",
 129,
 true,
 true
 ],
 [
+"Agente per sito e Instagram, configurazione",
+590,
+false,
+true
+],
+[
+"Agente per sito e Instagram, gestione",
+89,
+true,
+true
+],
+[
 "Automazione per processo",
-690,
+450,
 false,
 true
 ],
 [
 "Immagini e testi IA per la pubblicità",
-290,
+190,
 false,
 true
 ]
@@ -138,19 +138,19 @@ true
 "o": [
 [
 "Ritratto, 60 minuti, 10 foto",
-190,
+149,
 false,
 true
 ],
 [
 "Prodotti e piatti, 15 foto",
-390,
+290,
 false,
 true
 ],
 [
 "Evento, 3 ore",
-450,
+390,
 false,
 true
 ]
@@ -162,25 +162,25 @@ true
 "o": [
 [
 "Montaggio delle tue riprese, per reel",
-99,
+69,
 false,
 true
 ],
 [
 "4 reel in mezza giornata di riprese",
-690,
+490,
 false,
 true
 ],
 [
 "8 reel in una giornata di riprese",
-1190,
+890,
 false,
 true
 ],
 [
 "Video aziendale",
-1900,
+1390,
 false,
 true
 ]
@@ -192,19 +192,19 @@ true
 "o": [
 [
 "Gestione dei social media",
-690,
+490,
 true,
 true
 ],
 [
 "Configurazione del profilo Google",
-349,
+199,
 false,
 false
 ],
 [
 "Gestione del profilo Google",
-149,
+79,
 true,
 false
 ]
@@ -216,13 +216,13 @@ false
 "o": [
 [
 "Configurazione della campagna",
-490,
+290,
 false,
 true
 ],
 [
 "Gestione",
-490,
+290,
 true,
 true
 ]
@@ -234,19 +234,19 @@ true
 "o": [
 [
 "Volantino o biglietto da visita",
-190,
+120,
 false,
 true
 ],
 [
 "Menu del ristorante",
-390,
+240,
 false,
 true
 ],
 [
 "Etichetta o confezione",
-590,
+390,
 false,
 true
 ]
@@ -257,25 +257,25 @@ true
 {
 "k": "Start",
 "n": "Start",
-"p": 790,
+"p": 490,
 "m": false
 },
 {
 "k": "Content",
 "n": "Content",
-"p": 1490,
+"p": 990,
 "m": true
 },
 {
 "k": "Pro",
 "n": "Pro",
-"p": 2690,
+"p": 1690,
 "m": true
 },
 {
 "k": "Eröffnung",
 "n": "Apertura",
-"p": 2990,
+"p": 1790,
 "m": false
 }
 ]

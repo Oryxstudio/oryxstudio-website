@@ -2,15 +2,15 @@
 ORYX.add({
 "de": {
 "pxFrom": "ab",
-"fr_marke": "ab 790 €",
-"fr_website": "ab 1.490 €",
-"fr_app": "ab 1.490 €",
-"fr_ki-agent": "ab 1.490 €",
-"fr_foto": "ab 190 €",
-"fr_video": "ab 99 €",
-"fr_marketing": "ab 690 € pro Monat",
-"fr_werbung": "ab 490 €",
-"fr_print": "ab 190 €",
+"fr_marke": "ab 490 €",
+"fr_website": "ab 890 €",
+"fr_app": "ab 890 €",
+"fr_ki-agent": "ab 890 €",
+"fr_foto": "ab 149 €",
+"fr_video": "ab 69 €",
+"fr_marketing": "ab 490 € pro Monat",
+"fr_werbung": "ab 290 €",
+"fr_print": "ab 120 €",
 "cat": [
 {
 "k": "Marke",
@@ -18,13 +18,13 @@ ORYX.add({
 "o": [
 [
 "Logo",
-790,
+490,
 false,
 true
 ],
 [
 "Visuelle Identität",
-2490,
+1490,
 false,
 true
 ]
@@ -36,31 +36,31 @@ true
 "o": [
 [
 "Einseiter",
-1490,
+890,
 false,
 true
 ],
 [
 "Website bis 6 Seiten",
-2990,
+1790,
 false,
 true
 ],
 [
 "Website mit Animation und 3D",
-4900,
+2990,
 false,
 true
 ],
 [
 "Online-Shop",
-4900,
+2990,
 false,
 true
 ],
 [
 "Pflege und Updates",
-79,
+49,
 true,
 true
 ]
@@ -72,19 +72,19 @@ true
 "o": [
 [
 "Klickbarer Prototyp",
-1490,
+890,
 false,
 true
 ],
 [
 "Web-App",
-7900,
+4900,
 false,
 true
 ],
 [
 "App für iPhone und Android",
-14900,
+9900,
 false,
 true
 ]
@@ -96,37 +96,37 @@ true
 "o": [
 [
 "WhatsApp-Agent, Einrichtung",
-1490,
+890,
 false,
 true
 ],
 [
 "WhatsApp-Agent, Betrieb",
-199,
-true,
-true
-],
-[
-"Agent für Website und Instagram, Einrichtung",
-990,
-false,
-true
-],
-[
-"Agent für Website und Instagram, Betrieb",
 129,
 true,
 true
 ],
 [
+"Agent für Website und Instagram, Einrichtung",
+590,
+false,
+true
+],
+[
+"Agent für Website und Instagram, Betrieb",
+89,
+true,
+true
+],
+[
 "Automatisierung pro Ablauf",
-690,
+450,
 false,
 true
 ],
 [
 "KI-Bilder und Texte für Werbung",
-290,
+190,
 false,
 true
 ]
@@ -138,19 +138,19 @@ true
 "o": [
 [
 "Porträt, 60 Minuten, 10 Bilder",
-190,
+149,
 false,
 true
 ],
 [
 "Produkte und Speisen, 15 Bilder",
-390,
+290,
 false,
 true
 ],
 [
 "Veranstaltung, 3 Stunden",
-450,
+390,
 false,
 true
 ]
@@ -162,25 +162,25 @@ true
 "o": [
 [
 "Schnitt Ihrer Aufnahmen, pro Reel",
-99,
+69,
 false,
 true
 ],
 [
 "4 Reels an einem halben Drehtag",
-690,
+490,
 false,
 true
 ],
 [
 "8 Reels an einem Drehtag",
-1190,
+890,
 false,
 true
 ],
 [
 "Imagefilm",
-1900,
+1390,
 false,
 true
 ]
@@ -192,19 +192,19 @@ true
 "o": [
 [
 "Social-Media-Betreuung",
-690,
+490,
 true,
 true
 ],
 [
 "Google Profil einrichten",
-349,
+199,
 false,
 false
 ],
 [
 "Google Profil pflegen",
-149,
+79,
 true,
 false
 ]
@@ -216,13 +216,13 @@ false
 "o": [
 [
 "Einrichtung der Kampagne",
-490,
+290,
 false,
 true
 ],
 [
 "Betreuung",
-490,
+290,
 true,
 true
 ]
@@ -234,19 +234,19 @@ true
 "o": [
 [
 "Flyer oder Visitenkarte",
-190,
+120,
 false,
 true
 ],
 [
 "Speisekarte",
-390,
+240,
 false,
 true
 ],
 [
 "Etikett oder Verpackung",
-590,
+390,
 false,
 true
 ]
@@ -257,25 +257,25 @@ true
 {
 "k": "Start",
 "n": "Start",
-"p": 790,
+"p": 490,
 "m": false
 },
 {
 "k": "Content",
 "n": "Content",
-"p": 1490,
+"p": 990,
 "m": true
 },
 {
 "k": "Pro",
 "n": "Pro",
-"p": 2690,
+"p": 1690,
 "m": true
 },
 {
 "k": "Eröffnung",
 "n": "Eröffnung",
-"p": 2990,
+"p": 1790,
 "m": false
 }
 ]

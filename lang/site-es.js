@@ -6,10 +6,9 @@ ORYX.add({
 "navPrices": "Precios",
 "navTools": "Herramientas gratis",
 "navCta": "Pedir presupuesto",
-"navFree": "Grabación gratis",
 "navLoginL": "Acceso para fotógrafos",
 "skip": "Ir al contenido",
-"footAbout": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Con base en Rostock, Alemania, y trabajo en toda Europa.",
+"footAbout": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Trabajamos en toda Europa.",
 "footPages": "Páginas",
 "footContact": "Contacto",
 "footLegal": "Legal",
@@ -19,8 +18,7 @@ ORYX.add({
 "a_lang": "Idioma",
 "a_nav": "Navegación principal",
 "a_home": "ORYX, página de inicio",
-"navSite": "Web gratis",
-"navWa": "Agente de WhatsApp",
-"navRo": "En Rostock"
+"navSite": "Ofertas gratis",
+"navWa": "Agente de WhatsApp"
 }
 });

@@ -6,10 +6,9 @@ ORYX.add({
 "navPrices": "Fiyatlar",
 "navTools": "Ücretsiz araçlar",
 "navCta": "Teklif isteyin",
-"navFree": "Ücretsiz çekim",
 "navLoginL": "Fotoğrafçı girişi",
 "skip": "İçeriğe geç",
-"footAbout": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Merkezimiz Almanya’nın Rostock kentinde, tüm Avrupa için çalışıyoruz.",
+"footAbout": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Tüm Avrupa için çalışıyoruz.",
 "footPages": "Sayfalar",
 "footContact": "İletişim",
 "footLegal": "Yasal",
@@ -19,8 +18,7 @@ ORYX.add({
 "a_lang": "Dil",
 "a_nav": "Ana menü",
 "a_home": "ORYX, ana sayfa",
-"navSite": "Ücretsiz site",
-"navWa": "WhatsApp asistanı",
-"navRo": "Rostock’ta"
+"navSite": "Ücretsiz teklifler",
+"navWa": "WhatsApp asistanı"
 }
 });

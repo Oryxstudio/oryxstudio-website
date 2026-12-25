@@ -2,15 +2,15 @@
 ORYX.add({
 "tr": {
 "pxFrom": "başlangıç",
-"fr_marke": "başlangıç 790 €",
-"fr_website": "başlangıç 1.490 €",
-"fr_app": "başlangıç 1.490 €",
-"fr_ki-agent": "başlangıç 1.490 €",
-"fr_foto": "başlangıç 190 €",
-"fr_video": "başlangıç 99 €",
-"fr_marketing": "başlangıç 690 € aylık",
-"fr_werbung": "başlangıç 490 €",
-"fr_print": "başlangıç 190 €",
+"fr_marke": "başlangıç 490 €",
+"fr_website": "başlangıç 890 €",
+"fr_app": "başlangıç 890 €",
+"fr_ki-agent": "başlangıç 890 €",
+"fr_foto": "başlangıç 149 €",
+"fr_video": "başlangıç 69 €",
+"fr_marketing": "başlangıç 490 € aylık",
+"fr_werbung": "başlangıç 290 €",
+"fr_print": "başlangıç 120 €",
 "cat": [
 {
 "k": "Marke",
@@ -18,13 +18,13 @@ ORYX.add({
 "o": [
 [
 "Logo",
-790,
+490,
 false,
 true
 ],
 [
 "Görsel kimlik",
-2490,
+1490,
 false,
 true
 ]
@@ -36,31 +36,31 @@ true
 "o": [
 [
 "Tek sayfalık site",
-1490,
+890,
 false,
 true
 ],
 [
 "6 sayfaya kadar web sitesi",
-2990,
+1790,
 false,
 true
 ],
 [
 "Animasyonlu ve 3D web sitesi",
-4900,
+2990,
 false,
 true
 ],
 [
 "Online mağaza",
-4900,
+2990,
 false,
 true
 ],
 [
 "Bakım ve güncellemeler",
-79,
+49,
 true,
 true
 ]
@@ -72,19 +72,19 @@ true
 "o": [
 [
 "Tıklanabilir prototip",
-1490,
+890,
 false,
 true
 ],
 [
 "Web uygulaması",
-7900,
+4900,
 false,
 true
 ],
 [
 "iPhone ve Android uygulaması",
-14900,
+9900,
 false,
 true
 ]
@@ -96,37 +96,37 @@ true
 "o": [
 [
 "WhatsApp asistanı, kurulum",
-1490,
+890,
 false,
 true
 ],
 [
 "WhatsApp asistanı, işletim",
-199,
-true,
-true
-],
-[
-"Web sitesi ve Instagram asistanı, kurulum",
-990,
-false,
-true
-],
-[
-"Web sitesi ve Instagram asistanı, işletim",
 129,
 true,
 true
 ],
 [
+"Web sitesi ve Instagram asistanı, kurulum",
+590,
+false,
+true
+],
+[
+"Web sitesi ve Instagram asistanı, işletim",
+89,
+true,
+true
+],
+[
 "İş akışı başına otomasyon",
-690,
+450,
 false,
 true
 ],
 [
 "Reklam için yapay zekâ görselleri ve metinleri",
-290,
+190,
 false,
 true
 ]
@@ -138,19 +138,19 @@ true
 "o": [
 [
 "Portre, 60 dakika, 10 fotoğraf",
-190,
+149,
 false,
 true
 ],
 [
 "Ürün ve yemek, 15 fotoğraf",
-390,
+290,
 false,
 true
 ],
 [
 "Etkinlik, 3 saat",
-450,
+390,
 false,
 true
 ]
@@ -162,25 +162,25 @@ true
 "o": [
 [
 "Çekimlerinizin kurgusu, reels başına",
-99,
+69,
 false,
 true
 ],
 [
 "Yarım günlük çekimden 4 reels",
-690,
+490,
 false,
 true
 ],
 [
 "Bir günlük çekimden 8 reels",
-1190,
+890,
 false,
 true
 ],
 [
 "Tanıtım filmi",
-1900,
+1390,
 false,
 true
 ]
@@ -192,19 +192,19 @@ true
 "o": [
 [
 "Sosyal medya yönetimi",
-690,
+490,
 true,
 true
 ],
 [
 "Google profili kurulumu",
-349,
+199,
 false,
 false
 ],
 [
 "Google profili bakımı",
-149,
+79,
 true,
 false
 ]
@@ -216,13 +216,13 @@ false
 "o": [
 [
 "Kampanya kurulumu",
-490,
+290,
 false,
 true
 ],
 [
 "Yönetim",
-490,
+290,
 true,
 true
 ]
@@ -234,19 +234,19 @@ true
 "o": [
 [
 "El ilanı veya kartvizit",
-190,
+120,
 false,
 true
 ],
 [
 "Menü",
-390,
+240,
 false,
 true
 ],
 [
 "Etiket veya ambalaj",
-590,
+390,
 false,
 true
 ]
@@ -257,25 +257,25 @@ true
 {
 "k": "Start",
 "n": "Start",
-"p": 790,
+"p": 490,
 "m": false
 },
 {
 "k": "Content",
 "n": "Content",
-"p": 1490,
+"p": 990,
 "m": true
 },
 {
 "k": "Pro",
 "n": "Pro",
-"p": 2690,
+"p": 1690,
 "m": true
 },
 {
 "k": "Eröffnung",
 "n": "Açılış",
-"p": 2990,
+"p": 1790,
 "m": false
 }
 ]
