@@ -4,8 +4,8 @@ Quelle sind die HTML-Dateien im Hauptordner (Aufbau) und die Texte aus build.py.
 Titel und Beschreibungen: tools/meta.json. Braucht node, um lang/shoot-*.js zu lesen."""
 import html, json, os, re, subprocess
 SITE = 'https://oryxstudio.de/'
-# Erst auf True stellen, wenn das Impressum vollständig ist: gibt Meta-Robots, robots.txt und Sitemap zusammen frei.
-SEARCH = False
+# True gibt Meta-Robots, robots.txt und Sitemap zusammen frei. Rechtliche Seiten bleiben immer noindex, damit die Anschrift nicht in Suchergebnissen steht.
+SEARCH = True
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
 PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten']
@@ -71,7 +71,7 @@ def data(p, l, t, meta, prices):
 
 def head(p, l, t, meta, prices):
     title, desc = meta[p][l]; dupe = p in LEGAL and l not in ('en', 'de'); of = ['en', 'de'] if p in LEGAL else LANGS
-    h = f'<title>{esc(title)}</title>\n' + ('' if SEARCH and p not in CLOSED else '<meta name="robots" content="noindex, nofollow">\n')
+    h = f'<title>{esc(title)}</title>\n' + ('' if SEARCH and p not in CLOSED + LEGAL else '<meta name="robots" content="noindex, nofollow">\n')
     if desc: h += f'<meta name="description" content="{attr(desc)}">\n'
     if p in CLOSED: return h
     h += f'<link rel="canonical" href="{url(p, "en" if dupe else l)}">\n'
