@@ -1,9 +1,11 @@
+// Needs npm: it fetches the Stripe package into a temporary folder.
 // Runs the function "pay" against a throwaway Postgres and a small imitation of Stripe. Usage: node --experimental-strip-types db/test-pay.mjs
 // It proves our own steps and sums, not that Stripe accepts the calls: that needs Stripe's test mode.
 import {execFileSync as run} from 'node:child_process';
-import {mkdtempSync, copyFileSync, rmSync} from 'node:fs';
+import {mkdtempSync, copyFileSync, rmSync, readFileSync, writeFileSync} from 'node:fs';
 const D = mkdtempSync('/tmp/pay-'), B = '/usr/lib/postgresql/16/bin', H = new URL('.', import.meta.url).pathname;
 copyFileSync(H + 'schema.sql', D + '/schema.sql'); run('chown', ['-R', 'postgres', D]);
+run('npm', ['i', '--prefix', D, '--ignore-scripts', '--silent', 'stripe@23.4.0']);
 const pg = c => run('su', ['postgres', '-c', c], {stdio: 'ignore'});
 const sql = q => run('psql', ['-h', D, '-p', '5998', '-U', 'postgres', '-qAt', '-v', 'ON_ERROR_STOP=1', '-c', q], {stdio: ['ignore', 'pipe', 'pipe']}).toString().trim();
 const lit = v => v === null ? 'null' : typeof v === 'object' ? `'${JSON.stringify(v).replaceAll("'", "''")}'::jsonb` : typeof v === 'string' ? `'${v.replaceAll("'", "''")}'` : String(v);
@@ -15,36 +17,39 @@ let bad = 0; const is = (n, got, want) => { const g = JSON.stringify(got), w = J
 const S = {sessions: {}, charges: {}, fees: {}, acc: {}, keys: {}, calls: [], n: 0, late: false}, id = p => p + ++S.n;
 const wrong = (code, status = 400) => ({status, j: {error: {code, message: code}}});
 function pay(sid) { const s = S.sessions[sid], c = {id: id('ch_'), amount: s.amount_total, amount_refunded: 0, disputed: false, application_fee: id('fee_'), transfer: {destination_payment: id('py_')}, acct: s.dest};
-  S.fees[c.application_fee] = {id: c.application_fee, amount: s.fee, refunded: false, acct: s.dest}; S.charges[s.payment_intent = id('pi_')] = c; S.acc[s.dest].bal += s.amount_total - s.fee; Object.assign(s, {status: 'complete', payment_status: 'paid', url: null}); return c; }
+  c.payment_intent = null; S.fees[c.application_fee] = {id: c.application_fee, amount: s.fee, refunded: false, acct: s.dest}; S.charges[c.payment_intent = s.payment_intent = id('pi_')] = c; c.ref = s.ref; S.acc[s.dest].bal += s.amount_total - s.fee; Object.assign(s, {status: 'complete', payment_status: 'paid', url: null}); return c; }
 function api(m, p, b, h) {
   const q = p.split('?')[0], one = q.split('/').pop(), me = S.acc[h['Stripe-Account']]; let x;
   if (q === '/v2/core/accounts') { x = id('acct_'); S.acc[x] = {bal: 0, up: false, manual: false, body: b}; return {j: {id: x}}; }
   if (q === '/v2/core/account_links') return {j: {url: 'https://connect.stripe.com/' + b.account}};
-  if (q.startsWith('/v2/core/accounts/')) { const st = {status: S.acc[one].up ? 'active' : 'pending'}; return {j: {configuration: {merchant: {capabilities: {card_payments: st, stripe_balance: {payouts: st}}}, recipient: {capabilities: {stripe_balance: {stripe_transfers: st}}}}}}; }
+  if (q.startsWith('/v2/core/accounts/')) { const st = {status: S.acc[one].up ? 'active' : 'pending'}; return {j: {configuration: {recipient: {capabilities: {stripe_balance: {stripe_transfers: st}}}}}}; }
   if (q === '/v1/balance_settings') { me.manual = b.get('payments[payouts][schedule][interval]') === 'manual'; return {j: {}}; }
-  if (q === '/v1/checkout/sessions') { x = id('cs_'); const dest = b.get('payment_intent_data[transfer_data][destination]'); if (!dest || b.get('payment_intent_data[on_behalf_of]') !== dest) return wrong('params');
-    S.sessions[x] = {id: x, status: 'open', payment_status: 'unpaid', currency: b.get('line_items[0][price_data][currency]'), amount_total: +b.get('line_items[0][price_data][unit_amount]'), fee: +b.get('payment_intent_data[application_fee_amount]'), dest, success_url: b.get('success_url'), url: 'https://checkout.stripe.com/' + x}; return {j: S.sessions[x]}; }
+  if (q === '/v1/checkout/sessions') { x = id('cs_'); const dest = b.get('payment_intent_data[transfer_data][destination]'); if (!dest || b.has('payment_intent_data[on_behalf_of]')) return wrong('params');
+    S.sessions[x] = {id: x, status: 'open', payment_status: 'unpaid', currency: b.get('line_items[0][price_data][currency]'), amount_total: +b.get('line_items[0][price_data][unit_amount]'), fee: +b.get('payment_intent_data[application_fee_amount]'), dest, ref: b.get('payment_intent_data[metadata][ref]'), success_url: b.get('success_url'), url: 'https://checkout.stripe.com/' + x}; return {j: S.sessions[x]}; }
   if (q.endsWith('/expire')) { S.sessions[q.split('/')[4]].status = 'expired'; return {j: {}}; }
   if (q.startsWith('/v1/checkout/sessions/')) return {j: S.sessions[one]};
-  if (q.startsWith('/v1/payment_intents/')) return {j: {latest_charge: S.charges[one]}};
+  if (q.startsWith('/v1/payment_intents/')) return {j: {latest_charge: S.charges[one], metadata: {ref: S.charges[one].ref}}};
+  if (q.startsWith('/v1/disputes/')) return {j: {charge: one.replace('dp_', '')}};
+  if (q.startsWith('/v1/charges/ch_')) return {j: Object.values(S.charges).find(c => c.id === one)};
+  if (q.startsWith('/v1/payouts/')) return {j: S.outs[one]};
   if (q.startsWith('/v1/application_fees/')) { const f = S.fees[q.split('/')[3]]; if (m === 'POST') { if (f.refunded) return wrong('fee_already_refunded'); f.refunded = true; S.acc[f.acct].bal += f.amount; } return {j: f}; }
   if (q === '/v1/refunds') { const c = Object.values(S.charges).find(c => c.id === b.get('charge')), n = +b.get('amount'); if (b.get('reverse_transfer') !== 'true' || c.amount_refunded + n > c.amount || S.acc[c.acct].bal < n) return wrong('refund'); c.amount_refunded += n; S.acc[c.acct].bal -= n; return {j: {id: id('re_')}}; }
   if (q === '/v1/balance') return {j: {available: [{currency: 'eur', amount: S.late ? 0 : me.bal}]}};
   if (q.startsWith('/v1/charges/py_')) return {j: {balance_transaction: {currency: 'eur', net: 1}}};
-  if (q === '/v1/payouts') { const n = +b.get('amount'); if (n > me.bal) return wrong('balance_insufficient'); me.bal -= n; (me.out ??= []).push(n); return {j: {id: id('po_')}}; }
+  if (q === '/v1/payouts') { const n = +b.get('amount'); if (n > me.bal) return wrong('balance_insufficient'); me.bal -= n; (me.out ??= []).push(n); x = id('po_'); (S.outs ??= {})[x] = {id: x, status: 'paid', metadata: {ref: b.get('metadata[ref]')}}; return {j: S.outs[x]}; }
   return wrong('unknown ' + q, 404);
 }
 let user = null, handler;
 globalThis.fetch = async (u, o = {}) => {
-  u = String(u); const res = (status, j) => new Response(j === undefined ? null : JSON.stringify(j), {status});
+  u = String(u); const res = (status, j) => new Response(j === undefined ? null : JSON.stringify(j), {status, headers: {'request-id': 'r'}});
   if (u.includes('/auth/v1/user')) return user ? res(200, {id: user}) : res(401, {});
   if (u.includes('/rest/v1/rpc/')) { const f = u.split('/').pop(), a = JSON.parse(o.body); const out = sql(`set role service_role;select to_jsonb(x) from public.${f}(${Object.entries(a).map(([k, v]) => `${k}=>${lit(v)}`).join(',')}) x`); return f === 'pay_account_set' ? res(204) : res(200, out ? JSON.parse(out) : null); }
-  const p = u.replace('https://api.stripe.com', ''), h = o.headers, k = h['Idempotency-Key']; if (h.Authorization !== 'Bearer ' + process.env.STRIPE_KEY) throw Error('key');
+  const w = new URL(u), p = w.pathname + w.search, h = Object.fromEntries([...new Headers(o.headers)].map(([k, v]) => [({'stripe-account': 'Stripe-Account', 'idempotency-key': 'Idempotency-Key', authorization: 'Authorization'})[k] ?? k, v])), k = h['Idempotency-Key']; if (h.Authorization !== 'Bearer ' + process.env.STRIPE_KEY) throw Error('key');
   S.calls.push([o.method, p]); if (k && S.keys[k]) return res(200, S.keys[k]);
   const r = api(o.method, p, o.body && (p.startsWith('/v2') ? JSON.parse(o.body) : new URLSearchParams(o.body)), h); if (k && !r.status) S.keys[k] = r.j; return res(r.status ?? 200, r.j);
 };
-const load = async stripeKey => { process.env.STRIPE_KEY = stripeKey; const f = `${D}/pay${++S.n}.ts`; copyFileSync(H + 'pay.ts', f); await import(f); };
-globalThis.Deno = {env: {get: n => ({SUPABASE_URL: 'http://x', SUPABASE_SECRET_KEYS: '{"default":"sb_secret_x"}', STRIPE_KEY: process.env.STRIPE_KEY})[n]}, serve: f => handler = f};
+const load = async stripeKey => { process.env.STRIPE_KEY = stripeKey; const f = `${D}/pay${++S.n}.ts`; writeFileSync(f, readFileSync(H + 'pay.ts', 'utf8').replace('npm:stripe@23.4.0', 'stripe')); await import(f); };
+globalThis.Deno = {env: {get: n => ({SUPABASE_URL: 'http://x', SUPABASE_SECRET_KEYS: '{"default":"sb_secret_x"}', STRIPE_KEY: process.env.STRIPE_KEY, STRIPE_WEBHOOK_SECRET: process.env.HOOKS})[n]}, serve: f => handler = f};
 console.error = (...a) => process.env.SHOW && console.log("   >", ...a);
 const ask = async b => { const r = await handler(new Request('http://x/pay', {method: 'POST', headers: {origin: 'https://oryxstudio.de', authorization: 'Bearer t'}, body: JSON.stringify(b)})); return {status: r.status, ...(await r.json())}; };
 const sync = async () => { sql(`update oryx.gate set last='-infinity'`); await ask({do: 'sync'}); };
@@ -68,14 +73,14 @@ try {
   is('no payment without a payout account', start(1), /not set up payouts/);
   user = U; is('no account yet', (await ask({do: 'account'})).state, 'none');
   is('photographer goes to Stripe', (await ask({do: 'onboard', lang: 'de'})).url, /connect\.stripe\.com/);
-  const A = Object.keys(S.acc)[0]; is('unfinished account', (await ask({do: 'account'})).state, 'started');
+  const A = Object.keys(S.acc)[0], B0 = S.acc[A].body; is('account exactly as set up with Stripe', [B0.dashboard, B0.defaults.responsibilities, Object.keys(B0.configuration)], ['express', {fees_collector: 'application', losses_collector: 'application'}, ['recipient']]); is('unfinished account', (await ask({do: 'account'})).state, 'started');
   await ask({do: 'onboard'}); is('second click opens no second account', Object.keys(S.acc).length, 1);
   S.acc[A].up = true; is('finished account', (await ask({do: 'account'})).state, 'ready'); is('Stripe pays out only when told', S.acc[A].manual, true);
 
   is('only a chosen photographer', start(6), /choose the photographer/); is('not more than 60 days ahead', start(7), /60 days/);
   const T = start(1).token; is('link again is the same', start(1).token, T);
   const s0 = await ask({do: 'show', token: T}); is('client sees the job', [s0.status, s0.open, s0.photographer, s0.title], ['offen', true, "Lena O'Hara", 'Family & dog']);
-  is('client sees no ids', Object.keys(s0).some(k => /ref|account|session|fee|token/.test(k)), false);
+  is('client sees no ids', Object.keys(s0).some(k => /^ref$|account|session|fee|token/.test(k)), false);
   is('wrong link', (await ask({do: 'show', token: 'f'.repeat(32)})).status, 404); is('broken link', (await ask({do: 'show', token: "' or 1"})).status, 404);
   const [p1, p2] = await Promise.all([ask({do: 'pay', token: T, lang: 'de'}), ask({do: 'pay', token: T, lang: 'de'})]); is('two clicks, one payment page', [p1.url === p2.url, Object.keys(S.sessions).length], [true, 1]);
   is('sum and share', [S.sessions[last()].amount_total, S.sessions[last()].fee, S.sessions[last()].dest], [12000, 1800, A]); is('back to the German page', S.sessions[last()].success_url, `https://oryxstudio.de/de/zahlung.html?paid=1#${T}`);
@@ -102,7 +107,24 @@ try {
   oryx({do: 'payment_done', application: NEW(5)}); c5.disputed = true; oryx({do: 'payout', application: NEW(5)}); await sync(); is('a disputed card payment is not paid out', state(NEW(5)), 'problem');
   is('refund of 30% does not exist', oryx({do: 'refund', application: NEW(5), percent: 30}), /nothing found/);
   is('a job with a payment cannot be deleted', (() => { try { sql(`delete from jobs where id='S-JOB1'`); return 'deleted'; } catch { return 'kept'; } })(), 'kept');
-  is('overview', oryx({do: 'overview'}).payments.length, 5);
+  /* webhooks */
+  const {default: Stripe} = await import(D + '/node_modules/stripe/esm/stripe.esm.node.js'), sdk = new Stripe('x');
+  const hook = async (ev, secret = 'whsec_b') => { const body = JSON.stringify({livemode: false, ...ev}); return (await handler(new Request('http://x/pay', {method: 'POST', headers: {'stripe-signature': sdk.webhooks.generateTestHeaderString({payload: body, secret})}, body}))).status; };
+  const full = (type, id, o) => ({object: 'event', type, data: {object: {id}}, ...o}), thin = (type, id, o) => ({object: 'v2.core.event', type, related_object: {id}, ...o});
+  const po = sql(`select payout from oryx.payments where ref='${NEW(1)}'`); S.outs[po].status = 'failed';
+  is('no webhook secret: refused', await hook(full('payout.failed', po, {account: A})), 400);
+  process.env.HOOKS = 'whsec_a, whsec_b'; await load('sk_test_x');
+  is('wrong signature: refused', [await hook(full('payout.failed', po, {account: A}), 'whsec_x'), state(NEW(1))], [400, 'ausgezahlt']);
+  is('failed payout comes back', [await hook(full('payout.failed', po, {account: A})), state(NEW(1))], [200, 'problem']);
+  S.acc[A].bal += 10200; oryx({do: 'payment_done', application: NEW(1)}); old(1); oryx({do: 'payout', application: NEW(1)}); await sync(); is('and can be sent again', [state(NEW(1)), S.acc[A].out.at(-1), sql(`select payout from oryx.payments where ref='${NEW(1)}'`) !== po], ['ausgezahlt', 10200, true]);
+  is('late event of the old payout changes nothing', [await hook(thin('v1.payout.failed', po, {context: A})), state(NEW(1))], [200, 'ausgezahlt']);
+  const c1 = Object.values(S.charges)[0]; c1.disputed = true; await hook(full('charge.dispute.created', 'dp_' + c1.id)); is('dispute after the payout: noted', [state(NEW(1)), sql(`select error from oryx.payments where ref='${NEW(1)}'`)], ['ausgezahlt', 'disputed']);
+  S.acc[A].up = false; await hook(thin('v2.core.account[configuration.recipient].capability_status_updated', A)); is('account blocked by Stripe: closed here too', sql(`select stripe_ready from photographers where ref='P-TESTAA'`), 'f');
+  S.acc[A].up = true; await hook(thin('v2.core.account[requirements].updated', A)); is('and open again', sql(`select stripe_ready from photographers where ref='P-TESTAA'`), 't');
+  sql(`insert into jobs(id,title,kind,city,country,date) values('S-JOB8','X','auto','Wien','AT','flexibel');insert into applications(ref,job,photographer,price,status) values('F-TEST08','S-JOB8','P-TESTAA',50,'gewaehlt')`);
+  await ask({do: 'pay', token: start(8).token}); const c8 = pay(last()); await hook(full('payment_intent.succeeded', c8.payment_intent)); is('paid by webhook', state(NEW(8)), 'bezahlt');
+  c8.amount_refunded = 100; await hook(thin('v1.charge.refunded', c8.id)); is('refunded by hand at Stripe: stopped', state(NEW(8)), 'problem');
+  is('overview', oryx({do: 'overview'}).payments.length, 6);
   const n = S.calls.length; await ask({do: 'sync'}); await ask({do: 'sync'}); is('asking often costs nothing', S.calls.length - n, 0);
 } finally { try { pg(`${B}/pg_ctl -D ${D}/db stop -m immediate`); } catch {} rmSync(D, {recursive: true, force: true}); }
 console.log(bad ? bad + ' failed' : 'all good'); process.exit(bad ? 1 : 0);

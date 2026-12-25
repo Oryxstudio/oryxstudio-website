@@ -129,10 +129,14 @@ end$$;
 create or replace function public.pay_account(p_user uuid) returns jsonb language sql stable security definer set search_path='' as
 $$select jsonb_build_object('ref',p.ref,'name',p.name,'email',p.email,'country',p.country,'account',p.stripe_account,'ready',p.stripe_ready) from public.photographers p join public.contracts c on c.version=p.contract_version and c.ready
   where p.user_id=p_user and p.status='angenommen' and p.signed_at is not null$$;
+create or replace function public.pay_account_of(p_account text) returns jsonb language sql stable security definer set search_path='' as
+$$select jsonb_build_object('ref',ref,'account',stripe_account,'ready',stripe_ready) from public.photographers where stripe_account=p_account$$;
+create or replace function public.pay_ref(p_ref text) returns jsonb language sql stable security definer set search_path='' as
+$$select oryx.pay_row(x) from oryx.payments x where x.ref=p_ref$$;
 create or replace function public.pay_account_set(p_ref text,p_account text,p_ready boolean) returns void language sql security definer set search_path='' as
 $$update public.photographers set stripe_account=p_account,stripe_ready=p_ready where ref=p_ref and (stripe_account is null or stripe_account=p_account)$$;
-revoke all on function public.pay_get(text),public.pay_todo(),public.pay_set(text,text,jsonb),public.pay_account(uuid),public.pay_account_set(text,text,boolean) from public,anon,authenticated;
-grant execute on function public.pay_get(text),public.pay_todo(),public.pay_set(text,text,jsonb),public.pay_account(uuid),public.pay_account_set(text,text,boolean) to service_role;
+revoke all on function public.pay_get(text),public.pay_todo(),public.pay_set(text,text,jsonb),public.pay_account(uuid),public.pay_account_of(text),public.pay_ref(text),public.pay_account_set(text,text,boolean) from public,anon,authenticated;
+grant execute on function public.pay_get(text),public.pay_todo(),public.pay_set(text,text,jsonb),public.pay_account(uuid),public.pay_account_of(text),public.pay_ref(text),public.pay_account_set(text,text,boolean) to service_role;
 -- the photographer sees the state of the own payments and reports a finished shoot
 create or replace function public.my_payments() returns table(ref text,status text) language sql stable security definer set search_path='' as
 $$select x.ref,x.status from oryx.payments x join public.applications a on a.ref=x.ref where a.photographer=oryx.me()$$;
