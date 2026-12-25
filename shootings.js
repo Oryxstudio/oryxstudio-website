@@ -28,10 +28,12 @@ const day=s=>/^\d{4}-\d{2}-\d{2}$/.test(s||'')?new Intl.DateTimeFormat(loc(),{da
 const money=b=>b===0?t('free'):b>0?eur(b):t('offers');
 /* countries by ISO code; the browser knows their names in every language */
 const LAND='AL AD AT BE BA BG HR CY CZ DK EE FI FR DE GR HU IS IE IT XK LV LI LT LU MT MD MC ME NL MK NO PL PT RO SM RS SK SI ES SE CH TR UA GB'.split(' ');
+/* Stripe can pay photographers only there (docs.stripe.com/connect/cross-border-payouts); jobs can come from every country in LAND */
+const PAY='AT BE BG CH CY CZ DE DK EE ES FI FR GB GR HR HU IE IT LI LT LU LV MT NL NO PL PT RO SE SI SK'.split(' ');
 const land=c=>LAND.includes(c)?new Intl.DisplayNames([ORYX.lang],{type:'region'}).of(c):'';
 const place=o=>[o.city,land(o.country)].filter(Boolean).join(', ');
 const byName=cs=>cs.map(c=>[c,land(c)]).sort((a,b)=>a[1].localeCompare(b[1],ORYX.lang));
-const drawLand=()=>document.querySelectorAll('[data-land]').forEach(s=>{const v=s.value;s.innerHTML=`<option value="">${esc(t('pickC'))}</option>`+byName(LAND).map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join('');s.value=v});
+const drawLand=()=>document.querySelectorAll('[data-land]').forEach(s=>{const v=s.value;s.innerHTML=`<option value="">${esc(t('pickC'))}</option>`+byName(s.dataset.land==='pay'?PAY:LAND).map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join('');s.value=v});
 drawLand();
 const facts=o=>`<span class="sh-facts"><b>${esc(money(o.budget))}</b><span>${esc(place(o))}</span><span>${esc(day(o.date))}</span>${o.level==='profi'?`<span>${esc(t('lv').profi)}</span>`:''}</span>`;
 const today=()=>{const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`};
