@@ -5,10 +5,11 @@
 .sh main *{min-width:0}
 .sh :where(legend){padding:0}
 .sh select{font:inherit;color:inherit}
-.sh main h2{font-size:clamp(2.1rem,3.9vw,3.6rem)}
 
 /* hero */
 .sh-hero h1{max-width:12ch}
+.sh .hero.short .in{padding-top:calc(var(--nav) + 12px)}
+.sh-hero{min-height:560px!important}
 .sh-note{background:var(--gold);color:var(--night);padding:6px 14px;font-size:.9rem;text-shadow:none}
 .sh-ask{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px;font-size:clamp(1.25rem,2vw,1.75rem);font-weight:500;line-height:1.4}
 .sh-ask :is(select,input){appearance:none;background:none;border:0;border-bottom:2px solid var(--gold);border-radius:0;min-height:52px;padding:4px 2px;color:var(--gold);font-weight:500;cursor:pointer}
@@ -19,8 +20,8 @@
 /* short top of the form pages */
 .sh-top{position:relative;z-index:2;background:var(--green);color:var(--sand)}
 .sh-top canvas{position:absolute;inset:0 0 -56px;width:100%;height:calc(100% + 56px);pointer-events:none}
-.sh-top .wrap{position:relative;display:grid;gap:22px;justify-items:start;align-content:end;min-height:min(58svh,520px);padding-top:calc(var(--nav) + 56px);padding-bottom:56px;text-shadow:0 1px 18px rgb(28 35 19/.75)}
-.sh-top h1{max-width:13ch;font-size:clamp(2.6rem,5.4vw,5.2rem)}.sh-top .lead{max-width:46ch}
+.sh-top .wrap{position:relative;display:grid;gap:22px;justify-items:start;align-content:end;min-height:max(460px,58svh);padding-top:calc(var(--nav) + 56px);padding-bottom:56px;text-shadow:0 1px 18px rgb(28 35 19/.75)}
+.sh-top h1{max-width:15ch;font-size:clamp(2.3rem,4.4vw,4.2rem)}.sh-top .lead{max-width:46ch}
 .sh-top+section{padding-top:clamp(104px,12vw,160px)}
 
 /* board */
@@ -52,7 +53,6 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
 /* how */
 .sh-how{background:var(--gold);color:var(--deep);padding-block:clamp(56px,8vw,104px)}
 .sh-how .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:56px clamp(32px,6vw,96px)}
-.sh main .sh-how h2{font-size:clamp(24px,2.8vw,36px)}
 .sh-how ol{list-style:none;counter-reset:s;margin:28px 0 32px}
 .sh-how li{counter-increment:s;display:grid;grid-template-columns:44px minmax(0,1fr);padding:16px 0;border-top:1.5px solid rgb(34 42 22/.35)}
 .sh-how li::before{content:counter(s);font-weight:700;font-size:20px;line-height:1.35}
@@ -163,7 +163,7 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
 
 /* phones: calmer sizes. Fields stay at 16px, below that iOS zooms in while typing */
 @media(max-width:700px){
- .sh main h2{font-size:1.55rem}.sh main :is(.sh-next,.sh-side) h2{font-size:1.25rem}.sh main .sh-how h2{font-size:1.375rem}
+ .sh main :is(.sh-next,.sh-side) h2{font-size:1.25rem}
  .sh-note{font-size:.875rem;padding:5px 10px}
  .sh .hero.short .in{padding-top:min(46vw,200px);padding-bottom:84px}
  .sh-ask{font-size:16px;gap:6px 10px}.sh-ask :is(select,input){min-height:40px}.sh-ask input{width:6em}.sh-ask .btn{font-size:.9375rem;margin-top:8px}
@@ -201,3 +201,57 @@ background:linear-gradient(var(--c) 0 0) 0 0/var(--n) var(--w),linear-gradient(v
 .sh-side1{margin-top:-8px;max-width:46ch;font-size:.9375rem;color:var(--gold)}
 .sh-cl{gap:20px;margin-bottom:14px}.sh-cl .link{padding-block:10px;font-size:.9375rem;color:inherit;background-size:0 0;text-decoration:none}.sh-cl .link[aria-pressed=true]{font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
 @media print{.sh-cl{display:none!important}}
+
+/* step by step: the bar shows where you are and takes you back */
+.sh-prog{list-style:none;counter-reset:p;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:12px}
+.sh-prog button{width:100%;min-height:44px;padding:10px 0 0;border:0;border-top:3px solid rgb(240 223 193/.28);background:none;color:inherit;text-align:start;font:inherit;font-size:15px;line-height:1.35;cursor:pointer;transition:border-color .4s var(--ease)}
+.sh-prog li{counter-increment:p}
+.sh-prog button::before{content:counter(p) ". "}
+.sh-prog button[disabled]{opacity:.7;cursor:default}
+.sh-prog button[data-done]{border-color:var(--sage)}
+.sh-prog button[aria-current]{border-color:var(--gold);font-weight:600;opacity:1}
+.sh-step{display:grid;gap:26px;animation:sh-in .5s var(--ease)}
+@keyframes sh-in{from{opacity:0;transform:translateX(14px)}}
+.sh-go{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px}
+.sh-go .sh-hint{flex:1 1 100%;margin:0}.sh .sh-go .sh-hint .link{padding:4px 0;min-height:32px;margin-inline-start:6px}
+.sh-sum{padding:12px 16px;border:1px solid var(--line)}.sh-sum b,.sh-est b{color:var(--gold)}
+@media(min-width:861px){.sh-sum{display:none}}
+@media(max-width:860px){.sh-est{display:none}.sh-prof .wrap>:has(#crit){order:2}}
+
+/* services to tick, each with its starting price */
+.sh-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.sh-tiles label{cursor:pointer;display:grid}.sh-tiles input,.sh-opt input{position:absolute;opacity:0;pointer-events:none}
+.sh-tiles span{display:grid;gap:4px;align-content:space-between;min-height:84px;padding:12px 14px;border:1.5px solid var(--line);transition:background-color .2s,color .2s}
+.sh-tiles b{font-weight:600;line-height:1.3}.sh-tiles small{font-size:14px;color:var(--gold)}
+.sh-tiles label:hover span{border-color:var(--gold)}
+.sh-tiles input:checked+span{background:var(--gold);border-color:var(--gold);color:var(--deep)}.sh-tiles input:checked+span small{color:inherit}
+:is(.sh-tiles,.sh-opt) input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
+#g-opt{display:grid;gap:24px}#g-opt:empty{display:none}
+.sh-form .sh-opt legend small{font-weight:400;font-size:14px;opacity:.85;margin-inline-start:8px}
+.sh-opt label{display:block;cursor:pointer;border-top:1px solid rgb(240 223 193/.22)}
+.sh-opt span{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:4px 14px;align-items:center;min-height:44px;padding:8px 0}
+.sh-opt span::before{content:"";width:16px;height:16px;border:1.5px solid var(--sage)}
+.sh-opt input:checked+span::before{background:var(--gold);border-color:var(--gold);box-shadow:inset 0 0 0 3px var(--deep)}
+.sh-opt b{font-weight:600;white-space:nowrap}
+.sh-est{padding:22px;background:var(--green);margin-bottom:32px;display:grid;gap:12px}
+.sh-est li::before{content:none!important}.sh-est li{display:flex;justify-content:space-between;gap:18px;padding:9px 0;border-bottom:1px solid rgb(240 223 193/.22);font-size:15px}.sh-est li span:last-child{white-space:nowrap}
+.sh-est .sum{font-size:1.0625rem;line-height:1.7}.sh-est .sum b{font:700 1.6rem/1.2 var(--display)}.sh-est .sh-hint{margin:0}
+
+/* photographers: what stays */
+.sh-top .acts{margin-top:4px}.sh-top .btn{text-shadow:none}
+.sh-calc{margin-top:28px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 20px;align-items:baseline;max-width:520px}
+.sh-calc label{font-weight:600}.sh-calc output{font:700 1.8rem/1 var(--display)}
+.sh-calc>:is(input,dl,p){grid-column:1/-1}
+.sh-calc input{appearance:none;width:100%;height:44px;margin:0;background:linear-gradient(var(--green),var(--green)) 0 50%/var(--p,14%) 4px no-repeat,linear-gradient(rgb(34 42 22/.3) 0 0) 0 50%/100% 4px no-repeat;cursor:pointer}
+.sh-calc input::-webkit-slider-thumb{appearance:none;width:26px;height:26px;border:0;border-radius:0;background:var(--night);transform:rotate(38deg) skew(-8deg,-8deg)}
+.sh-calc input::-moz-range-thumb{width:26px;height:26px;border:0;border-radius:0;background:var(--night);transform:rotate(38deg) skew(-8deg,-8deg)}
+.sh-calc dl>div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-top:1.5px solid rgb(34 42 22/.35);align-items:baseline}
+.sh-calc dd{font-weight:600}.sh-calc dl>div:last-child dd{font:700 1.8rem/1 var(--display)}
+.sh-calc p{font-size:15px}
+.sh-post .sh-done h2{max-width:14em}
+@media(max-width:700px){
+ .sh-prog{gap:8px}.sh-prog button{font-size:.875rem;min-height:40px;padding-top:7px}
+ .sh-step{gap:16px}.sh-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.sh-tiles span{min-height:64px;padding:9px 11px;font-size:.9375rem}.sh-tiles small,.sh-form .sh-opt legend small{font-size:.875rem}
+ .sh-go .btn{flex:1}.sh-go [data-last]:not([hidden]){flex:1;display:flex}.sh-est{padding:16px;margin-bottom:24px}.sh-est li{font-size:.9375rem;padding:7px 0}
+ .sh-calc{margin-top:16px}.sh-calc output,.sh-calc dl>div:last-child dd{font-size:1.375rem}.sh-calc p{font-size:.875rem}
+}

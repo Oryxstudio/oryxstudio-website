@@ -18,6 +18,7 @@ async function hub(d, message, mark) {
   if (r.status === 400) { r = await post([...base, phone]); if (r.status === 400) r = await post(base); }
   if (!r.ok) throw 0;
 }
+const byMail = p => esc(`mailto:${INBOX}?subject=${encodeURIComponent(p._subject)}&body=${encodeURIComponent(Object.entries(p).filter(([k]) => k[0] !== '_').map(([k, v]) => k + ': ' + v).join('\n'))}`);
 /* checks: [feldId, fehlerId, test, textSchluessel]; build(d) -> {payload, message, mark} */
 ORYX.form = (f, checks, build, label, okName) => {
   const $ = id => document.getElementById(id), send = f.querySelector('.send'), fail = f.querySelector('.fail'), ok = f.querySelector('.okstate');
@@ -29,11 +30,13 @@ ORYX.form = (f, checks, build, label, okName) => {
     const fd = new FormData(f), d = Object.fromEntries(fd); if (d._honey) return; d.leistungen = fd.getAll('leistung').join(', ');
     fail.textContent = ''; send.disabled = true; send.textContent = t('sending'); const {payload, message, mark} = build(d);
     try {
-      await Promise.any([mail(payload), hub(d, message, mark)]);
+      const m = mail(payload); await Promise.any([m, hub(d, message, mark)]);
       ok.querySelector('h3').textContent = t(okName).replace('%s', d.name.trim().split(' ')[0]); f.classList.add('done'); ok.focus({preventScroll: true}); ok.scrollIntoView({block: 'center'});
+      /* HubSpot bestätigt nur Name und Mail. Diese Zeile sagt, wie weit der Rest ist */
+      const p = ok.querySelector('[data-way]'); let end = 0; p.hidden = false;
+      m.then(() => { end = 1; p.textContent = t('wayOk'); }, () => { end = 1; p.innerHTML = `${t('wayFail')} <a class="link" href="${byMail(payload)}">${t('wayMail')}</a>`; }); setTimeout(() => { if (!end) p.textContent = t('wayWait'); }, 60);
     } catch (e) {
-      const body = Object.entries(payload).filter(([k]) => k[0] !== '_').map(([k, v]) => k + ': ' + v).join('\n');
-      fail.innerHTML = `${t('fail')} <a href="mailto:${INBOX}?subject=${esc(encodeURIComponent(payload._subject))}&body=${esc(encodeURIComponent(body))}"><b>${INBOX}</b></a>`;
+      fail.innerHTML = `${t('fail')} <a href="${byMail(payload)}"><b>${INBOX}</b></a>`;
     } finally { send.disabled = false; send.textContent = t(label()); }
   });
 };

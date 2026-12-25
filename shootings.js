@@ -2,7 +2,7 @@
    Public jobs come from the shoot database (approved by ORYX, never with contact data), or from offers.json when it cannot be reached. Each page starts only the parts it has. */
 {
 const FEE=15;
-const {LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top,loc}=ORYX.req;
+const {LIVE,db,esc,mailOk,ref,deliver,check,send,filled,whole,doneHTML,cloth,top,loc,steps,way}=ORYX.req;
 const $=i=>document.getElementById(i);
 
 /* all words are in lang/shoot-*.js */
@@ -53,7 +53,7 @@ const drawAsk=()=>{const q=$('q-kind').value||'portrait';$('q-kind').innerHTML=O
 $('filter').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){fk=b.dataset.k;drawFilter();drawWall();$('filter').querySelector('[aria-pressed=true]').focus()}});
 $('filter').addEventListener('change',e=>{if(e.target.id==='f-land'){fc=e.target.value;drawWall()}});
 $('wall').addEventListener('click',e=>{if(e.target.closest('[data-reset]')){fk=fc='';drawFilter();drawWall();return}const b=e.target.closest('[data-open]');if(b)openOffer(b.dataset.open)});
-const file=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw 0;return (await r.json()).offers||[]};
+const file=async f=>{const r=await fetch(ORYX.base+f,{cache:'no-cache'});if(!r.ok)throw 0;return (await r.json()).offers||[]};
 async function load(){try{const all=LIVE?await db('/rest/v1/jobs?select=id,title,kind,city,country,date,budget,text,level,status,posted&scope=eq.public').catch(()=>file('offers.json')):await file('shootings-demo.json');
   offers=all.filter(o=>o&&/^S-[A-Z0-9]{4,10}$/.test(o.id)&&(o.status==='vergeben'||(o.status==='offen'&&!(/^\d{4}-/.test(o.date)&&o.date<today())))).sort((a,b)=>(a.status==='vergeben')-(b.status==='vergeben')||String(b.posted).localeCompare(String(a.posted)));state='ok'}
  catch(e){state='err'}
@@ -85,7 +85,7 @@ async function apply(e){e.preventDefault();if($('a-honey').value||$('a-send').di
  if(!tfp)rules.push(['a-price','a-price-e',whole,'eEur']);rules.push(['a-ok','a-ok-e',el=>el.checked,'eOk']);
  if(!check(rules))return;const me=mine(),v=i=>$(i).value.trim(),r=ref('F');
  const ok=await send($('a-send'),$('a-fail'),'aSend',()=>deliver('FOTOGRAF-BEWERBUNG','FOTOGRAF',{name:v('a-name'),email:v('a-mail')},{Ref:r,Auftrag:o.id,Auftragstitel:o.title,Profil:v('a-prof').toUpperCase(),...(me&&me.ref===v('a-prof').toUpperCase()?me.rows:{}),Preis:tfp?'0':v('a-price'),Nachricht:v('a-msg'),Sprache:L.toUpperCase()}));
- if(ok&&cur===o){curRef=r;sheet.innerHTML='';drawSheet();$('a-done').focus()}}
+ if(ok&&cur===o){curRef=r;sheet.innerHTML='';drawSheet();$('a-done').focus();way()}}
 function openOffer(id){const o=offers.find(x=>x.id===id);if(!o)return;cur=o;curRef='';sheet.innerHTML='';drawSheet();if(!sheet.open){sheet.showModal();if(ORYX.lenis)ORYX.lenis.stop()}sheet.scrollTop=0;history.replaceState(null,'','#'+id)}
 sheet.addEventListener('close',()=>{if(ORYX.lenis)ORYX.lenis.start();history.replaceState(null,'',location.pathname+location.search);cur=null});
 sheet.addEventListener('mousedown',e=>{if(e.target===sheet){const b=sheet.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right)sheet.close()}});
@@ -105,16 +105,22 @@ const draft=()=>({kind,level:post.elements.level.value,title:$('p-title').value.
 function drawCard(){const o=draft();$('card').innerHTML=`${frame(o.kind)}<h3>${esc(o.title)}</h3>${facts(o)}`;$('eur').hidden=bud()!=='pay';$('firm').hidden=post.elements.who.value!=='firma';$('tfp-h').hidden=bud()!=='tfp'}
 function drawKinds(){$('p-kinds').innerHTML=Object.keys(KIND).map(k=>`<label><input type="radio" name="kind" value="${k}" id="k-${k}" ${k===kind?'checked':''}><span>${esc(t('kinds')[k])}</span></label>`).join('');}
 post.addEventListener('input',()=>{kind=post.elements.kind.value;drawCard()});
+const st=steps(post,{key:'shooting',show:i=>$('prev').hidden=i===2,ok:i=>check([
+ [['p-title','e-title',filled,'eReq'],['p-text','e-text',filled,'eReq']],
+ [['p-city','e-city',filled,'eReq'],['p-land','p-land-e',el=>el.value,'eCountry'],['p-date','e-date',el=>!el.value||el.value>=today(),'eDate'],['p-eur','e-eur',el=>bud()!=='pay'||whole(el),'eEur']],
+ [['p-firm','e-firm',el=>post.elements.who.value!=='firma'||filled(el),'eReq'],['p-name','e-name',filled,'eReq'],['p-mail','e-mail',mailOk,'eMail'],['p-ok','e-ok',el=>el.checked,'eOk']]][i])});
+const clean=()=>{post.reset();kind='portrait';$('k-portrait').checked=true;st.reset();drawCard()};
+st.over.onclick=()=>{clean();st.go(0)};
 function showForm(){post.hidden=false;$('prev').hidden=false;$('p-done').hidden=true;lastRef=''}
-function showDone(){$('p-done').innerHTML=doneHTML('pDh','pDp',lastRef)+`<button type="button" class="btn" id="p-again">${esc(t('again'))}</button>`;$('p-again').onclick=()=>{showForm();$('p-title').focus()}}
+function showDone(){$('p-done').innerHTML=doneHTML('pDh','pDp',lastRef)+`<button type="button" class="btn" id="p-again">${esc(t('again'))}</button>`;$('p-again').onclick=()=>{showForm();st.go(0)}}
 post.addEventListener('submit',async e=>{e.preventDefault();if(post.elements._honey.value||$('p-send').disabled)return;
- const co=post.elements.who.value==='firma';
- if(!check([['p-firm','e-firm',el=>!co||filled(el),'eReq'],['p-title','e-title',filled,'eReq'],['p-text','e-text',filled,'eReq'],['p-city','e-city',filled,'eReq'],['p-land','p-land-e',el=>el.value,'eCountry'],['p-date','e-date',el=>!el.value||el.value>=today(),'eDate'],['p-eur','e-eur',el=>bud()!=='pay'||whole(el),'eEur'],['p-name','e-name',filled,'eReq'],['p-mail','e-mail',mailOk,'eMail'],['p-ok','e-ok',el=>el.checked,'eOk']]))return;
+ if(!st.ready())return;const co=post.elements.who.value==='firma';
  const o=draft(),r=ref('S');
  const ok=await send($('p-send'),$('p-fail'),'pSend',()=>deliver('SHOOTING-ANFRAGE','SHOOTING',{name:$('p-name').value.trim(),email:$('p-mail').value.trim(),phone:$('p-tel').value.trim(),company:co?$('p-firm').value.trim():''},{Ref:r,Titel:o.title,Art:kind,Stadt:o.city,Land:o.country,Datum:o.date||'flexibel',Budget:o.budget===null?'offen':String(o.budget),Level:o.level,Auftraggeber:co?'firma':'privat',Firma:co?$('p-firm').value.trim():'',Beschreibung:$('p-text').value.trim(),Telefon:$('p-tel').value.trim(),Sprache:L.toUpperCase()}));
- if(!ok)return;lastRef=r;post.reset();kind='portrait';$('k-portrait').checked=true;drawCard();post.hidden=true;$('prev').hidden=true;showDone();$('p-done').hidden=false;$('p-done').focus()});
-$('p-city').value=(q.get('stadt')||'').trim().slice(0,40);$('p-date').min=today();
-drawPost=()=>{drawKinds();drawCard();if(lastRef)showDone()};
+ if(!ok)return;lastRef=r;clean();post.hidden=true;$('prev').hidden=true;showDone();$('p-done').hidden=false;$('p-done').focus();way()});
+$('p-date').min=today();
+/* a subject or city chosen on the shoots page wins over the draft */
+drawPost=()=>{drawKinds();st.restore();const m=q.get('motiv'),c=(q.get('stadt')||'').trim().slice(0,40);if(KIND[m])$('k-'+m).checked=true;if(c)$('p-city').value=c;if(m||c)history.replaceState(null,'',location.pathname);kind=post.elements.kind.value;drawCard()};
 cloth('taswir',top);
 }
 
@@ -126,18 +132,29 @@ function drawProf(){const on=picked();
  $('crit').innerHTML=t('crit').map(([h,p,l,g])=>`<div><h3>${esc(h)}</h3><p>${esc(p)}</p><ul class="dots">${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><p><b>${esc(t('critG'))}:</b> ${esc(g)}</p></div>`).join('')+`<p>${esc(t('critN'))}</p>`;
  $('o-kinds').innerHTML=Object.keys(KIND).map(k=>`<label><input type="checkbox" value="${k}" id="ok-${k}" ${on.includes(k)?'checked':''}><span>${esc(t('kinds')[k])}</span></label>`).join('');
  if(profRef)$('o-done').innerHTML=doneHTML('oDh','oDp',profRef)+`<a class="btn" href="shootings.html${job?'#'+job:'#auftraege'}">${esc(t(job?'pApp':'oGo'))}</a>`}
+const isPro=()=>prof.elements.level.value==='profi';
+const st=steps(prof,{key:'profil',ok:i=>{if(i===0)return check([['o-name','o-name-e',filled,'eReq'],['o-mail','o-mail-e',mailOk,'eMail'],['o-city','o-city-e',filled,'eReq'],['o-land','o-land-e',el=>el.value,'eCountry']]);
+ if(i===2)return check([['o-ok','o-ok-e',el=>el.checked,'eOk']]);
+ const some=picked().length>0;$('o-kinds-e').textContent=some?'':t('eKinds');const good=check([['o-port','o-port-e',el=>el.value.trim().length>3,'eReq'],['o-cam','o-cam-e',filled,'eReq'],['o-jobs','o-jobs-e',el=>!isPro()||el.value!=='0','eJobs'],['o-reg','o-reg-e',el=>!isPro()||el.value==='ja','eReg']]);
+ if(!some)$('ok-portrait').focus();return some&&good}});
+st.over.onclick=()=>{prof.reset();st.reset();st.go(0)};
+/* one profile per person: show the number sent from this device instead of an empty form */
+function have(){const me=mine(),on=!!(me&&/^P-[A-Z0-9]{6}$/.test(me.ref))&&!profRef;$('o-have').hidden=!on;prof.hidden=on||!!profRef;if(!on)return;
+ $('o-have').innerHTML=`<h3>${esc(t('hvH'))}</h3><p>${esc(t('hvP'))} <code>${esc(me.ref)}</code></p><a class="btn" href="shootings.html${job?'#'+job:'#auftraege'}">${esc(t(job?'pApp':'oGo'))}</a><div class="acts"><button type="button" class="link" data-new>${esc(t('hvNew'))}</button><button type="button" class="link" data-del>${esc(t('hvDel'))}</button></div>`;
+ const open=()=>{$('o-have').hidden=true;prof.hidden=false;st.go(st.at)};
+ $('o-have').querySelector('[data-new]').onclick=open;$('o-have').querySelector('[data-del]').onclick=()=>{try{localStorage.removeItem('oryx-foto')}catch(e){}open()}}
+/* what stays after the 15%: same rounding as in the application */
+const calc=()=>{const n=+$('k-in').value,c=Math.round(n*FEE)/100,q=v=>new Intl.NumberFormat(loc(),{style:'currency',currency:'EUR',minimumFractionDigits:v%1?2:0,maximumFractionDigits:2}).format(v);$('k-fee').textContent=q(n);$('k-ox').textContent=q(c);$('k-me').textContent=q(n-c);$('k-in').style.setProperty('--p',(n-50)/14.5+'%');$('k-in').setAttribute('aria-valuetext',q(n))};
+$('k-in').addEventListener('input',calc);
 prof.addEventListener('change',e=>{if(e.target.name==='level')for(const i of ['o-jobs','o-reg']){$(i).removeAttribute('aria-invalid');$(i+'-e').textContent=''}if(e.target.closest('#o-kinds'))$('o-kinds-e').textContent=''});
-prof.addEventListener('submit',async e=>{e.preventDefault();if($('o-honey').value||$('o-send').disabled)return;const pro=prof.elements.level.value==='profi',ks=picked(),v=i=>$(i).value.trim();
- $('o-kinds-e').textContent=ks.length?'':t('eKinds');
- const ok1=check([['o-name','o-name-e',filled,'eReq'],['o-mail','o-mail-e',mailOk,'eMail'],['o-city','o-city-e',filled,'eReq'],['o-land','o-land-e',el=>el.value,'eCountry'],['o-port','o-port-e',el=>el.value.trim().length>3,'eReq'],['o-cam','o-cam-e',filled,'eReq'],['o-jobs','o-jobs-e',el=>!pro||el.value!=='0','eJobs'],['o-reg','o-reg-e',el=>!pro||el.value==='ja','eReg'],['o-ok','o-ok-e',el=>el.checked,'eOk']]);
- if(!ok1)return;if(!ks.length){$('ok-portrait').focus();return}
+prof.addEventListener('submit',async e=>{e.preventDefault();if($('o-honey').value||$('o-send').disabled)return;if(!st.ready())return;const pro=isPro(),ks=picked(),v=i=>$(i).value.trim();
  const r=ref('P'),who={name:v('o-name'),email:v('o-mail'),phone:v('o-tel')};
  /* repeated in every application: HubSpot keeps only the last message of a contact */
  const rows={Stufe:pro?'profi':'talent',Stadt:v('o-city'),Land:v('o-land'),Bereiche:ks.join(', '),Portfolio:v('o-port'),Kamera:v('o-cam'),Auftraege:$('o-jobs').value,Angemeldet:$('o-reg').value};
  if(!await send($('o-send'),$('o-fail'),'oSend',()=>deliver('FOTOGRAF-PROFIL','PROFIL',who,{Ref:r,...rows,Text:v('o-text'),Telefon:who.phone,Sprache:L.toUpperCase()})))return;
  profRef=r;try{localStorage.setItem('oryx-foto',JSON.stringify({ref:r,name:who.name,mail:who.email,rows}))}catch(e){}
- prof.reset();drawProf();prof.hidden=true;$('o-done').hidden=false;$('o-done').focus()});
-drawPhotographer=drawProf;
+ prof.reset();st.reset();drawProf();have();$('o-done').hidden=false;$('o-done').focus();way()});
+drawPhotographer=()=>{drawProf();st.restore();have();calc()};
 cloth('taswir',top);
 }
 

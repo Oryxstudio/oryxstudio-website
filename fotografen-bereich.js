@@ -25,7 +25,7 @@ const real={
 /* preview: same steps, nothing leaves the browser */
 const demo=(()=>{const me={ref:'P-DEMO22',name:'Lena Sample',email:'lena@example.com',level:'talent',city:'Vienna',country:'AT',contract_version:null,signed_at:null,signed_name:null},apps=[];const w=()=>new Promise(r=>setTimeout(r,350));
  return {async login(){await w();ses={}},async join(){await w();ses={}},
- async load(){const o=(await(await fetch('shootings-demo.json')).json()).offers;return {me:{...me},apps:[...apps],jobs:o.filter(x=>x.status==='offen').map((x,i)=>({...x,scope:i===1?'members':'public'})),
+ async load(){const o=(await(await fetch(ORYX.base+'shootings-demo.json')).json()).offers;return {me:{...me},apps:[...apps],jobs:o.filter(x=>x.status==='offen').map((x,i)=>({...x,scope:i===1?'members':'public'})),
   contracts:[{version:'Sample',body:{de:[['Beispieltext',['An dieser Stelle steht der Vertrag zwischen ORYX und der Fotografin oder dem Fotografen. Den echten Text sehen nur aufgenommene Personen nach der Anmeldung.']],['§ 4 Provision',['Für jeden vermittelten und durchgeführten Auftrag erhält ORYX 15 % des vereinbarten Honorars. Bei freien Shootings ohne Honorar fällt nichts an.']]],
   en:[['Sample text',['The contract between ORYX and the photographer appears here. Only accepted photographers see the real text after logging in.']],['§ 4 Commission',['ORYX receives 15% of the agreed fee for every job it arranged and that took place. Free shoots without a fee cost nothing.']]]}}]}},
  async sign(v,n){await w();Object.assign(me,{contract_version:v,signed_at:new Date().toISOString(),signed_name:n})},

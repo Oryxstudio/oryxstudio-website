@@ -19,6 +19,7 @@ ORYX.add({
 "a_menu": "Menu",
 "a_lang": "Lingua",
 "a_nav": "Navigazione principale",
-"a_home": "ORYX, pagina iniziale"
+"a_home": "ORYX, pagina iniziale",
+"navSite": "Sito gratis"
 }
 });

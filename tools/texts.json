@@ -176,62 +176,6 @@
    "it": "Cronologia della chat",
    "tr": "Sohbet geçmişi"
   },
-  "t_home": {
-   "en": "ORYX Studio: branding, websites, apps, AI agents and photography across Europe",
-   "de": "ORYX Studio: Marken, Websites, Apps, KI-Agenten und Fotografie in ganz Europa",
-   "fr": "ORYX Studio : marques, sites web, applications, agents IA et photo dans toute l’Europe",
-   "es": "ORYX Studio: marcas, webs, apps, agentes de IA y fotografía en toda Europa",
-   "it": "ORYX Studio: marchi, siti web, app, agenti IA e fotografia in tutta Europa",
-   "tr": "ORYX Studio: tüm Avrupa için marka, web sitesi, uygulama, yapay zekâ asistanı ve fotoğraf"
-  },
-  "t_services": {
-   "en": "Services by ORYX Studio",
-   "de": "Leistungen von ORYX Studio",
-   "fr": "Les services d’ORYX Studio",
-   "es": "Servicios de ORYX Studio",
-   "it": "I servizi di ORYX Studio",
-   "tr": "ORYX Studio hizmetleri"
-  },
-  "t_prices": {
-   "en": "Prices at ORYX Studio",
-   "de": "Preise von ORYX Studio",
-   "fr": "Les tarifs d’ORYX Studio",
-   "es": "Precios de ORYX Studio",
-   "it": "I prezzi di ORYX Studio",
-   "tr": "ORYX Studio fiyatları"
-  },
-  "t_free": {
-   "en": "Free shoot for shops in Rostock · ORYX Studio",
-   "de": "Gratis-Dreh für Geschäfte in Rostock · ORYX Studio",
-   "fr": "Tournage gratuit pour les commerces de Rostock · ORYX Studio",
-   "es": "Grabación gratis para negocios de Rostock · ORYX Studio",
-   "it": "Riprese gratuite per i negozi di Rostock · ORYX Studio",
-   "tr": "Rostock’taki işletmelere ücretsiz çekim · ORYX Studio"
-  },
-  "t_tools": {
-   "en": "Free tools by ORYX Studio",
-   "de": "Gratis-Werkzeuge von ORYX Studio",
-   "fr": "Outils gratuits d’ORYX Studio",
-   "es": "Herramientas gratis de ORYX Studio",
-   "it": "Strumenti gratuiti di ORYX Studio",
-   "tr": "ORYX Studio’dan ücretsiz araçlar"
-  },
-  "t_imprint": {
-   "en": "Legal notice · ORYX Studio",
-   "de": "Impressum · ORYX Studio",
-   "fr": "Mentions légales · ORYX Studio",
-   "es": "Aviso legal · ORYX Studio",
-   "it": "Note legali · ORYX Studio",
-   "tr": "Künye · ORYX Studio"
-  },
-  "t_privacy": {
-   "en": "Privacy · ORYX Studio",
-   "de": "Datenschutz · ORYX Studio",
-   "fr": "Confidentialité · ORYX Studio",
-   "es": "Privacidad · ORYX Studio",
-   "it": "Privacy · ORYX Studio",
-   "tr": "Gizlilik · ORYX Studio"
-  },
   "h1": {
    "en": "We build brands, from the logo to the AI agent.",
    "de": "Wir bauen Marken, vom Logo bis zum KI-Agenten.",
@@ -369,20 +313,20 @@
    "tr": "Kısaca anlatın. Size sabit bir fiyat ve bir takvim gönderelim."
   },
   "whH": {
-   "en": "Four things we do for you.",
-   "de": "Vier Dinge, die wir für Sie tun.",
-   "fr": "Quatre choses que nous faisons pour vous.",
-   "es": "Cuatro cosas que hacemos por ti.",
-   "it": "Quattro cose che facciamo per te.",
-   "tr": "Sizin için yaptığımız dört şey."
+   "en": "What we do, and what it costs.",
+   "de": "Was wir machen und was es kostet.",
+   "fr": "Ce que nous faisons, et à quel prix.",
+   "es": "Lo que hacemos y lo que cuesta.",
+   "it": "Cosa facciamo e quanto costa.",
+   "tr": "Ne yapıyoruz, ne kadar tutuyor."
   },
   "whP": {
-   "en": "You can come to us with one of them or with everything at once.",
-   "de": "Sie können mit einer Sache zu uns kommen oder mit allem auf einmal.",
-   "fr": "Venez nous voir pour une seule d’entre elles ou pour tout à la fois.",
-   "es": "Puedes venir con una sola o con todas a la vez.",
-   "it": "Puoi affidarci una sola cosa o tutto insieme.",
-   "tr": "Yalnızca biri için de hepsi için de bize gelebilirsiniz."
+   "en": "Starting prices for every service. You get a fixed price before we begin.",
+   "de": "Ab-Preise für jede Leistung. Den Festpreis bekommen Sie, bevor wir anfangen.",
+   "fr": "Un prix de départ pour chaque prestation. Vous recevez un prix fixe avant que nous commencions.",
+   "es": "Un precio de partida para cada servicio. Recibes un precio fijo antes de empezar.",
+   "it": "Un prezzo di partenza per ogni servizio. Ricevi un prezzo fisso prima dell’inizio.",
+   "tr": "Her hizmet için başlangıç fiyatı. İşe başlamadan önce sabit fiyatınızı alırsınız."
   },
   "gr1": {
    "en": "Design",
@@ -1201,12 +1145,12 @@
    "tr": "Her hizmet tek başına."
   },
   "pxP": {
-   "en": "You get the exact fixed price after a short talk, before we start.",
-   "de": "Den genauen Festpreis bekommen Sie nach einem kurzen Gespräch, bevor wir anfangen.",
-   "fr": "Vous recevez le prix fixe exact après un court échange, avant que nous commencions.",
-   "es": "El precio fijo exacto lo recibes tras una breve conversación, antes de empezar.",
-   "it": "Il prezzo fisso esatto arriva dopo un breve colloquio, prima di iniziare.",
-   "tr": "Kesin sabit fiyatı kısa bir görüşmeden sonra, işe başlamadan önce alırsınız."
+   "en": "Open a service to see what is in it. Choose a line and it goes straight into your request.",
+   "de": "Öffnen Sie eine Leistung und sehen Sie, was dazugehört. Eine Zeile antippen, und sie steht direkt in Ihrer Anfrage.",
+   "fr": "Ouvrez une prestation pour voir ce qu’elle comprend. Choisissez une ligne : elle passe directement dans votre demande.",
+   "es": "Abre un servicio para ver qué incluye. Elige una línea y pasa directamente a tu solicitud.",
+   "it": "Apri un servizio per vedere cosa comprende. Scegli una riga e finisce direttamente nella tua richiesta.",
+   "tr": "İçeriğini görmek için bir hizmeti açın. Bir satır seçin, doğrudan talebinize eklensin."
   },
   "choose": {
    "en": "Choose",
@@ -2015,6 +1959,294 @@
    "es": "¿Prefieres que lo hagamos nosotros?",
    "it": "Preferisci che lo facciamo noi?",
    "tr": "Sizin yerinize biz yapalım mı?"
+  },
+  "navSite": {
+   "en": "Free website",
+   "de": "Gratis-Website",
+   "fr": "Site offert",
+   "es": "Web gratis",
+   "it": "Sito gratis",
+   "tr": "Ücretsiz site"
+  },
+  "allPrices": {
+   "en": "All prices",
+   "de": "Alle Preise",
+   "fr": "Tous les prix",
+   "es": "Todos los precios",
+   "it": "Tutti i prezzi",
+   "tr": "Tüm fiyatlar"
+  },
+  "pxSum": {
+   "en": "Put your list together",
+   "de": "Eigene Auswahl zusammenstellen",
+   "fr": "Composer votre sélection",
+   "es": "Elige tus servicios",
+   "it": "Componi la tua selezione",
+   "tr": "Seçiminizi oluşturun"
+  },
+  "fwH": {
+   "en": "5 websites, free.",
+   "de": "5 Websites, kostenlos.",
+   "fr": "5 sites web, gratuits.",
+   "es": "5 webs, gratis.",
+   "it": "5 siti web, gratis.",
+   "tr": "5 web sitesi, ücretsiz."
+  },
+  "fwP": {
+   "en": "We are building 5 one-page websites for free, for the first 5 businesses that sign up.",
+   "de": "Wir bauen 5 One-Page-Websites kostenlos, für die ersten 5 Betriebe, die sich anmelden.",
+   "fr": "Nous créons gratuitement 5 sites d’une page, pour les 5 premières entreprises qui s’inscrivent.",
+   "es": "Creamos gratis 5 webs de una página para los primeros 5 negocios que se apunten.",
+   "it": "Realizziamo gratis 5 siti di una pagina, per le prime 5 attività che si iscrivono.",
+   "tr": "Kaydolan ilk 5 işletmeye 5 tek sayfalık web sitesini ücretsiz yapıyoruz."
+  },
+  "fwCta": {
+   "en": "Get a free website",
+   "de": "Gratis-Website sichern",
+   "fr": "Obtenir un site gratuit",
+   "es": "Consigue una web gratis",
+   "it": "Ottieni un sito gratis",
+   "tr": "Ücretsiz site alın"
+  },
+  "fwLeft": {
+   "en": "of 5 places free",
+   "de": "von 5 Plätzen frei",
+   "fr": "places libres sur 5",
+   "es": "de 5 plazas libres",
+   "it": "posti liberi su 5",
+   "tr": "yer boş (toplam 5)"
+  },
+  "fwNote": {
+   "en": "Sign-ups count in the order they arrive. ORYX confirms each place.",
+   "de": "Es zählt die Reihenfolge der Anmeldungen. ORYX bestätigt jeden Platz.",
+   "fr": "Les inscriptions comptent dans l’ordre d’arrivée. ORYX confirme chaque place.",
+   "es": "Cuenta el orden de llegada. ORYX confirma cada plaza.",
+   "it": "Conta l’ordine di arrivo. ORYX conferma ogni posto.",
+   "tr": "Kayıtlar geliş sırasına göre değerlendirilir. Her yeri ORYX onaylar."
+  },
+  "fwFull": {
+   "en": "All 5 places are taken.",
+   "de": "Alle 5 Plätze sind vergeben.",
+   "fr": "Les 5 places sont prises.",
+   "es": "Las 5 plazas están ocupadas.",
+   "it": "Tutti i 5 posti sono occupati.",
+   "tr": "5 yerin tamamı doldu."
+  },
+  "fwAfter": {
+   "en": "One-page websites start from €1,490.",
+   "de": "One-Page-Websites gibt es ab 1.490 €.",
+   "fr": "Les sites d’une page commencent à 1 490 €.",
+   "es": "Las webs de una página empiezan en 1.490 €.",
+   "it": "I siti di una pagina partono da 1.490 €.",
+   "tr": "Tek sayfalık siteler 1.490 €’dan başlar."
+  },
+  "fwI": {
+   "en": "What you get",
+   "de": "Was Sie bekommen",
+   "fr": "Ce que vous recevez",
+   "es": "Qué recibes",
+   "it": "Che cosa ricevi",
+   "tr": "Neler dahil"
+  },
+  "fwI1": {
+   "en": "A one-page website with its own design",
+   "de": "Eine One-Page-Website mit eigenem Design",
+   "fr": "Un site d’une page avec un design sur mesure",
+   "es": "Una web de una página con diseño propio",
+   "it": "Un sito di una pagina con un design su misura",
+   "tr": "Size özel tasarımlı tek sayfalık site"
+  },
+  "fwI2": {
+   "en": "Menu or services, opening hours and map",
+   "de": "Speisekarte oder Leistungen, Öffnungszeiten und Karte",
+   "fr": "Carte ou prestations, horaires et plan d’accès",
+   "es": "Carta o servicios, horario y mapa",
+   "it": "Menu o servizi, orari e mappa",
+   "tr": "Menü ya da hizmetler, çalışma saatleri ve harita"
+  },
+  "fwI3": {
+   "en": "A form for contact or bookings",
+   "de": "Ein Formular für Kontakt oder Reservierungen",
+   "fr": "Un formulaire de contact ou de réservation",
+   "es": "Un formulario de contacto o de reservas",
+   "it": "Un modulo per contatti o prenotazioni",
+   "tr": "İletişim ya da rezervasyon formu"
+  },
+  "fwI4": {
+   "en": "Two rounds of changes and the launch",
+   "de": "Zwei Korrekturrunden und das Online-Stellen",
+   "fr": "Deux séries de modifications et la mise en ligne",
+   "es": "Dos rondas de cambios y la publicación",
+   "it": "Due giri di modifiche e la messa online",
+   "tr": "İki düzeltme turu ve yayına alma"
+  },
+  "fwT": {
+   "en": "The terms",
+   "de": "Die Bedingungen",
+   "fr": "Les conditions",
+   "es": "Las condiciones",
+   "it": "Le condizioni",
+   "tr": "Koşullar"
+  },
+  "fwT1": {
+   "en": "For businesses and self-employed people in Europe who are already running. One website per business.",
+   "de": "Für laufende Betriebe und Selbstständige in Europa. Eine Website pro Betrieb.",
+   "fr": "Pour les entreprises et indépendants déjà en activité en Europe. Un site par entreprise.",
+   "es": "Para negocios y autónomos en Europa que ya estén en marcha. Una web por negocio.",
+   "it": "Per attività e autonomi in Europa già operativi. Un sito per attività.",
+   "tr": "Avrupa’da hâlihazırda faaliyet gösteren işletmeler ve serbest çalışanlar için. İşletme başına bir site."
+  },
+  "fwT2": {
+   "en": "You pay only for your own domain and hosting, both in your name. No subscription and nothing to buy.",
+   "de": "Sie zahlen nur Ihre eigene Domain und das Hosting, beides auf Ihren Namen. Kein Abo und nichts zu kaufen.",
+   "fr": "Vous payez seulement votre nom de domaine et l’hébergement, tous deux à votre nom. Pas d’abonnement, rien à acheter.",
+   "es": "Solo pagas tu propio dominio y el alojamiento, ambos a tu nombre. Sin suscripción y sin nada que comprar.",
+   "it": "Paghi solo il tuo dominio e l’hosting, entrambi a tuo nome. Nessun abbonamento e niente da comprare.",
+   "tr": "Yalnızca kendi alan adınızı ve barındırmayı ödersiniz, ikisi de sizin adınıza olur. Abonelik yok, satın alma zorunluluğu yok."
+  },
+  "fwT3": {
+   "en": "Send your texts and photos within 14 days of our confirmation. Otherwise the place goes to the next business.",
+   "de": "Texte und Fotos schicken Sie innerhalb von 14 Tagen nach unserer Bestätigung. Sonst geht der Platz an den nächsten Betrieb.",
+   "fr": "Envoyez vos textes et photos dans les 14 jours après notre confirmation. Sinon, la place revient à l’entreprise suivante.",
+   "es": "Envía tus textos y fotos en los 14 días siguientes a nuestra confirmación. Si no, la plaza pasa al siguiente negocio.",
+   "it": "Invia testi e foto entro 14 giorni dalla nostra conferma. Altrimenti il posto passa all’attività successiva.",
+   "tr": "Metin ve fotoğraflarınızı onayımızdan sonraki 14 gün içinde gönderin. Aksi hâlde yer sıradaki işletmeye geçer."
+  },
+  "fwT4": {
+   "en": "The website is ready within 14 days once we have all your texts and photos.",
+   "de": "Die Website ist innerhalb von 14 Tagen fertig, sobald wir alle Texte und Fotos haben.",
+   "fr": "Le site est prêt dans les 14 jours dès que nous avons tous vos textes et photos.",
+   "es": "La web está lista en 14 días desde que tengamos todos tus textos y fotos.",
+   "it": "Il sito è pronto entro 14 giorni da quando abbiamo tutti i testi e le foto.",
+   "tr": "Tüm metin ve fotoğraflar elimize geçtikten sonra site 14 gün içinde hazır olur."
+  },
+  "fwT5": {
+   "en": "We may show the finished website as our work.",
+   "de": "Wir dürfen die fertige Website als unsere Arbeit zeigen.",
+   "fr": "Nous pouvons montrer le site terminé comme exemple de notre travail.",
+   "es": "Podemos mostrar la web terminada como trabajo nuestro.",
+   "it": "Possiamo mostrare il sito finito come nostro lavoro.",
+   "tr": "Biten siteyi çalışmamız olarak gösterebiliriz."
+  },
+  "fwT6": {
+   "en": "Not included: online shop, extra pages, animation or 3D, and later changes.",
+   "de": "Nicht enthalten: Onlineshop, weitere Seiten, Animation oder 3D und spätere Änderungen.",
+   "fr": "Non compris : boutique en ligne, pages supplémentaires, animation ou 3D et modifications ultérieures.",
+   "es": "No incluye: tienda online, páginas adicionales, animación o 3D ni cambios posteriores.",
+   "it": "Non compresi: negozio online, pagine aggiuntive, animazioni o 3D e modifiche successive.",
+   "tr": "Dahil değil: online mağaza, ek sayfalar, animasyon veya 3D ve sonraki değişiklikler."
+  },
+  "fwPlace": {
+   "en": "City and country",
+   "de": "Stadt und Land",
+   "fr": "Ville et pays",
+   "es": "Ciudad y país",
+   "it": "Città e paese",
+   "tr": "Şehir ve ülke"
+  },
+  "fwLink": {
+   "en": "Website or Instagram today, optional",
+   "de": "Heutige Website oder Instagram, optional",
+   "fr": "Site ou Instagram actuel, facultatif",
+   "es": "Web o Instagram actual, opcional",
+   "it": "Sito o Instagram attuale, facoltativo",
+   "tr": "Mevcut site veya Instagram, isteğe bağlı"
+  },
+  "fwGoal": {
+   "en": "What should the website do for you? Optional",
+   "de": "Was soll die Website für Sie leisten? Optional",
+   "fr": "Que doit vous apporter le site ? Facultatif",
+   "es": "¿Qué debe conseguir la web para ti? Opcional",
+   "it": "Cosa deve fare il sito per te? Facoltativo",
+   "tr": "Site sizin için ne yapsın? İsteğe bağlı"
+  },
+  "fwGoalPh": {
+   "en": "People should see the menu and book a table.",
+   "de": "Gäste sollen die Karte sehen und einen Tisch reservieren.",
+   "fr": "Les clients doivent voir la carte et réserver une table.",
+   "es": "Que la gente vea la carta y reserve mesa.",
+   "it": "I clienti devono vedere il menu e prenotare un tavolo.",
+   "tr": "Misafirler menüyü görsün ve masa ayırtsın."
+  },
+  "fwSend": {
+   "en": "Sign up for a place",
+   "de": "Für einen Platz anmelden",
+   "fr": "S’inscrire pour une place",
+   "es": "Apuntarse a una plaza",
+   "it": "Iscriviti per un posto",
+   "tr": "Yer için kaydol"
+  },
+  "fwCon": {
+   "en": "By sending you accept the terms on this page and agree that we use your details for this sign-up.",
+   "de": "Mit dem Absenden nehmen Sie die Bedingungen auf dieser Seite an und stimmen zu, dass wir Ihre Angaben für diese Anmeldung verwenden.",
+   "fr": "En envoyant, vous acceptez les conditions de cette page et l’utilisation de vos données pour cette inscription.",
+   "es": "Al enviar aceptas las condiciones de esta página y que usemos tus datos para esta inscripción.",
+   "it": "Inviando accetti le condizioni di questa pagina e l’uso dei tuoi dati per questa iscrizione.",
+   "tr": "Göndererek bu sayfadaki koşulları ve bilgilerinizin bu kayıt için kullanılmasını kabul edersiniz."
+  },
+  "fwOkH": {
+   "en": "Thank you. ORYX has your sign-up.",
+   "de": "Danke. ORYX hat Ihre Anmeldung.",
+   "fr": "Merci. ORYX a reçu votre inscription.",
+   "es": "Gracias. ORYX tiene tu inscripción.",
+   "it": "Grazie. ORYX ha ricevuto la tua iscrizione.",
+   "tr": "Teşekkürler. Kaydınız ORYX’e ulaştı."
+  },
+  "fwOkName": {
+   "en": "Thank you, %s. ORYX has your sign-up.",
+   "de": "Danke, %s. ORYX hat Ihre Anmeldung.",
+   "fr": "Merci, %s. ORYX a reçu votre inscription.",
+   "es": "Gracias, %s. ORYX tiene tu inscripción.",
+   "it": "Grazie, %s. ORYX ha ricevuto la tua iscrizione.",
+   "tr": "Teşekkürler, %s. Kaydınız ORYX’e ulaştı."
+  },
+  "fwOkP": {
+   "en": "We write to you within 48 hours and tell you whether you have one of the 5 places.",
+   "de": "Wir schreiben Ihnen innerhalb von 48 Stunden, ob Sie einen der 5 Plätze haben.",
+   "fr": "Nous vous écrivons sous 48 heures pour vous dire si vous avez l’une des 5 places.",
+   "es": "Te escribimos en 48 horas para decirte si tienes una de las 5 plazas.",
+   "it": "Ti scriviamo entro 48 ore per dirti se hai uno dei 5 posti.",
+   "tr": "48 saat içinde yazıp 5 yerden birinin sizin olup olmadığını bildiririz."
+  },
+  "gePlace": {
+   "en": "Please enter your city and country.",
+   "de": "Bitte Stadt und Land eintragen.",
+   "fr": "Indiquez votre ville et votre pays.",
+   "es": "Indica tu ciudad y país.",
+   "it": "Indica città e paese.",
+   "tr": "Lütfen şehir ve ülkeyi yazın."
+  },
+  "wayWait": {
+   "en": "Your contact details have arrived. The other details are still on their way, please keep this page open for about a minute.",
+   "de": "Ihre Kontaktdaten sind angekommen. Die übrigen Angaben sind noch unterwegs, bitte lassen Sie diese Seite etwa eine Minute offen.",
+   "fr": "Vos coordonnées sont arrivées. Le reste est encore en route, gardez cette page ouverte environ une minute.",
+   "es": "Tus datos de contacto han llegado. El resto está en camino, deja esta página abierta un minuto aproximadamente.",
+   "it": "I tuoi contatti sono arrivati. Il resto è ancora in viaggio, tieni aperta questa pagina per circa un minuto.",
+   "tr": "İletişim bilgileriniz ulaştı. Diğer bilgiler hâlâ yolda, lütfen bu sayfayı yaklaşık bir dakika açık tutun."
+  },
+  "wayOk": {
+   "en": "Everything has arrived. You can close this page.",
+   "de": "Alles ist angekommen. Sie können die Seite schließen.",
+   "fr": "Tout est arrivé. Vous pouvez fermer cette page.",
+   "es": "Todo ha llegado. Puedes cerrar esta página.",
+   "it": "È arrivato tutto. Puoi chiudere questa pagina.",
+   "tr": "Her şey ulaştı. Bu sayfayı kapatabilirsiniz."
+  },
+  "wayFail": {
+   "en": "Your contact details have arrived, the other details have not. Please send them once by email:",
+   "de": "Ihre Kontaktdaten sind angekommen, die übrigen Angaben nicht. Bitte schicken Sie sie einmal per E-Mail:",
+   "fr": "Vos coordonnées sont arrivées, mais pas le reste. Merci de l’envoyer une fois par e-mail :",
+   "es": "Tus datos de contacto han llegado, el resto no. Envíalo una vez por correo:",
+   "it": "I tuoi contatti sono arrivati, il resto no. Invialo una volta per e-mail:",
+   "tr": "İletişim bilgileriniz ulaştı, diğerleri ulaşmadı. Lütfen onları bir kez e-postayla gönderin:"
+  },
+  "wayMail": {
+   "en": "Open the finished email",
+   "de": "Fertige E-Mail öffnen",
+   "fr": "Ouvrir l’e-mail prêt à envoyer",
+   "es": "Abrir el correo ya preparado",
+   "it": "Apri l’e-mail già pronta",
+   "tr": "Hazır e-postayı aç"
   }
  },
  "tools": {

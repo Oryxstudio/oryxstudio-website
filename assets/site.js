@@ -1,86 +1,73 @@
-/* ORYX: Kopf, Fuß, Sprache, weiches Scrollen, Einblendungen für alle Seiten.
-   Seite braucht: <div data-site="header"></div> … <div data-site="footer"></div>
-   Texte: im HTML data-t="schluessel", die Übersetzungen liegen in lang/site-XX.js (erzeugt von tools/build.py).
+/* ORYX: Sprache, Menü, weiches Scrollen, Einblendungen für alle Seiten.
+   Jede Sprache hat eigene Seiten: Englisch im Hauptordner, die anderen in /de/, /fr/, /es/, /it/, /tr/. Kopf, Fuß und
+   alle Texte stehen fertig im HTML, geschrieben von tools/pages.py. Hier kommen nur die Texte dazu, die Skripte brauchen.
    Eigene Dateien einer Seite: <script src="assets/site.js" data-texts="tools"> lädt zusätzlich lang/tools-XX.js.
-   Der Text im HTML gilt als Sprache aus <html lang>. Seitentitel: <body data-title="schluessel">.
-   Attribute: data-tp = placeholder, data-ta = aria-label. Bei Sprachwechsel feuert document 'oryx:lang'. */
+   Attribute: data-t = Text, data-tp = placeholder, data-ta = aria-label. Beim Start feuert document 'oryx:lang'. */
 (() => {
 const root = document.documentElement, $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
 const read = () => { try { return JSON.parse(localStorage.getItem('oryx') || '{}'); } catch (e) { return {}; } };
 const store = k => read()[k];
 const save = (k, v) => { try { localStorage.setItem('oryx', JSON.stringify({...read(), [k]: v})); } catch (e) {} };
-/* Sprachen der Website. Neue Sprache: hier und in tools/build.py eintragen. Fehlt ein Text, erscheint er auf Englisch. */
-const LANGS = [['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['it', 'Italiano'], ['tr', 'Türkçe']], HTML = root.lang;
-const T = Object.fromEntries(LANGS.map(([l]) => [l, {}]));
-const asked = new URLSearchParams(location.search).get('lang'), ok = l => LANGS.some(x => x[0] === l);
-/* Erster Besuch: Sprache des Browsers, wenn es sie hier gibt. Suchmaschinen lesen Englisch oder ?lang= */
-const browser = /bot|crawl|spider|slurp/i.test(navigator.userAgent) ? '' : (navigator.languages || []).map(l => l.slice(0, 2).toLowerCase()).find(ok);
-let L = ok(asked) ? asked : ok(store('lang')) ? store('lang') : browser || 'en';
-if (ok(asked)) save('lang', asked);
-root.lang = L; root.dir = 'ltr';
+/* Sprachen der Website. Neue Sprache: hier, in tools/build.py und in tools/pages.py eintragen. Fehlt ein Text, erscheint er auf Englisch. */
+const LANGS = [['en', 'English'], ['de', 'Deutsch'], ['fr', 'Français'], ['es', 'Español'], ['it', 'Italiano'], ['tr', 'Türkçe']];
+const L = root.lang, T = Object.fromEntries(LANGS.map(([l]) => [l, {}])), ok = l => LANGS.some(x => x[0] === l);
+const base = new URL('..', document.currentScript.src).href;
+/* dieselbe Seite in einer anderen Sprache, mit allen Angaben hinter ? und # */
+const at = l => { const u = new URL(location.href), q = u.searchParams; q.delete('lang'); return base + (l === 'en' ? '' : l + '/') + u.pathname.split('/').pop() + (q.toString() ? '?' + q : '') + u.hash; };
+const setLang = l => { if (!ok(l)) return; save('lang', l); if (l !== L) location.assign(at(l)); };
+/* alte Adressen mit ?lang= führen auf die Seite in dieser Sprache */
+const asked = new URLSearchParams(location.search).get('lang');
+if (ok(asked)) { save('lang', asked); if (asked === L) history.replaceState(null, '', at(L)); else location.replace(at(asked)); }
 
 const add = o => { for (const l in o) if (T[l]) Object.assign(T[l], o[l]); };
 const t = k => T[L][k] ?? T.en[k] ?? T.de[k] ?? k;
-const base = new URL('..', document.currentScript.src).href, page = location.pathname.split('/').pop() || 'index.html';
-/* Englisch als Ersatz und die gewählte Sprache kommen vor dem ersten Bild, weitere erst beim Umschalten */
-const files = ['site', ...(document.currentScript.dataset.texts || '').split(' ').filter(Boolean)], loaded = {};
-const urls = l => files.map(f => `${base}lang/${f}-${l}.js`);
-for (const l of new Set(['en', L])) { loaded[l] = 1; urls(l).forEach(u => document.write(`<script src="${u}"><\/script>`)); }
-const load = l => loaded[l] || (loaded[l] = Promise.all(urls(l).map(u => new Promise(ok => { const s = document.createElement('script'); s.src = u; s.onload = s.onerror = ok; document.head.append(s); }))));
+/* die Texte der Seite und Englisch als Ersatz kommen vor dem ersten Bild */
+const files = ['site', ...(document.currentScript.dataset.texts || '').split(' ').filter(Boolean)];
+for (const l of new Set(['en', L])) files.forEach(f => document.write(`<script src="${base}lang/${f}-${l}.js"><\/script>`));
 
 /* Bereich für angenommene Fotografen. Auf oryxstudio.de bleibt der Eintrag aus, bis die Datenbank dahinter getestet ist;
    danach nur noch: const LOGIN = 'fotografen-bereich.html'; */
 const LOGIN = /(^|\.)oryxstudio\.de$/.test(location.hostname) ? '' : 'fotografen-bereich.html';
-const build = () => { const home = page === 'index.html' ? '#top' : 'index.html';
-const item = (href, k, de) => `<a href="${href}" data-t="${k}"${href === page ? ' aria-current="page"' : ''}>${de}</a>`;
-const LINKS = [['leistungen.html', 'navServices', 'Services'], ['shootings.html', 'navShoots', 'Shoots'], ['preise.html', 'navPrices', 'Prices']];
-const globe = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>';
-const langs = `<div class="langs" role="group" aria-label="Language" data-ta="lang">${globe}${LANGS.map(([l, n]) => `<button type="button" data-lang="${l}" lang="${l}">${n}</button>`).join('')}</div>`;
-const pick = `<label class="pick">${globe}<span class="long"></span><span class="short"></span><i></i><select aria-label="Language" data-ta="lang">${LANGS.map(([l, n]) => `<option value="${l}" lang="${l}">${n}</option>`).join('')}</select></label>`;
-const header = `<a class="skip" href="#main" data-t="skip">Skip to content</a>
-<header class="nav"><div class="in"><a class="logo" href="${home}" aria-label="ORYX, home page" data-ta="home"><img src="assets/logo/oryx-lockup-on-dark.svg" alt="" width="113" height="50"></a>
-<nav aria-label="Main navigation" data-ta="nav"><ul>${LINKS.map(l => `<li>${item(...l)}</li>`).join('')}</ul></nav>${LOGIN ? `<span class="login">${item(LOGIN, 'navLogin', 'Login')}</span>` : ''}${pick}
-<a class="btn btn-s" href="anfrage.html" data-t="navCta">Request a quote</a>
-<button class="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu" data-ta="menu"><i></i><i></i></button></div></header>
-<div class="sheet" id="sheet"><div>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Free shoot'], ['werkzeuge.html', 'navTools', 'Free tools'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Photographer login']] : [])].map(l => item(...l)).join('')}</div><a class="btn" href="anfrage.html" data-t="navCta">Request a quote</a>${langs}</div>`;
-const footer = `<footer class="foot"><div class="wrap"><div class="cols">
-<div><img src="assets/logo/oryx-lockup-on-dark.svg" alt="ORYX" width="253" height="112" loading="lazy"><p data-t="footAbout">Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.</p></div>
-<div><h2 data-t="footPages">Pages</h2><ul>${[...LINKS, ['gratis-dreh.html', 'navFree', 'Free shoot'], ['werkzeuge.html', 'navTools', 'Free tools'], ...(LOGIN ? [[LOGIN, 'navLoginL', 'Photographer login']] : [])].map(l => `<li>${item(...l)}</li>`).join('')}</ul></div>
-<div><h2 data-t="footContact">Contact</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li><a href="anfrage.html" data-t="navCta">Request a quote</a></li></ul></div>
-<div><h2 data-t="footLegal">Legal</h2><ul><li>${item('impressum.html', 'imprint', 'Legal notice')}</li><li>${item('datenschutz.html', 'privacy', 'Privacy')}</li></ul></div>
-</div><div class="end"><span>© 2026 ORYX Studio, Malek Suleih</span>${langs}</div></div></footer>`;
-return {header, footer}; };
+const login = () => { if (!LOGIN) return;
+  const a = k => `<a href="${LOGIN}" data-t="${k}"${location.pathname.endsWith('/' + LOGIN) ? ' aria-current="page"' : ''}></a>`;
+  $('.pick').insertAdjacentHTML('beforebegin', `<span class="login">${a('navLogin')}</span>`);
+  $('#sheet > div').insertAdjacentHTML('beforeend', a('navLoginL')); $('.foot ul').insertAdjacentHTML('beforeend', `<li>${a('navLoginL')}</li>`); };
 
-let want = L;
-function paint(first) {
+/* Freie Plätze der Gratis-Angebote, die einzige Stelle dafür: nach jeder Bestätigung im Dashboard hier von Hand senken.
+   data-places="site" zeigt die Zahl, data-open verschwindet bei 0, data-full erscheint dann. */
+const PLACES = {site: {total: 5, free: 5}, reel: {total: 20, free: 20}};
+const places = () => { $$('[data-places]').forEach(e => { const {total, free} = PLACES[e.dataset.places]; e.querySelector('[data-left]').textContent = free; e.querySelector('.marks').innerHTML = Array.from({length: total}, (_, i) => `<i${i < free ? '' : ' class="t"'}></i>`).join('');
+  if (free < 1) { $$('[data-open]').forEach(x => x.hidden = true); $$('[data-full]').forEach(x => x.hidden = false); } }); };
+
+/* Wer eine andere Sprache liest, bekommt einen Hinweis statt einer Weiterleitung. Nach der Wahl kommt er nicht wieder */
+const HINT = {en: ['This page is also available in English.', 'Read in English', 'Close'], de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Schließen'], fr: ['Cette page existe aussi en français.', 'Lire en français', 'Fermer'], es: ['Esta página también está en español.', 'Leer en español', 'Cerrar'], it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano', 'Chiudi'], tr: ['Bu sayfanın Türkçesi de var.', 'Türkçe oku', 'Kapat']};
+const hint = () => { if (store('hint') || /bot|crawl|spider|slurp/i.test(navigator.userAgent)) return;
+  const l = ok(store('lang')) ? store('lang') : (navigator.languages || []).map(x => x.slice(0, 2).toLowerCase()).find(ok); if (!l || l === L) return;
+  const d = document.createElement('aside'), [p, yes, no] = HINT[l]; d.className = 'hint'; d.lang = l;
+  d.innerHTML = `<p>${p}</p><a class="link" hreflang="${l}" data-lang="${l}">${yes}</a><button class="link" type="button">${no}</button>`;
+  d.querySelector('a').href = at(l); d.querySelector('button').onclick = () => { save('hint', 1); d.hidden = true; }; document.body.append(d); };
+
+function paint() {
   $$('[data-t]').forEach(e => { const v = t(e.dataset.t); if (e.innerHTML !== v) e.innerHTML = v; });
   $$('[data-tp]').forEach(e => e.placeholder = t(e.dataset.tp));
   $$('[data-ta]').forEach(e => e.setAttribute('aria-label', t('a_' + e.dataset.ta)));
-  $$('button[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === L));
-  $$('.pick').forEach(p => { p.querySelector('select').value = L; p.querySelector('.long').textContent = LANGS.find(x => x[0] === L)[1]; p.querySelector('.short').textContent = L.toUpperCase(); });
-  document.title = t(document.body.dataset.title || 'title');
-  document.dispatchEvent(new CustomEvent('oryx:lang', {detail: {lang: L, first}}));
+  document.dispatchEvent(new CustomEvent('oryx:lang', {detail: {lang: L, first: true}}));
 }
-async function setLang(l) { if (!ok(l) || l === L) return; want = l; await load(l); if (want !== l) return; L = l; const u = new URL(location.href); if (u.searchParams.has('lang')) { u.searchParams.delete('lang'); history.replaceState(null, '', u); } root.lang = l; save('lang', l); paint(false); }
 
 let lenis = null; const frame = [];
-const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };
+const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (el.tagName === 'DETAILS') el.open = true; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };
 
 addEventListener('DOMContentLoaded', () => {
-  const own = T[HTML] || T.en, keep = (k, v) => { if (!(k in own)) own[k] = v; };
-  $$('[data-t]').forEach(e => keep(e.dataset.t, e.innerHTML));
-  $$('[data-tp]').forEach(e => keep(e.dataset.tp, e.placeholder));
-  $$('[data-ta]').forEach(e => keep('a_' + e.dataset.ta, e.getAttribute('aria-label')));
-  keep('title', document.title);
-  const h = $('[data-site=header]'), f = $('[data-site=footer]'), {header, footer} = build(); if (h) h.innerHTML = header; if (f) f.innerHTML = footer;
-  paint(true);
+  login(); places(); paint(); hint();
   document.addEventListener('click', e => {
-    const b = e.target.closest('button[data-lang]'); if (b) return setLang(b.dataset.lang);
+    const b = e.target.closest('a[data-lang]'); if (b && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); return setLang(b.dataset.lang); }
     const a = e.target.closest('a[href^="#"]'); if (a) { const id = a.getAttribute('href'); if (id.length > 1) { setMenu(false); if (go(id)) { e.preventDefault(); if (id === '#main') $('#main').focus(); else history.replaceState(null, '', id === '#top' ? location.pathname + location.search : id); } } }
   });
 
   document.addEventListener('change', e => { if (e.target.matches('.pick select')) setLang(e.target.value); });
+  /* beim Zurückgehen stellt der Browser sonst die letzte Wahl wieder her */
+  addEventListener('pageshow', () => $$('.pick select').forEach(s => s.value = L));
 
   /* Menü */
   const nav = $('.nav'), mb = $('.burger'), sheet = $('#sheet');
@@ -102,5 +89,5 @@ addEventListener('DOMContentLoaded', () => {
   const vio = new IntersectionObserver(es => es.forEach(({target: v, isIntersecting: s}) => { if (s && !reduce) { if (v.preload === 'none') v.preload = 'auto'; v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
   $$('video[data-auto]').forEach(v => vio.observe(v));
 });
-window.ORYX = {add, t, langs: LANGS, texts: T, get lang() { return L; }, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
+window.ORYX = {add, places: PLACES, t, langs: LANGS, texts: T, lang: L, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
 })();
