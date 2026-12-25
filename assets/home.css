@@ -55,8 +55,12 @@
 .marks i{width:15px;height:15px;background:var(--gold);transform:rotate(38deg) skew(-8deg,-8deg)}.marks i.t{opacity:.3}
 .on-light .marks i{background:var(--bronze)}.gift .marks i{background:var(--green)}
 .offer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:40px clamp(32px,6vw,104px)}
+.offer.duo{grid-template-columns:repeat(2,minmax(0,1fr))}.offer .link{margin-top:14px}
+.counts{display:grid;gap:6px}.offer+#bedingungen{margin-top:clamp(48px,6vw,88px)}
+.terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(28px,4vw,64px);margin-top:28px}.terms h3{font-size:1.125rem}.terms .dots{display:grid;gap:12px;margin-top:14px}
+.sh-pick input:disabled+span{opacity:.45;cursor:not-allowed}.sh-pick small{margin-inline-start:6px}
 .offer .dots{display:grid;gap:12px;margin-top:22px;max-width:62ch}
-@media(max-width:819px){.gift .wrap,.offer{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:819px){.gift .wrap,.offer,.offer.duo,.terms{grid-template-columns:minmax(0,1fr)}}
 
 /* Agent */
 .agent{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px clamp(32px,7vw,120px);align-items:center}

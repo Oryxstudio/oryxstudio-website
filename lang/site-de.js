@@ -6,10 +6,9 @@ ORYX.add({
 "navPrices": "Preise",
 "navTools": "Gratis-Werkzeuge",
 "navCta": "Angebot anfragen",
-"navFree": "Gratis-Dreh",
 "navLoginL": "Fotografen-Login",
 "skip": "Zum Inhalt springen",
-"footAbout": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Zu Hause in Rostock, im Einsatz in ganz Europa.",
+"footAbout": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Im Einsatz in ganz Europa.",
 "footPages": "Seiten",
 "footContact": "Kontakt",
 "footLegal": "Rechtliches",
@@ -19,8 +18,7 @@ ORYX.add({
 "a_lang": "Sprache",
 "a_nav": "Hauptnavigation",
 "a_home": "ORYX, Startseite",
-"navSite": "Gratis-Website",
-"navWa": "WhatsApp-Agent",
-"navRo": "In Rostock"
+"navSite": "Gratis-Angebote",
+"navWa": "WhatsApp-Agent"
 }
 });

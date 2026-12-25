@@ -40,14 +40,6 @@
    "it": "Richiedi un preventivo",
    "tr": "Teklif isteyin"
   },
-  "navFree": {
-   "en": "Free shoot",
-   "de": "Gratis-Dreh",
-   "fr": "Tournage gratuit",
-   "es": "Grabación gratis",
-   "it": "Riprese gratuite",
-   "tr": "Ücretsiz çekim"
-  },
   "navLoginL": {
    "en": "Photographer login",
    "de": "Fotografen-Login",
@@ -65,12 +57,12 @@
    "tr": "İçeriğe geç"
   },
   "footAbout": {
-   "en": "Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.",
-   "de": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Zu Hause in Rostock, im Einsatz in ganz Europa.",
-   "fr": "Studio de marque, sites web, applications, photo, vidéo et publicité. Basé à Rostock, en Allemagne, actif dans toute l’Europe.",
-   "es": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Con base en Rostock, Alemania, y trabajo en toda Europa.",
-   "it": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Con sede a Rostock, in Germania, al lavoro in tutta Europa.",
-   "tr": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Merkezimiz Almanya’nın Rostock kentinde, tüm Avrupa için çalışıyoruz."
+   "en": "Studio for branding, websites, apps, photography, video and advertising. Working across Europe.",
+   "de": "Studio für Marken, Websites, Apps, Fotografie, Video und Werbung. Im Einsatz in ganz Europa.",
+   "fr": "Studio de marque, sites web, applications, photo, vidéo et publicité. Actif dans toute l’Europe.",
+   "es": "Estudio de marcas, webs, apps, fotografía, vídeo y publicidad. Trabajamos en toda Europa.",
+   "it": "Studio per marchi, siti web, app, fotografia, video e pubblicità. Al lavoro in tutta Europa.",
+   "tr": "Marka, web sitesi, uygulama, fotoğraf, video ve reklam stüdyosu. Tüm Avrupa için çalışıyoruz."
   },
   "footPages": {
    "en": "Pages",
@@ -633,12 +625,12 @@
    "tr": "Fotoğraf"
   },
   "sv_taswir_p": {
-   "en": "Pictures of people, products and rooms, taken at your place and fully edited. We travel from Rostock and quote the trip in advance.",
-   "de": "Bilder von Menschen, Produkten und Räumen, bei Ihnen vor Ort aufgenommen und fertig bearbeitet. Wir reisen aus Rostock an und nennen die Anfahrt vorab.",
-   "fr": "Des images de personnes, de produits et de lieux, prises chez vous et entièrement retouchées. Nous partons de Rostock et chiffrons le voyage à l’avance.",
-   "es": "Imágenes de personas, productos y espacios, hechas en tu local y editadas. Viajamos desde Rostock y te damos el coste del viaje por adelantado.",
-   "it": "Immagini di persone, prodotti e spazi, scattate da te e già ritoccate. Partiamo da Rostock e ti diciamo prima il costo del viaggio.",
-   "tr": "İnsan, ürün ve mekân fotoğrafları; sizin yerinizde çekilir, düzenlenmiş teslim edilir. Rostock’tan geliyoruz, yol masrafını önceden bildiriyoruz."
+   "en": "Pictures of people, products and rooms, taken at your place and fully edited. The cost of the trip is in your quote.",
+   "de": "Bilder von Menschen, Produkten und Räumen, bei Ihnen vor Ort aufgenommen und fertig bearbeitet. Die Anfahrt steht im Angebot.",
+   "fr": "Des images de personnes, de produits et de lieux, prises chez vous et entièrement retouchées. Le déplacement figure dans le devis.",
+   "es": "Imágenes de personas, productos y espacios, hechas en tu local y editadas. El viaje aparece en el presupuesto.",
+   "it": "Immagini di persone, prodotti e spazi, scattate da te e già ritoccate. La trasferta è indicata nel preventivo.",
+   "tr": "İnsan, ürün ve mekân fotoğrafları; sizin yerinizde çekilir, düzenlenmiş teslim edilir. Yol masrafı teklifte yazar."
   },
   "sv_taswir_0": {
    "en": "Portraits and teams",
@@ -945,12 +937,12 @@
    "tr": "ORYX genç ve büyük planları var. Tasarım, yazılım ve kamera aynı elden çıkıyor, böylece sonunda her şey birbirine uyuyor."
   },
   "abP2": {
-   "en": "We are based in Rostock, on the Baltic Sea in Germany. Design, code and advertising work remotely, wherever you are in Europe. To film and take photos we travel to you.",
-   "de": "Wir sitzen in Rostock an der Ostsee. Gestaltung, Technik und Werbung gehen aus der Ferne, egal wo in Europa Sie sind. Zum Drehen und Fotografieren reisen wir zu Ihnen.",
-   "fr": "Nous sommes basés à Rostock, au bord de la mer Baltique, en Allemagne. Le design, le code et la publicité se font à distance, où que vous soyez en Europe. Pour filmer et photographier, nous venons chez vous.",
-   "es": "Estamos en Rostock, a orillas del Báltico, en Alemania. El diseño, el código y la publicidad se hacen a distancia, estés donde estés en Europa. Para grabar y hacer fotos viajamos hasta ti.",
-   "it": "Siamo a Rostock, sul Mar Baltico, in Germania. Design, codice e pubblicità funzionano a distanza, ovunque tu sia in Europa. Per filmare e fotografare veniamo da te.",
-   "tr": "Merkezimiz Almanya’da, Baltık kıyısındaki Rostock’ta. Tasarım, yazılım ve reklamı Avrupa’nın neresinde olursanız olun uzaktan yapıyoruz. Video ve fotoğraf çekimi için size geliyoruz."
+   "en": "Design, code and advertising work remotely, wherever you are in Europe. To film and take photos we travel to you.",
+   "de": "Gestaltung, Technik und Werbung gehen aus der Ferne, egal wo in Europa Sie sind. Zum Drehen und Fotografieren reisen wir zu Ihnen.",
+   "fr": "Le design, le code et la publicité se font à distance, où que vous soyez en Europe. Pour filmer et photographier, nous venons chez vous.",
+   "es": "El diseño, el código y la publicidad se hacen a distancia, estés donde estés en Europa. Para grabar y hacer fotos viajamos hasta ti.",
+   "it": "Design, codice e pubblicità funzionano a distanza, ovunque tu sia in Europa. Per filmare e fotografare veniamo da te.",
+   "tr": "Tasarım, yazılım ve reklamı Avrupa’nın neresinde olursanız olun uzaktan yapıyoruz. Video ve fotoğraf çekimi için size geliyoruz."
   },
   "abP3": {
    "en": "The oryx is an antelope of the Arabian desert. It finds its way where others see only sand. That is why it is our name and our logo.",
@@ -1184,70 +1176,6 @@
    "it": "Privacy",
    "tr": "Gizlilik"
   },
-  "gH": {
-   "en": "Your shop, filmed for free.",
-   "de": "Ihr Laden, gratis gefilmt.",
-   "fr": "Votre commerce, filmé gratuitement.",
-   "es": "Tu negocio, grabado gratis.",
-   "it": "Il tuo negozio, filmato gratis.",
-   "tr": "İşletmeniz ücretsiz filme alınsın."
-  },
-  "gP": {
-   "en": "For the first 20 businesses in Rostock we shoot a finished reel. Free and without a contract.",
-   "de": "Für die ersten 20 Geschäfte in Rostock drehen wir ein fertiges Reel. Kostenlos und ohne Vertrag.",
-   "fr": "Pour les 20 premiers commerces de Rostock, nous tournons un reel prêt à publier. Gratuit et sans contrat.",
-   "es": "Para los primeros 20 negocios de Rostock grabamos un reel terminado. Gratis y sin contrato.",
-   "it": "Per i primi 20 negozi di Rostock giriamo un reel finito. Gratis e senza contratto.",
-   "tr": "Rostock’taki ilk 20 işletme için hazır bir reels çekiyoruz. Ücretsiz ve sözleşmesiz."
-  },
-  "gLeft": {
-   "en": "of 20 places free",
-   "de": "von 20 Plätzen frei",
-   "fr": "places libres sur 20",
-   "es": "de 20 plazas libres",
-   "it": "di 20 posti liberi",
-   "tr": "/ 20 boş yer"
-  },
-  "gNote": {
-   "en": "First come, first filmed.",
-   "de": "Wer zuerst kommt, wird zuerst gefilmt.",
-   "fr": "Premier arrivé, premier filmé.",
-   "es": "Se graba por orden de llegada.",
-   "it": "Chi arriva prima, viene filmato prima.",
-   "tr": "İlk gelen ilk çekilir."
-  },
-  "gL1": {
-   "en": "Shot right in your shop, about one hour",
-   "de": "Dreh direkt bei Ihnen im Laden, etwa eine Stunde",
-   "fr": "Tournage dans votre commerce, environ une heure",
-   "es": "Grabación en tu local, más o menos una hora",
-   "it": "Riprese nel tuo negozio, circa un’ora",
-   "tr": "Doğrudan işletmenizde çekim, yaklaşık bir saat"
-  },
-  "gL2": {
-   "en": "One fully edited reel with music and subtitles",
-   "de": "Ein fertig geschnittenes Reel mit Musik und Untertiteln",
-   "fr": "Un reel monté avec musique et sous-titres",
-   "es": "Un reel editado con música y subtítulos",
-   "it": "Un reel montato con musica e sottotitoli",
-   "tr": "Müzikli ve altyazılı, kurgulanmış bir reels"
-  },
-  "gL3": {
-   "en": "For Instagram and TikTok, free for you to use",
-   "de": "Für Instagram und TikTok, Sie dürfen es frei nutzen",
-   "fr": "Pour Instagram et TikTok, utilisation libre",
-   "es": "Para Instagram y TikTok, úsalo libremente",
-   "it": "Per Instagram e TikTok, lo usi liberamente",
-   "tr": "Instagram ve TikTok için, serbestçe kullanabilirsiniz"
-  },
-  "gL4": {
-   "en": "No contract, no subscription, no hidden costs",
-   "de": "Kein Vertrag, kein Abo, keine versteckten Kosten",
-   "fr": "Sans contrat, sans abonnement, sans frais cachés",
-   "es": "Sin contrato, sin suscripción, sin costes ocultos",
-   "it": "Nessun contratto, nessun abbonamento, nessun costo nascosto",
-   "tr": "Sözleşme yok, abonelik yok, gizli masraf yok"
-  },
   "gS1": {
    "en": "Your business",
    "de": "Ihr Geschäft",
@@ -1255,22 +1183,6 @@
    "es": "Tu negocio",
    "it": "La tua attività",
    "tr": "İşletmeniz"
-  },
-  "gS2": {
-   "en": "What should we show?",
-   "de": "Was sollen wir zeigen?",
-   "fr": "Que devons-nous montrer ?",
-   "es": "¿Qué debemos mostrar?",
-   "it": "Che cosa dobbiamo mostrare?",
-   "tr": "Neyi gösterelim?"
-  },
-  "gS3": {
-   "en": "Contact",
-   "de": "Kontakt",
-   "fr": "Contact",
-   "es": "Contacto",
-   "it": "Contatti",
-   "tr": "İletişim"
   },
   "gT1": {
    "en": "Café",
@@ -1328,62 +1240,6 @@
    "it": "Nome dell’attività",
    "tr": "İşletme adı"
   },
-  "gAdr": {
-   "en": "Address in Rostock",
-   "de": "Adresse in Rostock",
-   "fr": "Adresse à Rostock",
-   "es": "Dirección en Rostock",
-   "it": "Indirizzo a Rostock",
-   "tr": "Rostock’taki adres"
-  },
-  "gWish": {
-   "en": "Your idea, optional",
-   "de": "Ihre Idee, optional",
-   "fr": "Votre idée, facultatif",
-   "es": "Tu idea, opcional",
-   "it": "La tua idea, facoltativo",
-   "tr": "Fikriniz, isteğe bağlı"
-  },
-  "gWishPh": {
-   "en": "Our breakfast, the team, the evening atmosphere …",
-   "de": "Unser Frühstück, das Team, die Atmosphäre am Abend …",
-   "fr": "Notre petit-déjeuner, l’équipe, l’ambiance du soir …",
-   "es": "Nuestro desayuno, el equipo, el ambiente de la noche …",
-   "it": "La nostra colazione, il team, l’atmosfera della sera …",
-   "tr": "Kahvaltımız, ekip, akşam atmosferi …"
-  },
-  "gWhen": {
-   "en": "Best time to film:",
-   "de": "Beste Drehzeit:",
-   "fr": "Meilleur moment pour filmer :",
-   "es": "Mejor momento para grabar:",
-   "it": "Momento migliore per filmare:",
-   "tr": "Çekim için en uygun zaman:"
-  },
-  "am": {
-   "en": "Morning",
-   "de": "Vormittag",
-   "fr": "Matin",
-   "es": "Mañana",
-   "it": "Mattina",
-   "tr": "Sabah"
-  },
-  "pmS": {
-   "en": "Afternoon",
-   "de": "Nachmittag",
-   "fr": "Après-midi",
-   "es": "Tarde",
-   "it": "Pomeriggio",
-   "tr": "Öğleden sonra"
-  },
-  "gEve": {
-   "en": "Evening",
-   "de": "Abend",
-   "fr": "Soir",
-   "es": "Noche",
-   "it": "Sera",
-   "tr": "Akşam"
-  },
   "lName": {
    "en": "Name",
    "de": "Name",
@@ -1408,62 +1264,6 @@
    "it": "Telefono o WhatsApp, facoltativo",
    "tr": "Telefon veya WhatsApp, isteğe bağlı"
   },
-  "gIg": {
-   "en": "Instagram, optional",
-   "de": "Instagram, optional",
-   "fr": "Instagram, facultatif",
-   "es": "Instagram, opcional",
-   "it": "Instagram, facoltativo",
-   "tr": "Instagram, isteğe bağlı"
-  },
-  "gSend": {
-   "en": "Claim my free spot",
-   "de": "Gratis-Platz sichern",
-   "fr": "Réserver ma place gratuite",
-   "es": "Reservar mi plaza gratis",
-   "it": "Prenota il mio posto gratis",
-   "tr": "Ücretsiz yerimi ayırt"
-  },
-  "gWait": {
-   "en": "Join the waiting list",
-   "de": "Auf die Warteliste",
-   "fr": "S’inscrire sur la liste d’attente",
-   "es": "Entrar en la lista de espera",
-   "it": "Iscriviti alla lista d’attesa",
-   "tr": "Bekleme listesine yazıl"
-  },
-  "gFull": {
-   "en": "All 20 spots are taken. Leave your details and we put you on the waiting list.",
-   "de": "Alle 20 Plätze sind vergeben. Tragen Sie sich trotzdem ein, dann kommen Sie auf die Warteliste.",
-   "fr": "Les 20 places sont prises. Laissez vos coordonnées et nous vous mettons sur la liste d’attente.",
-   "es": "Las 20 plazas están ocupadas. Deja tus datos y te ponemos en la lista de espera.",
-   "it": "Tutti i 20 posti sono presi. Lascia i tuoi dati e ti mettiamo in lista d’attesa.",
-   "tr": "20 yerin tamamı doldu. Bilgilerinizi bırakın, sizi bekleme listesine alalım."
-  },
-  "gOkH": {
-   "en": "Thank you. Your spot is requested.",
-   "de": "Danke. Ihr Platz ist angefragt.",
-   "fr": "Merci. Votre place est demandée.",
-   "es": "Gracias. Tu plaza está solicitada.",
-   "it": "Grazie. Il tuo posto è richiesto.",
-   "tr": "Teşekkürler. Yeriniz için talebiniz alındı."
-  },
-  "gOkName": {
-   "en": "Thank you, %s. Your spot is requested.",
-   "de": "Danke, %s. Ihr Platz ist angefragt.",
-   "fr": "Merci, %s. Votre place est demandée.",
-   "es": "Gracias, %s. Tu plaza está solicitada.",
-   "it": "Grazie, %s. Il tuo posto è richiesto.",
-   "tr": "Teşekkürler, %s. Yeriniz için talebiniz alındı."
-  },
-  "gOkP": {
-   "en": "We will get back to you within 48 hours to set a shoot date.",
-   "de": "Wir melden uns innerhalb von 48 Stunden und machen einen Drehtermin aus.",
-   "fr": "Nous revenons vers vous sous 48 heures pour fixer une date.",
-   "es": "Te escribimos en 48 horas para fijar la fecha.",
-   "it": "Ti scriviamo entro 48 ore per fissare una data.",
-   "tr": "48 saat içinde size dönüp çekim günü belirliyoruz."
-  },
   "geShop": {
    "en": "Please enter your business name.",
    "de": "Bitte nennen Sie den Namen Ihres Geschäfts.",
@@ -1471,14 +1271,6 @@
    "es": "Escribe el nombre de tu negocio.",
    "it": "Inserisci il nome della tua attività.",
    "tr": "Lütfen işletmenizin adını yazın."
-  },
-  "geAdr": {
-   "en": "Please enter the address of your business.",
-   "de": "Bitte geben Sie die Adresse Ihres Geschäfts an.",
-   "fr": "Veuillez indiquer l’adresse de votre commerce.",
-   "es": "Escribe la dirección de tu negocio.",
-   "it": "Inserisci l’indirizzo della tua attività.",
-   "tr": "Lütfen işletmenizin adresini yazın."
   },
   "eName": {
    "en": "Please enter your name.",
@@ -1953,12 +1745,12 @@
    "tr": "Sizin yerinize biz yapalım mı?"
   },
   "navSite": {
-   "en": "Free website",
-   "de": "Gratis-Website",
-   "fr": "Site offert",
-   "es": "Web gratis",
-   "it": "Sito gratis",
-   "tr": "Ücretsiz site"
+   "en": "Free offers",
+   "de": "Gratis-Angebote",
+   "fr": "Offres gratuites",
+   "es": "Ofertas gratis",
+   "it": "Offerte gratis",
+   "tr": "Ücretsiz teklifler"
   },
   "allPrices": {
    "en": "All prices",
@@ -1977,36 +1769,36 @@
    "tr": "Seçiminizi oluşturun"
   },
   "fwH": {
-   "en": "5 websites, free.",
-   "de": "5 Websites, kostenlos.",
-   "fr": "5 sites web, gratuits.",
-   "es": "5 webs, gratis.",
-   "it": "5 siti web, gratis.",
-   "tr": "5 web sitesi, ücretsiz."
+   "en": "5 websites and 2 WhatsApp agents, free.",
+   "de": "5 Websites und 2 WhatsApp-Agenten, kostenlos.",
+   "fr": "5 sites web et 2 agents WhatsApp, gratuits.",
+   "es": "5 webs y 2 agentes de WhatsApp, gratis.",
+   "it": "5 siti web e 2 agenti WhatsApp, gratis.",
+   "tr": "5 web sitesi ve 2 WhatsApp asistanı, ücretsiz."
   },
   "fwP": {
-   "en": "We are building 5 one-page websites for free, for the first 5 businesses that sign up.",
-   "de": "Wir bauen 5 One-Page-Websites kostenlos, für die ersten 5 Betriebe, die sich anmelden.",
-   "fr": "Nous créons gratuitement 5 sites d’une page, pour les 5 premières entreprises qui s’inscrivent.",
-   "es": "Creamos gratis 5 webs de una página para los primeros 5 negocios que se apunten.",
-   "it": "Realizziamo gratis 5 siti di una pagina, per le prime 5 attività che si iscrivono.",
-   "tr": "Kaydolan ilk 5 işletmeye 5 tek sayfalık web sitesini ücretsiz yapıyoruz."
+   "en": "For the first businesses that sign up. Choose one of the two, and ORYX builds it for you.",
+   "de": "Für die ersten Betriebe, die sich anmelden. Sie wählen eines von beiden, und ORYX baut es für Sie.",
+   "fr": "Pour les premières entreprises qui s’inscrivent. Vous choisissez l’un des deux, et ORYX le réalise pour vous.",
+   "es": "Para los primeros negocios que se apunten. Eliges una de las dos cosas y ORYX la crea para ti.",
+   "it": "Per le prime attività che si iscrivono. Scegli uno dei due e ORYX lo realizza per te.",
+   "tr": "İlk kaydolan işletmeler için. İkisinden birini seçersiniz, ORYX sizin için yapar."
   },
   "fwCta": {
-   "en": "Get a free website",
-   "de": "Gratis-Website sichern",
-   "fr": "Obtenir un site gratuit",
-   "es": "Consigue una web gratis",
-   "it": "Ottieni un sito gratis",
-   "tr": "Ücretsiz site alın"
+   "en": "See the free offers",
+   "de": "Zu den Gratis-Angeboten",
+   "fr": "Voir les offres gratuites",
+   "es": "Ver las ofertas gratis",
+   "it": "Vedi le offerte gratis",
+   "tr": "Ücretsiz tekliflere bak"
   },
   "fwLeft": {
-   "en": "of 5 places free",
-   "de": "von 5 Plätzen frei",
-   "fr": "places libres sur 5",
-   "es": "de 5 plazas libres",
-   "it": "posti liberi su 5",
-   "tr": "yer boş (toplam 5)"
+   "en": "of 5 websites free",
+   "de": "von 5 Websites frei",
+   "fr": "sites libres sur 5",
+   "es": "de 5 webs libres",
+   "it": "siti liberi su 5",
+   "tr": "site yeri boş (toplam 5)"
   },
   "fwNote": {
    "en": "Sign-ups count in the order they arrive. ORYX confirms each place.",
@@ -2017,28 +1809,20 @@
    "tr": "Kayıtlar geliş sırasına göre değerlendirilir. Her yeri ORYX onaylar."
   },
   "fwFull": {
-   "en": "All 5 places are taken.",
-   "de": "Alle 5 Plätze sind vergeben.",
-   "fr": "Les 5 places sont prises.",
-   "es": "Las 5 plazas están ocupadas.",
-   "it": "Tutti i 5 posti sono occupati.",
-   "tr": "5 yerin tamamı doldu."
+   "en": "All free places are taken.",
+   "de": "Alle Gratis-Plätze sind vergeben.",
+   "fr": "Toutes les places gratuites sont prises.",
+   "es": "Todas las plazas gratis están ocupadas.",
+   "it": "Tutti i posti gratis sono occupati.",
+   "tr": "Ücretsiz yerlerin tamamı doldu."
   },
   "fwAfter": {
-   "en": "One-page websites start from €1,490.",
-   "de": "One-Page-Websites gibt es ab 1.490 €.",
-   "fr": "Les sites d’une page commencent à 1 490 €.",
-   "es": "Las webs de una página empiezan en 1.490 €.",
-   "it": "I siti di una pagina partono da 1.490 €.",
-   "tr": "Tek sayfalık siteler 1.490 €’dan başlar."
-  },
-  "fwI": {
-   "en": "What you get",
-   "de": "Was Sie bekommen",
-   "fr": "Ce que vous recevez",
-   "es": "Qué recibes",
-   "it": "Che cosa ricevi",
-   "tr": "Neler dahil"
+   "en": "One-page websites start {Website:0}, WhatsApp agents {KI-Agent:0}.",
+   "de": "One-Page-Websites gibt es {Website:0}, WhatsApp-Agenten {KI-Agent:0}.",
+   "fr": "Sites d’une page : {Website:0}. Agents WhatsApp : {KI-Agent:0}.",
+   "es": "Webs de una página: {Website:0}. Agentes de WhatsApp: {KI-Agent:0}.",
+   "it": "Siti di una pagina: {Website:0}. Agenti WhatsApp: {KI-Agent:0}.",
+   "tr": "Tek sayfalık site: {Website:0}. WhatsApp asistanı: {KI-Agent:0}."
   },
   "fwI1": {
    "en": "A one-page website with its own design",
@@ -2081,12 +1865,12 @@
    "tr": "Koşullar"
   },
   "fwT1": {
-   "en": "For businesses and self-employed people in Europe who are already running. One website per business.",
-   "de": "Für laufende Betriebe und Selbstständige in Europa. Eine Website pro Betrieb.",
-   "fr": "Pour les entreprises et indépendants déjà en activité en Europe. Un site par entreprise.",
-   "es": "Para negocios y autónomos en Europa que ya estén en marcha. Una web por negocio.",
-   "it": "Per attività e autonomi in Europa già operativi. Un sito per attività.",
-   "tr": "Avrupa’da hâlihazırda faaliyet gösteren işletmeler ve serbest çalışanlar için. İşletme başına bir site."
+   "en": "For businesses and self-employed people in Europe who are already running. One free offer per business.",
+   "de": "Für laufende Betriebe und Selbstständige in Europa. Ein Gratis-Angebot pro Betrieb.",
+   "fr": "Pour les entreprises et indépendants déjà en activité en Europe. Une seule offre gratuite par entreprise.",
+   "es": "Para negocios y autónomos de Europa que ya están en marcha. Una oferta gratis por negocio.",
+   "it": "Per attività e lavoratori autonomi in Europa già operativi. Un’offerta gratis per attività.",
+   "tr": "Avrupa’da faaliyette olan işletmeler ve serbest çalışanlar için. İşletme başına bir ücretsiz teklif."
   },
   "fwT2": {
    "en": "You pay only for your own domain and hosting, both in your name. No subscription and nothing to buy.",
@@ -2097,12 +1881,12 @@
    "tr": "Yalnızca kendi alan adınızı ve barındırmayı ödersiniz, ikisi de sizin adınıza olur. Abonelik yok, satın alma zorunluluğu yok."
   },
   "fwT3": {
-   "en": "Send your texts and photos within 14 days of our confirmation. Otherwise the place goes to the next business.",
-   "de": "Texte und Fotos schicken Sie innerhalb von 14 Tagen nach unserer Bestätigung. Sonst geht der Platz an den nächsten Betrieb.",
-   "fr": "Envoyez vos textes et photos dans les 14 jours après notre confirmation. Sinon, la place revient à l’entreprise suivante.",
-   "es": "Envía tus textos y fotos en los 14 días siguientes a nuestra confirmación. Si no, la plaza pasa al siguiente negocio.",
-   "it": "Invia testi e foto entro 14 giorni dalla nostra conferma. Altrimenti il posto passa all’attività successiva.",
-   "tr": "Metin ve fotoğraflarınızı onayımızdan sonraki 14 gün içinde gönderin. Aksi hâlde yer sıradaki işletmeye geçer."
+   "en": "Send us your texts, photos and information within 14 days of our confirmation. Otherwise the place goes to the next business.",
+   "de": "Schicken Sie uns Texte, Fotos und Angaben innerhalb von 14 Tagen nach unserer Zusage. Sonst geht der Platz an den nächsten Betrieb.",
+   "fr": "Envoyez vos textes, photos et informations dans les 14 jours suivant notre confirmation. Sinon, la place revient à l’entreprise suivante.",
+   "es": "Envíanos tus textos, fotos y datos en los 14 días siguientes a nuestra confirmación. Si no, la plaza pasa al siguiente negocio.",
+   "it": "Inviaci testi, foto e informazioni entro 14 giorni dalla nostra conferma. Altrimenti il posto passa all’attività successiva.",
+   "tr": "Onayımızdan sonraki 14 gün içinde metinlerinizi, fotoğraflarınızı ve bilgilerinizi gönderin. Aksi hâlde yer sıradaki işletmeye geçer."
   },
   "fwT4": {
    "en": "The website is ready within 14 days once we have all your texts and photos.",
@@ -2113,12 +1897,12 @@
    "tr": "Tüm metin ve fotoğraflar elimize geçtikten sonra site 14 gün içinde hazır olur."
   },
   "fwT5": {
-   "en": "We may show the finished website as our work.",
-   "de": "Wir dürfen die fertige Website als unsere Arbeit zeigen.",
-   "fr": "Nous pouvons montrer le site terminé comme exemple de notre travail.",
-   "es": "Podemos mostrar la web terminada como trabajo nuestro.",
-   "it": "Possiamo mostrare il sito finito come nostro lavoro.",
-   "tr": "Biten siteyi çalışmamız olarak gösterebiliriz."
+   "en": "We may show the finished result as our work.",
+   "de": "Wir dürfen das fertige Ergebnis als unsere Arbeit zeigen.",
+   "fr": "Nous pouvons montrer le résultat terminé comme exemple de notre travail.",
+   "es": "Podemos mostrar el resultado terminado como trabajo nuestro.",
+   "it": "Possiamo mostrare il risultato finito come nostro lavoro.",
+   "tr": "Biten işi çalışmamız olarak gösterebiliriz."
   },
   "fwT6": {
    "en": "Not included: online shop, extra pages, animation or 3D, and later changes.",
@@ -2145,12 +1929,12 @@
    "tr": "Mevcut site veya Instagram, isteğe bağlı"
   },
   "fwGoal": {
-   "en": "What should the website do for you? Optional",
-   "de": "Was soll die Website für Sie leisten? Optional",
-   "fr": "Que doit vous apporter le site ? Facultatif",
-   "es": "¿Qué debe conseguir la web para ti? Opcional",
-   "it": "Cosa deve fare il sito per te? Facoltativo",
-   "tr": "Site sizin için ne yapsın? İsteğe bağlı"
+   "en": "What should it do for you? Optional",
+   "de": "Was soll es für Sie leisten? Optional",
+   "fr": "Que doit-il vous apporter ? Facultatif",
+   "es": "¿Qué debe conseguir para ti? Opcional",
+   "it": "Cosa deve fare per te? Facoltativo",
+   "tr": "Sizin için ne yapsın? İsteğe bağlı"
   },
   "fwGoalPh": {
    "en": "People should see the menu and book a table.",
@@ -2184,21 +1968,13 @@
    "it": "Grazie. ORYX ha ricevuto la tua iscrizione.",
    "tr": "Teşekkürler. Kaydınız ORYX’e ulaştı."
   },
-  "fwOkName": {
-   "en": "Thank you, %s. ORYX has your sign-up.",
-   "de": "Danke, %s. ORYX hat Ihre Anmeldung.",
-   "fr": "Merci, %s. ORYX a reçu votre inscription.",
-   "es": "Gracias, %s. ORYX tiene tu inscripción.",
-   "it": "Grazie, %s. ORYX ha ricevuto la tua iscrizione.",
-   "tr": "Teşekkürler, %s. Kaydınız ORYX’e ulaştı."
-  },
   "fwOkP": {
-   "en": "We write to you within 48 hours and tell you whether you have one of the 5 places.",
-   "de": "Wir schreiben Ihnen innerhalb von 48 Stunden, ob Sie einen der 5 Plätze haben.",
-   "fr": "Nous vous écrivons sous 48 heures pour vous dire si vous avez l’une des 5 places.",
-   "es": "Te escribimos en 48 horas para decirte si tienes una de las 5 plazas.",
-   "it": "Ti scriviamo entro 48 ore per dirti se hai uno dei 5 posti.",
-   "tr": "48 saat içinde yazıp 5 yerden birinin sizin olup olmadığını bildiririz."
+   "en": "We write to you within 48 hours and tell you whether you have one of the free places.",
+   "de": "Wir schreiben Ihnen innerhalb von 48 Stunden, ob Sie einen der Gratis-Plätze haben.",
+   "fr": "Nous vous écrivons sous 48 heures pour vous dire si vous avez l’une des places gratuites.",
+   "es": "Te escribimos en 48 horas para decirte si tienes una de las plazas gratis.",
+   "it": "Ti scriviamo entro 48 ore per dirti se hai uno dei posti gratis.",
+   "tr": "48 saat içinde yazıp ücretsiz yerlerden birinin sizin olup olmadığını bildiririz."
   },
   "gePlace": {
    "en": "Please enter your city and country.",
@@ -2247,14 +2023,6 @@
    "es": "Agente de WhatsApp",
    "it": "Agente WhatsApp",
    "tr": "WhatsApp asistanı"
-  },
-  "navRo": {
-   "en": "In Rostock",
-   "de": "In Rostock",
-   "fr": "À Rostock",
-   "es": "En Rostock",
-   "it": "A Rostock",
-   "tr": "Rostock’ta"
   },
   "waMore": {
    "en": "More about the WhatsApp agent",
@@ -2505,12 +2273,12 @@
    "tr": "Başka masraf var mı?"
   },
   "waA4": {
-   "en": "Above 1,000 replies a month you pay by usage. WhatsApp itself also charges for some messages, for example advertising you send out. We estimate both in your quote.",
-   "de": "Über 1.000 Antworten im Monat zahlen Sie nach Verbrauch. Auch WhatsApp selbst berechnet manche Nachrichten, zum Beispiel Werbung, die Sie verschicken. Beides schätzen wir in Ihrem Angebot.",
-   "fr": "Au-delà de 1 000 réponses par mois, vous payez selon l’usage. WhatsApp facture aussi certains messages, par exemple la publicité que vous envoyez. Nous estimons les deux dans votre devis.",
-   "es": "Por encima de 1.000 respuestas al mes pagas según el uso. WhatsApp también cobra algunos mensajes, por ejemplo la publicidad que envías. Calculamos ambas cosas en tu presupuesto.",
-   "it": "Oltre 1.000 risposte al mese paghi a consumo. Anche WhatsApp fa pagare alcuni messaggi, per esempio la pubblicità che invii. Nel preventivo stimiamo entrambi.",
-   "tr": "Ayda 1.000 yanıtın üstünde kullanıma göre ödersiniz. WhatsApp da bazı mesajları ücretlendirir, örneğin gönderdiğiniz reklamları. İkisini de teklifinizde tahmini olarak belirtiriz."
+   "en": "Above 1,000 replies a month you pay by usage. WhatsApp itself can also charge, for replies and for advertising you send out. You pay that directly to WhatsApp, and we estimate both in your quote.",
+   "de": "Ab 1.000 Antworten im Monat zahlen Sie nach Verbrauch. Auch WhatsApp selbst kann Gebühren verlangen, für Antworten und für Werbung, die Sie verschicken. Die zahlen Sie direkt an WhatsApp, und wir schätzen beides im Angebot.",
+   "fr": "Au-delà de 1 000 réponses par mois, vous payez à l’usage. WhatsApp peut aussi facturer des frais, pour les réponses et pour la publicité que vous envoyez. Vous les payez directement à WhatsApp, et nous estimons les deux dans le devis.",
+   "es": "A partir de 1.000 respuestas al mes pagas según el uso. WhatsApp también puede cobrar, por las respuestas y por la publicidad que envías. Eso lo pagas directamente a WhatsApp, y estimamos ambas cosas en el presupuesto.",
+   "it": "Oltre 1.000 risposte al mese paghi a consumo. Anche WhatsApp può chiedere un costo, per le risposte e per la pubblicità che invii. Lo paghi direttamente a WhatsApp, e nel preventivo stimiamo entrambi.",
+   "tr": "Ayda 1.000 yanıtın üzerinde kullanıma göre ödersiniz. WhatsApp da yanıtlar ve gönderdiğiniz reklamlar için ücret alabilir. Bunu doğrudan WhatsApp’a ödersiniz; ikisini de teklifte tahmini olarak yazarız."
   },
   "waQ5": {
    "en": "What if the agent does not know the answer?",
@@ -2528,39 +2296,15 @@
    "it": "Lo dice e passa la conversazione a te o al tuo team. È configurato per non inventare prezzi o appuntamenti. Un’IA può comunque sbagliare, perciò la proviamo con te prima dell’avvio.",
    "tr": "Bunu söyler ve konuşmayı size ya da ekibinize aktarır. Fiyat veya randevu uydurmayacak şekilde kurulur. Yapay zekâ yine de hata yapabilir, bu yüzden yayından önce sizinle test ederiz."
   },
-  "roH": {
-   "en": "Websites, photos and ads from Rostock.",
-   "de": "Webdesign, Fotos und Werbung aus Rostock.",
-   "fr": "Sites web, photos et publicité depuis Rostock.",
-   "es": "Webs, fotos y publicidad desde Rostock.",
-   "it": "Siti web, foto e pubblicità da Rostock.",
-   "tr": "Rostock’tan web sitesi, fotoğraf ve reklam."
+  "fwLeftA": {
+   "en": "of 2 WhatsApp agents free",
+   "de": "von 2 WhatsApp-Agenten frei",
+   "fr": "agents WhatsApp libres sur 2",
+   "es": "de 2 agentes de WhatsApp libres",
+   "it": "agenti WhatsApp liberi su 2",
+   "tr": "WhatsApp asistanı yeri boş (toplam 2)"
   },
-  "roP": {
-   "en": "ORYX is a studio in Rostock for shops, cafés and small companies. We come to you with the camera and build your logo, website and ads.",
-   "de": "ORYX ist ein Studio in Rostock für Läden, Cafés und kleine Firmen. Wir kommen mit der Kamera zu Ihnen und bauen Logo, Website und Werbung.",
-   "fr": "ORYX est un studio de Rostock pour les commerces, cafés et petites entreprises. Nous venons chez vous avec la caméra et créons votre logo, votre site et vos publicités.",
-   "es": "ORYX es un estudio de Rostock para tiendas, cafés y pequeñas empresas. Vamos a tu local con la cámara y creamos tu logo, tu web y tus anuncios.",
-   "it": "ORYX è uno studio di Rostock per negozi, caffè e piccole imprese. Veniamo da te con la macchina fotografica e creiamo logo, sito e pubblicità.",
-   "tr": "ORYX, Rostock’ta dükkânlar, kafeler ve küçük şirketler için bir stüdyodur. Kameramızla size gelir, logonuzu, web sitenizi ve reklamlarınızı hazırlarız."
-  },
-  "roWh": {
-   "en": "What does your business need?",
-   "de": "Was braucht Ihr Geschäft?",
-   "fr": "De quoi votre entreprise a-t-elle besoin ?",
-   "es": "¿Qué necesita tu negocio?",
-   "it": "Di che cosa ha bisogno la tua attività?",
-   "tr": "İşletmenizin neye ihtiyacı var?"
-  },
-  "roWp": {
-   "en": "You get a fixed price before we start.",
-   "de": "Den Festpreis bekommen Sie, bevor wir anfangen.",
-   "fr": "Vous recevez un prix fixe avant le début.",
-   "es": "Recibes un precio fijo antes de empezar.",
-   "it": "Ricevi un prezzo fisso prima di iniziare.",
-   "tr": "Başlamadan önce sabit fiyat alırsınız."
-  },
-  "ro1": {
+  "fwW": {
    "en": "A website",
    "de": "Eine Website",
    "fr": "Un site web",
@@ -2568,189 +2312,133 @@
    "it": "Un sito web",
    "tr": "Web sitesi"
   },
-  "ro1p": {
-   "en": "One page {Website:0}, up to six pages {Website:1}.",
-   "de": "Eine Seite {Website:0}, bis sechs Seiten {Website:1}.",
-   "fr": "Une page {Website:0}, jusqu’à six pages {Website:1}.",
-   "es": "Una página {Website:0}, hasta seis páginas {Website:1}.",
-   "it": "Una pagina {Website:0}, fino a sei pagine {Website:1}.",
-   "tr": "Tek sayfa {=Website:0}’dan, altı sayfaya kadar {=Website:1}’dan başlar."
+  "fwA": {
+   "en": "A WhatsApp agent",
+   "de": "Ein WhatsApp-Agent",
+   "fr": "Un agent WhatsApp",
+   "es": "Un agente de WhatsApp",
+   "it": "Un agente WhatsApp",
+   "tr": "WhatsApp asistanı"
   },
-  "ro2": {
-   "en": "Photos at your place",
-   "de": "Fotos bei Ihnen vor Ort",
-   "fr": "Des photos chez vous",
-   "es": "Fotos en tu local",
-   "it": "Foto da te",
-   "tr": "Sizin yerinizde fotoğraf"
+  "fwWhat": {
+   "en": "What would you like?",
+   "de": "Was möchten Sie?",
+   "fr": "Que souhaitez-vous ?",
+   "es": "¿Qué te gustaría?",
+   "it": "Cosa vorresti?",
+   "tr": "Hangisini istersiniz?"
   },
-  "ro2p": {
-   "en": "Products and food {Foto:1}, portraits {Foto:0}. Editing is included.",
-   "de": "Produkte und Speisen {Foto:1}, Porträts {Foto:0}. Bearbeitung inklusive.",
-   "fr": "Produits et plats {Foto:1}, portraits {Foto:0}. Retouche comprise.",
-   "es": "Productos y platos {Foto:1}, retratos {Foto:0}. Edición incluida.",
-   "it": "Prodotti e piatti {Foto:1}, ritratti {Foto:0}. Ritocco incluso.",
-   "tr": "Ürün ve yemek {=Foto:1}’dan, portre {=Foto:0}’dan başlar. Düzenleme dahil."
+  "fwTaken": {
+   "en": "taken",
+   "de": "vergeben",
+   "fr": "complet",
+   "es": "completo",
+   "it": "esaurito",
+   "tr": "doldu"
   },
-  "ro3": {
-   "en": "Reels for Instagram and TikTok",
-   "de": "Reels für Instagram und TikTok",
-   "fr": "Des reels pour Instagram et TikTok",
-   "es": "Reels para Instagram y TikTok",
-   "it": "Reel per Instagram e TikTok",
-   "tr": "Instagram ve TikTok için reels"
+  "fwTb": {
+   "en": "For both",
+   "de": "Für beide",
+   "fr": "Pour les deux",
+   "es": "Para las dos",
+   "it": "Per entrambi",
+   "tr": "İkisi için de"
   },
-  "ro3p": {
-   "en": "Four reels from half a day of filming {Video:1}.",
-   "de": "Vier Reels aus einem halben Drehtag {Video:1}.",
-   "fr": "Quatre reels en une demi-journée de tournage {Video:1}.",
-   "es": "Cuatro reels en media jornada de grabación {Video:1}.",
-   "it": "Quattro reel in mezza giornata di riprese {Video:1}.",
-   "tr": "Yarım günlük çekimden dört reels, {=Video:1}’dan başlar."
+  "fwTw": {
+   "en": "For the website",
+   "de": "Für die Website",
+   "fr": "Pour le site web",
+   "es": "Para la web",
+   "it": "Per il sito web",
+   "tr": "Web sitesi için"
   },
-  "ro4": {
-   "en": "Your Google profile",
-   "de": "Ihr Google-Profil",
-   "fr": "Votre profil Google",
-   "es": "Tu perfil de Google",
-   "it": "Il tuo profilo Google",
-   "tr": "Google profiliniz"
+  "fwTa": {
+   "en": "For the WhatsApp agent",
+   "de": "Für den WhatsApp-Agenten",
+   "fr": "Pour l’agent WhatsApp",
+   "es": "Para el agente de WhatsApp",
+   "it": "Per l’agente WhatsApp",
+   "tr": "WhatsApp asistanı için"
   },
-  "ro4p": {
-   "en": "Set up for {Marketing:1}, so that people nearby can find you on the map.",
-   "de": "Einrichtung für {Marketing:1}, damit Leute in der Nähe Sie auf der Karte finden.",
-   "fr": "Mise en place pour {Marketing:1}, afin que les gens du quartier vous trouvent sur la carte.",
-   "es": "Configuración por {Marketing:1}, para que la gente de la zona te encuentre en el mapa.",
-   "it": "Configurazione a {Marketing:1}, così chi è in zona ti trova sulla mappa.",
-   "tr": "Kurulum {Marketing:1}. Böylece yakındaki insanlar sizi haritada bulabilir."
+  "fwA1": {
+   "en": "Setup with your prices, opening hours and common questions",
+   "de": "Einrichtung mit Ihren Preisen, Öffnungszeiten und häufigen Fragen",
+   "fr": "Mise en place avec vos prix, vos horaires et les questions fréquentes",
+   "es": "Configuración con tus precios, horarios y preguntas frecuentes",
+   "it": "Configurazione con i tuoi prezzi, orari e domande frequenti",
+   "tr": "Fiyatlarınız, çalışma saatleriniz ve sık sorulan sorularla kurulum"
   },
-  "ro5": {
-   "en": "A logo",
-   "de": "Ein Logo",
-   "fr": "Un logo",
-   "es": "Un logo",
-   "it": "Un logo",
-   "tr": "Logo"
+  "fwA2": {
+   "en": "Booking or order requests, in up to three languages",
+   "de": "Buchungs- oder Bestellanfragen, in bis zu drei Sprachen",
+   "fr": "Demandes de réservation ou de commande, en trois langues au maximum",
+   "es": "Solicitudes de reserva o pedido, en hasta tres idiomas",
+   "it": "Richieste di prenotazione o ordine, fino a tre lingue",
+   "tr": "Rezervasyon veya sipariş talepleri, en fazla üç dilde"
   },
-  "ro5p": {
-   "en": "In every file format you need, {Marke:0}.",
-   "de": "In allen Dateiformaten, die Sie brauchen, {Marke:0}.",
-   "fr": "Dans tous les formats nécessaires, {Marke:0}.",
-   "es": "En todos los formatos que necesitas, {Marke:0}.",
-   "it": "In tutti i formati che ti servono, {Marke:0}.",
-   "tr": "İhtiyacınız olan tüm dosya biçimlerinde, {=Marke:0}’dan başlar."
+  "fwA3": {
+   "en": "Handover to you when it does not know the answer",
+   "de": "Übergabe an Sie, wenn er keine Antwort weiß",
+   "fr": "Passage de relais à vous quand il ne connaît pas la réponse",
+   "es": "Te pasa la conversación cuando no sabe la respuesta",
+   "it": "Passa la conversazione a te quando non sa rispondere",
+   "tr": "Yanıtı bilmediğinde konuşmayı size devreder"
   },
-  "roO": {
-   "en": "At your place, in the region",
-   "de": "Bei Ihnen vor Ort, in der Region",
-   "fr": "Chez vous, dans la région",
-   "es": "En tu local, en la región",
-   "it": "Da te, nella regione",
-   "tr": "Bölgede, sizin yerinizde"
+  "fwA4": {
+   "en": "A test before it goes live and one round of changes",
+   "de": "Ein Test vor dem Start und eine Korrekturrunde",
+   "fr": "Un test avant la mise en service et une série de modifications",
+   "es": "Una prueba antes de activarlo y una ronda de cambios",
+   "it": "Un test prima dell’avvio e un giro di modifiche",
+   "tr": "Yayına girmeden önce test ve bir düzeltme turu"
   },
-  "roO1": {
-   "en": "Travel up to 30 km from Rostock is included",
-   "de": "Anfahrt bis 30 km ab Rostock ist inklusive",
-   "fr": "Déplacement compris jusqu’à 30 km de Rostock",
-   "es": "Desplazamiento incluido hasta 30 km desde Rostock",
-   "it": "Trasferta inclusa fino a 30 km da Rostock",
-   "tr": "Rostock’tan 30 km’ye kadar yol dahil"
+  "fwA5": {
+   "en": "The first 3 months of running, up to 500 replies a month",
+   "de": "Die ersten 3 Monate Betrieb, bis 500 Antworten im Monat",
+   "fr": "Les 3 premiers mois de fonctionnement, jusqu’à 500 réponses par mois",
+   "es": "Los primeros 3 meses de funcionamiento, hasta 500 respuestas al mes",
+   "it": "I primi 3 mesi di funzionamento, fino a 500 risposte al mese",
+   "tr": "İlk 3 ay çalıştırma, ayda 500 yanıta kadar"
   },
-  "roO2": {
-   "en": "For example Warnemünde, Bad Doberan and Graal-Müritz",
-   "de": "Zum Beispiel Warnemünde, Bad Doberan und Graal-Müritz",
-   "fr": "Par exemple Warnemünde, Bad Doberan et Graal-Müritz",
-   "es": "Por ejemplo Warnemünde, Bad Doberan y Graal-Müritz",
-   "it": "Per esempio Warnemünde, Bad Doberan e Graal-Müritz",
-   "tr": "Örneğin Warnemünde, Bad Doberan ve Graal-Müritz"
+  "fwB1": {
+   "en": "After 3 months you decide: continue at the monthly price we tell you before we start, or stop. It never turns into a paid contract by itself.",
+   "de": "Nach 3 Monaten entscheiden Sie: weiter zum Monatspreis, den wir Ihnen vor dem Start nennen, oder Schluss. Es wird nie von selbst ein bezahlter Vertrag daraus.",
+   "fr": "Après 3 mois, vous décidez : continuer au prix mensuel annoncé avant le début, ou arrêter. Cela ne devient jamais tout seul un contrat payant.",
+   "es": "Después de 3 meses decides tú: seguir al precio mensual que te decimos antes de empezar, o parar. Nunca se convierte solo en un contrato de pago.",
+   "it": "Dopo 3 mesi decidi tu: continuare al prezzo mensile che ti diciamo prima di iniziare, oppure smettere. Non diventa mai da solo un contratto a pagamento.",
+   "tr": "3 ay sonra siz karar verirsiniz: başlamadan önce bildirdiğimiz aylık fiyatla devam ya da son. Kendiliğinden asla ücretli bir sözleşmeye dönüşmez."
   },
-  "roO3": {
-   "en": "Further away €0.50 per km, listed in your quote",
-   "de": "Weiter weg 0,50 € pro km, steht in Ihrem Angebot",
-   "fr": "Au-delà, 0,50 € par km, indiqué dans votre devis",
-   "es": "Más lejos, 0,50 € por km, indicado en tu presupuesto",
-   "it": "Più lontano 0,50 € al km, indicato nel preventivo",
-   "tr": "Daha uzakta km başına 0,50 €, teklifinizde yazar"
+  "fwB2": {
+   "en": "You need your own WhatsApp Business account and number. WhatsApp can charge fees for replies. You pay them directly to WhatsApp, and we estimate them with you first.",
+   "de": "Sie brauchen ein eigenes WhatsApp-Business-Konto und eine Nummer. WhatsApp kann für Antworten Gebühren verlangen. Die zahlen Sie direkt an WhatsApp, und wir schätzen sie vorher mit Ihnen.",
+   "fr": "Il vous faut votre propre compte WhatsApp Business et un numéro. WhatsApp peut facturer les réponses. Vous payez ces frais directement à WhatsApp, et nous les estimons avec vous avant.",
+   "es": "Necesitas tu propia cuenta de WhatsApp Business y un número. WhatsApp puede cobrar por las respuestas. Lo pagas directamente a WhatsApp, y antes lo estimamos contigo.",
+   "it": "Ti servono un tuo account WhatsApp Business e un numero. WhatsApp può far pagare le risposte. Paghi direttamente a WhatsApp, e prima stimiamo insieme il costo.",
+   "tr": "Kendi WhatsApp Business hesabınız ve numaranız olmalı. WhatsApp yanıtlar için ücret alabilir. Bunu doğrudan WhatsApp’a ödersiniz, önceden birlikte tahmin ederiz."
   },
-  "roF": {
-   "en": "What you can count on",
-   "de": "Darauf können Sie sich verlassen",
-   "fr": "Ce sur quoi vous pouvez compter",
-   "es": "Con qué puedes contar",
-   "it": "Su che cosa puoi contare",
-   "tr": "Neye güvenebilirsiniz"
+  "fwB3": {
+   "en": "The agent says that it is an AI. We never show your customers’ messages to others.",
+   "de": "Der Agent sagt, dass er eine KI ist. Nachrichten Ihrer Kunden zeigen wir niemandem als Beispiel.",
+   "fr": "L’agent dit qu’il est une IA. Nous ne montrons jamais les messages de vos clients.",
+   "es": "El agente dice que es una IA. Nunca mostramos los mensajes de tus clientes.",
+   "it": "L’agente dice di essere un’IA. Non mostriamo mai i messaggi dei tuoi clienti.",
+   "tr": "Asistan bir yapay zekâ olduğunu söyler. Müşterilerinizin mesajlarını asla başkalarına göstermeyiz."
   },
-  "roF1": {
-   "en": "An answer within 48 hours",
-   "de": "Antwort innerhalb von 48 Stunden",
-   "fr": "Une réponse sous 48 heures",
-   "es": "Respuesta en 48 horas",
-   "it": "Risposta entro 48 ore",
-   "tr": "48 saat içinde yanıt"
+  "fwB4": {
+   "en": "Not included: advertising messages and connections to a till or booking system.",
+   "de": "Nicht enthalten: Werbenachrichten und Anbindung an Kasse oder Buchungssystem.",
+   "fr": "Non inclus : messages publicitaires et connexion à une caisse ou à un système de réservation.",
+   "es": "No incluido: mensajes publicitarios ni conexión con una caja o un sistema de reservas.",
+   "it": "Non inclusi: messaggi pubblicitari e collegamento a cassa o sistema di prenotazione.",
+   "tr": "Dahil değil: reklam mesajları ve kasa ya da rezervasyon sistemi bağlantısı."
   },
-  "roF2": {
-   "en": "Nothing goes online without your okay",
-   "de": "Nichts geht ohne Ihr Okay online",
-   "fr": "Rien n’est mis en ligne sans votre accord",
-   "es": "Nada se publica sin tu visto bueno",
-   "it": "Niente va online senza il tuo ok",
-   "tr": "Onayınız olmadan hiçbir şey yayına girmez"
-  },
-  "roF3": {
-   "en": "Monthly services can be cancelled monthly",
-   "de": "Monatliche Leistungen sind monatlich kündbar",
-   "fr": "Les services mensuels sont résiliables chaque mois",
-   "es": "Los servicios mensuales se pueden cancelar cada mes",
-   "it": "I servizi mensili si possono disdire ogni mese",
-   "tr": "Aylık hizmetler her ay iptal edilebilir"
-  },
-  "roQ1": {
-   "en": "What does a website from Rostock cost?",
-   "de": "Was kostet eine Website aus Rostock?",
-   "fr": "Combien coûte un site web depuis Rostock ?",
-   "es": "¿Cuánto cuesta una web desde Rostock?",
-   "it": "Quanto costa un sito web da Rostock?",
-   "tr": "Rostock’tan bir web sitesi ne kadar?"
-  },
-  "roA1": {
-   "en": "At ORYX a one-page website is available {Website:0}, a website with up to six pages {Website:1} and an online shop {Website:3}. The fixed price comes before the start.",
-   "de": "Bei ORYX gibt es einen Einseiter {Website:0}, eine Website mit bis zu sechs Seiten {Website:1} und einen Online-Shop {Website:3}. Der Festpreis steht vor dem Start.",
-   "fr": "Chez ORYX, un site d’une page est proposé {Website:0}, un site jusqu’à six pages {Website:1} et une boutique en ligne {Website:3}. Le prix fixe est connu avant le début.",
-   "es": "En ORYX, una web de una página cuesta {Website:0}, una de hasta seis páginas {Website:1} y una tienda online {Website:3}. El precio fijo se acuerda antes de empezar.",
-   "it": "Da ORYX un sito di una pagina costa {Website:0}, un sito fino a sei pagine {Website:1} e un negozio online {Website:3}. Il prezzo fisso arriva prima dell’inizio.",
-   "tr": "ORYX’te tek sayfalık site {=Website:0}’dan, altı sayfaya kadar site {=Website:1}’dan, online mağaza {=Website:3}’dan başlar. Sabit fiyat başlamadan önce belli olur."
-  },
-  "roQ2": {
-   "en": "Do you come to my shop to take photos and film?",
-   "de": "Kommen Sie für Fotos und Videos zu mir ins Geschäft?",
-   "fr": "Venez-vous dans mon commerce pour les photos et vidéos ?",
-   "es": "¿Venís a mi local para hacer fotos y vídeos?",
-   "it": "Venite nel mio negozio per foto e video?",
-   "tr": "Fotoğraf ve video için dükkânıma geliyor musunuz?"
-  },
-  "roA2": {
-   "en": "Yes. We shoot at your place, in Rostock and the area around it. Travel up to 30 km is included.",
-   "de": "Ja. Wir fotografieren und filmen bei Ihnen, in Rostock und Umgebung. Die Anfahrt bis 30 km ist inklusive.",
-   "fr": "Oui. Nous travaillons chez vous, à Rostock et dans les environs. Le déplacement est compris jusqu’à 30 km.",
-   "es": "Sí. Hacemos fotos y grabamos en tu local, en Rostock y alrededores. El desplazamiento está incluido hasta 30 km.",
-   "it": "Sì. Fotografiamo e filmiamo da te, a Rostock e dintorni. La trasferta è inclusa fino a 30 km.",
-   "tr": "Evet. Rostock ve çevresinde sizin yerinizde çekim yaparız. 30 km’ye kadar yol dahildir."
-  },
-  "roQ3": {
-   "en": "Do you also work outside Rostock?",
-   "de": "Arbeiten Sie auch außerhalb von Rostock?",
-   "fr": "Travaillez-vous aussi en dehors de Rostock ?",
-   "es": "¿Trabajáis también fuera de Rostock?",
-   "it": "Lavorate anche fuori Rostock?",
-   "tr": "Rostock dışında da çalışıyor musunuz?"
-  },
-  "roA3": {
-   "en": "Yes, across Europe. Design, websites and ads work remotely. For photos and video we travel, and you see the travel cost in the quote first.",
-   "de": "Ja, in ganz Europa. Design, Websites und Werbung gehen aus der Ferne. Für Fotos und Videos reisen wir an, und die Reisekosten sehen Sie vorher im Angebot.",
-   "fr": "Oui, dans toute l’Europe. Le design, les sites et la publicité se font à distance. Pour les photos et vidéos, nous nous déplaçons, et le coût du trajet figure d’abord dans le devis.",
-   "es": "Sí, en toda Europa. El diseño, las webs y los anuncios se hacen a distancia. Para fotos y vídeo viajamos, y antes ves el coste del viaje en el presupuesto.",
-   "it": "Sì, in tutta Europa. Design, siti e pubblicità si fanno a distanza. Per foto e video ci spostiamo, e il costo del viaggio lo vedi prima nel preventivo.",
-   "tr": "Evet, tüm Avrupa’da. Tasarım, web sitesi ve reklam uzaktan yapılır. Fotoğraf ve video için geliriz, yol masrafını önce teklifte görürsünüz."
+  "gfPrice": {
+   "en": "A logo starts at {=Marke:0}, a website at {=Website:0} and a web app at {=App:1}. We tell you the fixed price for your project before we begin.",
+   "de": "Ein Logo beginnt bei {=Marke:0}, eine Website bei {=Website:0} und eine Web-App bei {=App:1}. Den Festpreis für Ihr Vorhaben nennen wir Ihnen, bevor wir anfangen.",
+   "fr": "Un logo commence à {=Marke:0}, un site web à {=Website:0} et une application web à {=App:1}. Nous vous indiquons le prix fixe de votre projet avant de commencer.",
+   "es": "Un logo empieza en {=Marke:0}, una página web en {=Website:0} y una aplicación web en {=App:1}. Te decimos el precio fijo de tu proyecto antes de empezar.",
+   "it": "Un logo parte da {=Marke:0}, un sito web da {=Website:0} e una web app da {=App:1}. Ti diciamo il prezzo fisso del tuo progetto prima di iniziare.",
+   "tr": "Logo {=Marke:0}’dan, web sitesi {=Website:0}’dan, web uygulaması {=App:1}’dan başlar. Projenizin sabit fiyatını başlamadan önce söyleriz."
   }
  },
  "tools": {

@@ -2,15 +2,15 @@
 ORYX.add({
 "en": {
 "pxFrom": "from",
-"fr_marke": "from €790",
-"fr_website": "from €1,490",
-"fr_app": "from €1,490",
-"fr_ki-agent": "from €1,490",
-"fr_foto": "from €190",
-"fr_video": "from €99",
-"fr_marketing": "from €690 per month",
-"fr_werbung": "from €490",
-"fr_print": "from €190",
+"fr_marke": "from €490",
+"fr_website": "from €890",
+"fr_app": "from €890",
+"fr_ki-agent": "from €890",
+"fr_foto": "from €149",
+"fr_video": "from €69",
+"fr_marketing": "from €490 per month",
+"fr_werbung": "from €290",
+"fr_print": "from €120",
 "cat": [
 {
 "k": "Marke",
@@ -18,13 +18,13 @@ ORYX.add({
 "o": [
 [
 "Logo",
-790,
+490,
 false,
 true
 ],
 [
 "Visual identity",
-2490,
+1490,
 false,
 true
 ]
@@ -36,31 +36,31 @@ true
 "o": [
 [
 "One-page site",
-1490,
+890,
 false,
 true
 ],
 [
 "Website up to 6 pages",
-2990,
+1790,
 false,
 true
 ],
 [
 "Website with animation and 3D",
-4900,
+2990,
 false,
 true
 ],
 [
 "Online shop",
-4900,
+2990,
 false,
 true
 ],
 [
 "Care and updates",
-79,
+49,
 true,
 true
 ]
@@ -72,19 +72,19 @@ true
 "o": [
 [
 "Clickable prototype",
-1490,
+890,
 false,
 true
 ],
 [
 "Web app",
-7900,
+4900,
 false,
 true
 ],
 [
 "App for iPhone and Android",
-14900,
+9900,
 false,
 true
 ]
@@ -96,37 +96,37 @@ true
 "o": [
 [
 "WhatsApp agent, setup",
-1490,
+890,
 false,
 true
 ],
 [
 "WhatsApp agent, running",
-199,
-true,
-true
-],
-[
-"Website and Instagram agent, setup",
-990,
-false,
-true
-],
-[
-"Website and Instagram agent, running",
 129,
 true,
 true
 ],
 [
+"Website and Instagram agent, setup",
+590,
+false,
+true
+],
+[
+"Website and Instagram agent, running",
+89,
+true,
+true
+],
+[
 "Automation per workflow",
-690,
+450,
 false,
 true
 ],
 [
 "AI images and copy for ads",
-290,
+190,
 false,
 true
 ]
@@ -138,19 +138,19 @@ true
 "o": [
 [
 "Portrait, 60 minutes, 10 photos",
-190,
+149,
 false,
 true
 ],
 [
 "Products and food, 15 photos",
-390,
+290,
 false,
 true
 ],
 [
 "Event, 3 hours",
-450,
+390,
 false,
 true
 ]
@@ -162,25 +162,25 @@ true
 "o": [
 [
 "Editing your footage, per reel",
-99,
+69,
 false,
 true
 ],
 [
 "4 reels from one half shooting day",
-690,
+490,
 false,
 true
 ],
 [
 "8 reels from one shooting day",
-1190,
+890,
 false,
 true
 ],
 [
 "Brand film",
-1900,
+1390,
 false,
 true
 ]
@@ -192,19 +192,19 @@ true
 "o": [
 [
 "Social media management",
-690,
+490,
 true,
 true
 ],
 [
 "Google profile setup",
-349,
+199,
 false,
 false
 ],
 [
 "Google profile upkeep",
-149,
+79,
 true,
 false
 ]
@@ -216,13 +216,13 @@ false
 "o": [
 [
 "Campaign setup",
-490,
+290,
 false,
 true
 ],
 [
 "Management",
-490,
+290,
 true,
 true
 ]
@@ -234,19 +234,19 @@ true
 "o": [
 [
 "Flyer or business card",
-190,
+120,
 false,
 true
 ],
 [
 "Menu",
-390,
+240,
 false,
 true
 ],
 [
 "Label or packaging",
-590,
+390,
 false,
 true
 ]
@@ -257,25 +257,25 @@ true
 {
 "k": "Start",
 "n": "Start",
-"p": 790,
+"p": 490,
 "m": false
 },
 {
 "k": "Content",
 "n": "Content",
-"p": 1490,
+"p": 990,
 "m": true
 },
 {
 "k": "Pro",
 "n": "Pro",
-"p": 2690,
+"p": 1690,
 "m": true
 },
 {
 "k": "Eröffnung",
 "n": "Opening",
-"p": 2990,
+"p": 1790,
 "m": false
 }
 ]

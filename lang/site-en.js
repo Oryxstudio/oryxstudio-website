@@ -6,10 +6,9 @@ ORYX.add({
 "navPrices": "Prices",
 "navTools": "Free tools",
 "navCta": "Request a quote",
-"navFree": "Free shoot",
 "navLoginL": "Photographer login",
 "skip": "Skip to content",
-"footAbout": "Studio for branding, websites, apps, photography, video and advertising. Based in Rostock, Germany, working across Europe.",
+"footAbout": "Studio for branding, websites, apps, photography, video and advertising. Working across Europe.",
 "footPages": "Pages",
 "footContact": "Contact",
 "footLegal": "Legal",
@@ -19,8 +18,7 @@ ORYX.add({
 "a_lang": "Language",
 "a_nav": "Main navigation",
 "a_home": "ORYX, home page",
-"navSite": "Free website",
-"navWa": "WhatsApp agent",
-"navRo": "In Rostock"
+"navSite": "Free offers",
+"navWa": "WhatsApp agent"
 }
 });
