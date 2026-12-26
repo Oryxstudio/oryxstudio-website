@@ -104,7 +104,7 @@ html:not([lang=de]) [data-only=de],html[lang=de] [data-only=en]{display:none}
 .sheet.open{visibility:visible;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);transition:clip-path .7s var(--out),visibility 0s}
 .sheet>div:first-child a{display:block;font:700 clamp(1.5rem,5.2svh,2.2rem)/1.2 var(--display);text-decoration:none;padding:9px 0}
 .sheet .btn{align-self:flex-start}
-@media(max-width:1020px){.nav ul,.nav .btn{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.nav .in{gap:10px}}
+@media(max-width:1080px){.nav ul,.nav .btn{display:none}.burger{display:block}:root{--nav:64px}.nav .logo img{height:44px}.nav .in{gap:10px}}
 
 /* Fuß */
 .foot{background:var(--night);color:var(--sand);padding-block:clamp(56px,6vw,92px) 28px;position:relative;overflow:hidden}

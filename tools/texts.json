@@ -3375,6 +3375,86 @@
    "es": "Nuestros servicios son para empresas, autónomos y organizaciones.",
    "it": "I nostri servizi sono per aziende, lavoratori autonomi e organizzazioni.",
    "tr": "Hizmetlerimiz işletmeler, serbest çalışanlar ve kuruluşlar içindir."
+  },
+  "navWork": {
+   "en": "Projects",
+   "de": "Projekte",
+   "fr": "Projets",
+   "es": "Proyectos",
+   "it": "Progetti",
+   "tr": "Projeler"
+  },
+  "pjH": {
+   "en": "Websites you can try yourself.",
+   "de": "Websites zum Ausprobieren.",
+   "fr": "Des sites à essayer vous-même.",
+   "es": "Webs que puedes probar tú mismo.",
+   "it": "Siti che puoi provare tu stesso.",
+   "tr": "Kendiniz deneyebileceğiniz siteler."
+  },
+  "pjP": {
+   "en": "These are our own concepts. The businesses are invented, the websites really work. Open one and use it like a customer.",
+   "de": "Das sind eigene Konzepte. Die Betriebe sind erfunden, die Websites funktionieren wirklich. Öffnen Sie eine und nutzen Sie sie wie ein Kunde.",
+   "fr": "Ce sont nos propres concepts. Les entreprises sont inventées, les sites fonctionnent vraiment. Ouvrez-en un et utilisez-le comme un client.",
+   "es": "Son conceptos propios. Los negocios son inventados, las webs funcionan de verdad. Abre una y úsala como un cliente.",
+   "it": "Sono concept nostri. Le attività sono inventate, i siti funzionano davvero. Aprine uno e usalo come un cliente.",
+   "tr": "Bunlar kendi konseptlerimiz. İşletmeler kurgu, siteler ise gerçekten çalışıyor. Birini açın ve bir müşteri gibi kullanın."
+  },
+  "pjOpen": {
+   "en": "Open the website",
+   "de": "Website öffnen",
+   "fr": "Ouvrir le site",
+   "es": "Abrir la web",
+   "it": "Apri il sito",
+   "tr": "Siteyi aç"
+  },
+  "pj_khait_k": {
+   "en": "Concept for a kanafeh shop",
+   "de": "Konzept für einen Kanafeh-Laden",
+   "fr": "Concept pour une boutique de kanafeh",
+   "es": "Concepto para una tienda de kanafeh",
+   "it": "Concept per un negozio di kanafeh",
+   "tr": "Bir künefe dükkânı için konsept"
+  },
+  "pj_khait": {
+   "en": "Scroll down and a slice lifts out of the pan, cheese threads and all. Then choose your kanafeh and order it for collection. In English and Arabic.",
+   "de": "Beim Scrollen hebt sich ein Stück aus der Pfanne und der Käse zieht Fäden. Danach wählt man sein Kanafeh und bestellt es zum Abholen. Auf Englisch und Arabisch.",
+   "fr": "En faisant défiler la page, une part se soulève du plat et le fromage file. On choisit ensuite son kanafeh et on le commande à emporter. En anglais et en arabe.",
+   "es": "Al bajar por la página, una porción sale de la bandeja y el queso se estira. Después eliges tu kanafeh y lo pides para recoger. En inglés y árabe.",
+   "it": "Scorrendo, una fetta si solleva dalla teglia e il formaggio fila. Poi scegli la tua kanafeh e la ordini da ritirare. In inglese e arabo.",
+   "tr": "Sayfayı kaydırdıkça bir dilim tepsiden kalkar ve peynir uzar. Sonra künefenizi seçip gelip almak üzere sipariş edersiniz. İngilizce ve Arapça."
+  },
+  "pj_emmerlo_k": {
+   "en": "Concept for a bakery",
+   "de": "Konzept für eine Bäckerei",
+   "fr": "Concept pour une boulangerie",
+   "es": "Concepto para una panadería",
+   "it": "Concept per un panificio",
+   "tr": "Bir fırın için konsept"
+  },
+  "pj_emmerlo": {
+   "en": "Draw in the flour with your finger. Then set the time you are coming by, see which bread is still warm and reserve it. In English.",
+   "de": "Mit dem Finger ins Mehl malen. Danach die Abholzeit einstellen, sehen, welches Brot noch warm ist, und es reservieren. Auf Englisch.",
+   "fr": "Dessinez dans la farine avec le doigt. Réglez ensuite l’heure de votre passage, voyez quel pain est encore chaud et réservez-le. En anglais.",
+   "es": "Dibuja en la harina con el dedo. Después marca a qué hora pasas, mira qué pan sigue caliente y resérvalo. En inglés.",
+   "it": "Disegna nella farina con il dito. Poi imposta l’ora in cui passi, guarda quale pane è ancora caldo e prenotalo. In inglese.",
+   "tr": "Parmağınızla unun içine çizin. Sonra geleceğiniz saati ayarlayın, hangi ekmeğin hâlâ sıcak olduğunu görün ve ayırtın. İngilizce."
+  },
+  "pjE": {
+   "en": "Your business is real. Let us build its website.",
+   "de": "Ihr Betrieb ist echt. Bauen wir seine Website.",
+   "fr": "Votre entreprise est réelle. Créons son site.",
+   "es": "Tu negocio es real. Hagamos su web.",
+   "it": "La tua attività è reale. Costruiamo il suo sito.",
+   "tr": "Sizin işletmeniz gerçek. Sitesini birlikte yapalım."
+  },
+  "seeWork": {
+   "en": "See projects",
+   "de": "Projekte ansehen",
+   "fr": "Voir les projets",
+   "es": "Ver proyectos",
+   "it": "Vedi i progetti",
+   "tr": "Projeleri görün"
   }
  },
  "tools": {
