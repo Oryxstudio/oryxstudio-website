@@ -123,8 +123,10 @@ try {
   S.acc[A].up = true; await hook(thin('v2.core.account[requirements].updated', A)); is('and open again', sql(`select stripe_ready from photographers where ref='P-TESTAA'`), 't');
   sql(`insert into jobs(id,title,kind,city,country,date) values('S-JOB8','X','auto','Wien','AT','flexibel');insert into applications(ref,job,photographer,price,status) values('F-TEST08','S-JOB8','P-TESTAA',50,'gewaehlt')`);
   await ask({do: 'pay', token: start(8).token}); const c8 = pay(last()); await hook(full('payment_intent.succeeded', c8.payment_intent)); is('paid by webhook', state(NEW(8)), 'bezahlt');
+  sql(`insert into jobs(id,title,kind,city,country,date) values('S-JOB9','X','auto','Wien','AT','flexibel');insert into applications(ref,job,photographer,price,status) values('F-TEST09','S-JOB9','P-TESTAA',50,'gewaehlt')`);
+  await ask({do: 'pay', token: start(9).token}); const c9 = pay(last()); c9.disputed = true; await hook(full('charge.dispute.created', 'dp_' + c9.id)); await hook(full('payment_intent.succeeded', c9.payment_intent)); is('dispute arrives before the payment: stopped', [state(NEW(9)), sql(`select error from oryx.payments where ref='${NEW(9)}'`)], ['problem', 'disputed']);
   c8.amount_refunded = 100; await hook(thin('v1.charge.refunded', c8.id)); is('refunded by hand at Stripe: stopped', state(NEW(8)), 'problem');
-  is('overview', oryx({do: 'overview'}).payments.length, 6);
+  is('overview', oryx({do: 'overview'}).payments.length, 7);
   const n = S.calls.length; await ask({do: 'sync'}); await ask({do: 'sync'}); is('asking often costs nothing', S.calls.length - n, 0);
 } finally { try { pg(`${B}/pg_ctl -D ${D}/db stop -m immediate`); } catch {} rmSync(D, {recursive: true, force: true}); }
 console.log(bad ? bad + ' failed' : 'all good'); process.exit(bad ? 1 : 0);

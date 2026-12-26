@@ -117,11 +117,15 @@ async function hook(body: string, sig: string): Promise<number> {
   const of = async (intent: string) => { const i = await stripe.paymentIntents.retrieve(intent); return i.metadata?.ref ? db('pay_ref', {p_ref: i.metadata.ref}) : null; };
   if (type === 'payment_intent.succeeded' || type === 'payment_intent.payment_failed') { const p = await of(it); if (p && ['offen', 'stornieren'].includes(p.status)) await look(p); return 200; }
   if (type === 'charge.refunded' || type === 'charge.dispute.created') {
-    const c: Row = await stripe.charges.retrieve(type === 'charge.refunded' ? it : String((await stripe.disputes.retrieve(it)).charge)), p = c.payment_intent && await of(c.payment_intent);
-    if (!p) return 200;
-    const why = c.disputed ? 'disputed' : ['bezahlt', 'erledigt', 'ausgezahlt'].includes(p.status) && !p.refund && c.amount_refunded ? 'refunded in Stripe' : null;
-    // money that is still here stops; after the payout only the note remains
-    if (why) await db('pay_set', {p_ref: p.ref, p_from: p.status, p: {error: why, ...(['bezahlt', 'erledigt', 'auszahlen'].includes(p.status) ? {status: 'problem'} : {})}});
+    const c: Row = await stripe.charges.retrieve(type === 'charge.refunded' ? it : String((await stripe.disputes.retrieve(it)).charge));
+    let p = c.payment_intent && await of(c.payment_intent);
+    // Stripe sends the payment and the dispute at the same moment, in any order: note the payment first, and look again when someone else was faster
+    for (let i = 0; p && i < 4; i++, p = await db('pay_ref', {p_ref: p.ref})) {
+      if (p.status === 'offen' || p.status === 'stornieren') { await look(p); continue; }
+      const why = c.disputed ? 'disputed' : ['bezahlt', 'erledigt', 'ausgezahlt'].includes(p.status) && !p.refund && c.amount_refunded ? 'refunded in Stripe' : null;
+      // money that is still here stops; after the payout only the note remains
+      if (!why || await db('pay_set', {p_ref: p.ref, p_from: p.status, p: {error: why, ...(['bezahlt', 'erledigt', 'auszahlen'].includes(p.status) ? {status: 'problem'} : {})}})) break;
+    }
   }
   return 200;
 }
