@@ -237,3 +237,17 @@
  .shootnote .link{margin-inline-start:0;display:block;width:fit-content}
  .faq{gap:16px}.faq summary{font-size:1.0625rem;padding:15px 36px 14px 0}.faq details p{padding:0 20px 18px 0}
 }
+
+/* Projekte: der Film läuft einmal, wenn er ins Bild kommt */
+.shot{display:block;aspect-ratio:8/5;overflow:hidden;background:var(--sand)}
+.shot video{width:100%;height:100%;object-fit:cover;transition:transform 1.1s var(--out)}
+.work:hover .shot video{transform:scale(1.02)}
+.works{display:grid;gap:clamp(64px,8vw,136px)}
+.works .work{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:24px clamp(28px,4vw,72px);align-items:end}
+.works .work:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,2fr)}.works .work:nth-child(even) .shot{order:2}
+.works .cap{display:grid;gap:12px;justify-items:start}.works .cap .btn{margin-top:10px}
+.kind{font-weight:600;color:var(--bronze)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
+.pair .work{text-decoration:none}.pair .cap{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;padding-top:14px}.pair b{font-size:1.2rem}
+.more{margin-top:28px}
+@media(max-width:819px){.works .work.work{grid-template-columns:minmax(0,1fr);gap:16px}.works .work.work .shot{order:0}.pair{grid-template-columns:minmax(0,1fr)}}

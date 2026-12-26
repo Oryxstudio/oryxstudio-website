@@ -22,6 +22,7 @@ ORYX.add({
 "navWa": "WhatsApp agent",
 "navWeb": "Website prices",
 "navLogo": "Logo and identity",
-"navGap": "Website study 2026"
+"navGap": "Website study 2026",
+"navWork": "Projects"
 }
 });
