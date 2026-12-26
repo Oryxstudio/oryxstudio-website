@@ -11,6 +11,8 @@ const line=s=>String(s||'').replace(/\s*\n\s*/g,' / ').trim();
 let trail=null;
 async function deliver(tag,mark,who,rows){
  trail=null;if(!LIVE){await new Promise(r=>setTimeout(r,500));return}
+ /* the ORYX database keeps every detail. Mail and HubSpot go out beside it, because they tell ORYX that a request is there */
+ const toBase=async()=>{const r=await fetch(DB+'/functions/v1/request',{method:'POST',keepalive:true,signal:AbortSignal.timeout(20000),headers:{apikey:KEY,'Content-Type':'application/json'},body:JSON.stringify({tag,mark,ref:rows.Ref,who:{name:who.name,email:who.email,phone:who.phone||'',company:who.company||''},rows,page:location.pathname,lang:ORYX.lang})});if(!r.ok||(await r.json()).ok!==true)throw 0};
  const toMail=async()=>{const r=await fetch('https://formsubmit.co/ajax/'+INBOX,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({Aktion:tag,...rows,Name:who.name,Mail:who.email,_subject:`${tag}: ${rows.Titel||rows.Auftragstitel||rows.Leistungen||who.name} (${rows.Ref})`,_template:'table',_replyto:who.email})});const j=await r.json().catch(()=>({}));if(!r.ok||String(j.success)==='false')throw 0};
  const toHub=async()=>{const p=who.name.trim().split(/\s+/),last=p.slice(1).join(' ');
   const post=f=>fetch(`https://api-eu1.hsforms.com/submissions/v3/integration/submit/${PORTAL}/${FORM}`,{method:'POST',keepalive:true,headers:{'Content-Type':'application/json'},body:JSON.stringify({fields:Object.entries(f).map(([name,value])=>({name,value})),context:{pageUri:location.href,pageName:document.title}})});
@@ -20,9 +22,9 @@ async function deliver(tag,mark,who,rows){
   if(!r.ok)throw 0};
  /* the mail service often needs almost a minute: one confirmed way is enough, keepalive lets the other finish.
     HubSpot drops fields its form does not have without an error, so the kind of request is always on the last name too */
- const m=toMail(),h=toHub();await Promise.any([m,h]);
- trail={mail:m,href:`mailto:${INBOX}?subject=${encodeURIComponent(tag+' '+(rows.Ref||''))}&body=${encodeURIComponent([...Object.entries(rows).map(([k,v])=>`${k}: ${v||'-'}`),`Name: ${who.name}`,`Mail: ${who.email}`].join('\n'))}`}}
-/* HubSpot alone confirms only name and email, the details travel by mail. This line says how far they are */
+ const d=toBase(),m=toMail(),h=toHub(),all=Promise.any([d,m]);all.catch(()=>{});await Promise.any([d,m,h]);
+ trail={mail:all,href:`mailto:${INBOX}?subject=${encodeURIComponent(tag+' '+(rows.Ref||''))}&body=${encodeURIComponent([...Object.entries(rows).map(([k,v])=>`${k}: ${v||'-'}`),`Name: ${who.name}`,`Mail: ${who.email}`].join('\n'))}`}}
+/* HubSpot alone confirms only name and email, the details travel by mail and to the database. This line says how far they are */
 const way=()=>{const p=document.querySelector('[data-way]');if(!p||!trail)return;const {mail,href}=trail;let end=0;p.hidden=false;
  mail.then(()=>{end=1;p.textContent=t('wayOk')},()=>{end=1;p.innerHTML=`${esc(t('wayFail'))} <a class="link" href="${esc(href)}">${esc(t('wayMail'))}</a>`});
  setTimeout(()=>{if(!end)p.textContent=t('wayWait')},60)};

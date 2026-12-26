@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "Tutti i prezzi in euro. I prezzi «da» valgono per quanto indicato; ricevi un prezzo fisso prima dell’inizio.",
 "px130": "Per foto e video da te, vedi prima il costo della trasferta nel preventivo.",
 "px131": "I servizi mensili si possono disdire ogni mese.",
-"px132": "Pubblicare uno shooting: gratis. Il 15% del compenso del fotografo va a ORYX."
+"px132": "I nostri servizi sono per aziende, lavoratori autonomi e organizzazioni. I privati possono pubblicare uno shooting gratis.",
+"px133": "Pubblicare uno shooting: gratis. Il 15% del compenso del fotografo va a ORYX."
 }
 });

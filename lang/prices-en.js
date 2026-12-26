@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "All prices in euros. \"From\" prices cover the scope shown; you get a fixed price before we start.",
 "px130": "For photo and video on site, you see the travel cost in the quote first.",
 "px131": "Monthly services can be cancelled monthly.",
-"px132": "Posting a shoot: free. 15% of the photographer’s fee goes to ORYX."
+"px132": "Our services are for businesses, the self-employed and organisations. Private people can post a shoot for free.",
+"px133": "Posting a shoot: free. 15% of the photographer’s fee goes to ORYX."
 }
 });

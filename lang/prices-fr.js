@@ -132,6 +132,7 @@ ORYX.add({
 "px129": "Tous les prix sont en euros. Les prix « dès » valent pour l’étendue indiquée ; vous recevez un prix fixe avant le début.",
 "px130": "Pour la photo et la vidéo sur place, le coût du déplacement figure d’abord dans le devis.",
 "px131": "Les services mensuels sont résiliables chaque mois.",
-"px132": "Publier un shooting : gratuit. 15 % des honoraires du photographe reviennent à ORYX."
+"px132": "Nos services s’adressent aux entreprises, aux indépendants et aux organisations. Les particuliers peuvent publier un shooting gratuitement.",
+"px133": "Publier un shooting : gratuit. 15 % des honoraires du photographe reviennent à ORYX."
 }
 });
