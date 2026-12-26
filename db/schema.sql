@@ -25,6 +25,8 @@ create table if not exists public.applications(
   status text not null default 'neu' check(status in('neu','gewaehlt','abgelehnt')), created_at timestamptz not null default now(),
   unique(job,photographer));
 
+alter table public.photographers add column if not exists block_reason text;
+alter table public.applications add column if not exists reason text;
 -- signatures of contracts that ended with a block; no web role can reach this table
 create table if not exists oryx.old_signatures(ref text not null,contract_version text,signed_at timestamptz not null,signed_name text,signed_address text,ended_at timestamptz not null default now());
 alter table oryx.old_signatures enable row level security;
@@ -33,8 +35,11 @@ revoke all on oryx.old_signatures from public,anon,authenticated;
 -- who is asking? an accepted photographer, and one with a signed current contract
 create or replace function oryx.me() returns text language sql stable security definer set search_path='' as
 $$select ref from public.photographers where user_id=auth.uid() and status='angenommen'$$;
+-- samples (contract TEST-…, job S-TEST…) are only for sample photographers (P-TEST…), everything else only for real ones
+create or replace function oryx.fits(x text) returns boolean language sql stable security definer set search_path='' as
+$$select x ~ '^(S-)?TEST'=coalesce(oryx.me() like 'P-TEST%',false)$$;
 create or replace function oryx.signed() returns boolean language sql stable security definer set search_path='' as
-$$select exists(select 1 from public.photographers p join public.contracts c on c.version=p.contract_version and c.ready where p.user_id=auth.uid() and p.status='angenommen' and p.signed_at is not null)$$;
+$$select exists(select 1 from public.photographers p join public.contracts c on c.version=p.contract_version and c.ready where p.user_id=auth.uid() and p.status='angenommen' and p.signed_at is not null and oryx.fits(c.version))$$;
 
 alter table public.contracts enable row level security;
 alter table public.photographers enable row level security;
@@ -43,15 +48,15 @@ alter table public.applications enable row level security;
 revoke all on public.contracts,public.photographers,public.jobs,public.applications from anon,authenticated;
 grant usage on schema oryx to anon,authenticated;
 revoke all on all functions in schema oryx from public;
-grant execute on function oryx.me(),oryx.signed() to anon,authenticated;
+grant execute on function oryx.me(),oryx.signed(),oryx.fits(text) to anon,authenticated;
 grant select on public.jobs to anon,authenticated;
 grant select on public.contracts,public.applications to authenticated;
 grant select(ref,name,email,level,city,country,contract_version,signed_at,signed_name) on public.photographers to authenticated;
 
 drop policy if exists p on public.jobs;
-create policy p on public.jobs for select to anon,authenticated using(status in('offen','vergeben') and (scope='public' or (select oryx.signed())));
+create policy p on public.jobs for select to anon,authenticated using(status in('offen','vergeben') and (scope='public' or (select oryx.signed())) and (id !~ '^S-TEST' or oryx.fits(id)));
 drop policy if exists p on public.contracts;
-create policy p on public.contracts for select to authenticated using(ready and (select oryx.me()) is not null);
+create policy p on public.contracts for select to authenticated using(ready and (select oryx.me()) is not null and oryx.fits(version));
 drop policy if exists p on public.photographers;
 create policy p on public.photographers for select to authenticated using(user_id=(select auth.uid()) and status='angenommen');
 drop policy if exists p on public.applications;
@@ -63,14 +68,14 @@ declare r text:=oryx.me();
 begin
   if r is null then raise exception 'no access' using errcode='42501'; end if;
   if length(trim(p_name))<3 or length(trim(p_address))<8 or length(p_name)>120 or length(p_address)>300 then raise exception 'name or address missing' using errcode='22023'; end if;
-  if not exists(select 1 from public.contracts where version=p_version and ready) then raise exception 'contract not open' using errcode='22023'; end if;
+  if not exists(select 1 from public.contracts where version=p_version and ready and oryx.fits(version)) then raise exception 'contract not open' using errcode='22023'; end if;
   update public.photographers set contract_version=p_version,signed_at=now(),signed_name=trim(p_name),signed_address=trim(p_address) where ref=r and (signed_at is null or contract_version is distinct from p_version);
 end$$;
 create or replace function public.apply_job(p_ref text,p_job text,p_price int,p_message text) returns void language plpgsql security definer set search_path='' as $$
 declare r text:=oryx.me();j public.jobs;l text;
 begin
   if r is null or not oryx.signed() then raise exception 'no access' using errcode='42501'; end if;
-  select * into j from public.jobs where id=p_job and status='offen';
+  select * into j from public.jobs where id=p_job and status='offen' and oryx.fits(id);
   if j.id is null then raise exception 'job closed' using errcode='22023'; end if;
   select level into l from public.photographers where ref=r;
   if j.level='profi' and l<>'profi' then raise exception 'professionals only' using errcode='42501'; end if;
@@ -88,6 +93,26 @@ $$with x as(update public.photographers p set user_id=p_user,code_hash=null,code
   and p.code_hash=encode(sha256(convert_to(p_code,'UTF8')),'hex') returning 1) select exists(select 1 from x)$$;
 revoke all on function public.check_code(text,text),public.link_user(text,text,uuid) from public,anon,authenticated;
 grant execute on function public.check_code(text,text),public.link_user(text,text,uuid) to service_role;
+
+-- requests from the forms of the website. The function "request" writes them, only ORYX reads them.
+create table if not exists oryx.requests(
+  ref text primary key, tag text not null, mark text not null, name text not null, email text not null, phone text not null default '', company text not null default '',
+  rows jsonb not null, page text not null default '', lang text not null default 'en', created_at timestamptz not null default now(), done_at timestamptz);
+create index if not exists requests_new on oryx.requests(created_at desc);
+alter table oryx.requests enable row level security;
+revoke all on oryx.requests from public,anon,authenticated;
+-- 'ok' also when the same request arrives twice. At most 6 an hour from one address and 60 in 10 minutes from all, against floods.
+create or replace function public.request_add(p jsonb) returns text language plpgsql security definer set search_path='' as $$
+begin
+  if exists(select 1 from oryx.requests where ref=p->>'ref') then return 'ok'; end if;
+  if (select count(*) from oryx.requests where created_at>now()-interval '1 hour' and lower(email)=lower(p->>'email'))>=6
+    or (select count(*) from oryx.requests where created_at>now()-interval '10 minutes')>=60 then return 'busy'; end if;
+  insert into oryx.requests(ref,tag,mark,name,email,phone,company,rows,page,lang)
+    values(p->>'ref',p->>'tag',p->>'mark',p->>'name',p->>'email',p->>'phone',p->>'company',p->'rows',p->>'page',p->>'lang') on conflict do nothing;
+  return 'ok';
+end$$;
+revoke all on function public.request_add(jsonb) from public,anon,authenticated;
+grant execute on function public.request_add(jsonb) to service_role;
 
 -- payments. Stripe holds the money, this table only says what was agreed and what has to happen next. The edge function "pay" does it and writes the result.
 -- P-TEST… photographers belong to Stripe's test mode, everyone else to live payments; the function never mixes them.
@@ -165,14 +190,14 @@ begin
     update public.photographers p set contract_version=null,signed_at=null,signed_name=null,signed_address=null from kept where p.ref=kept.ref;
     insert into public.photographers(ref,name,email,level,city,country,code_hash,code_until)
     values(a->>'ref',a->>'name',lower(a->>'email'),a->>'level',a->>'city',a->>'country',encode(sha256(convert_to(a->>'code','UTF8')),'hex'),now()+interval '30 days')
-    on conflict(ref) do update set name=excluded.name,email=excluded.email,level=excluded.level,city=excluded.city,country=excluded.country,status='angenommen',code_hash=excluded.code_hash,code_until=excluded.code_until;
-  elsif d='block' then update public.photographers set status='gesperrt',code_hash=null,code_until=null where ref=a->>'ref';
+    on conflict(ref) do update set name=excluded.name,email=excluded.email,level=excluded.level,city=excluded.city,country=excluded.country,status='angenommen',block_reason=null,code_hash=excluded.code_hash,code_until=excluded.code_until;
+  elsif d='block' then update public.photographers set status='gesperrt',block_reason=a->>'reason',code_hash=null,code_until=null where ref=a->>'ref';
   elsif d='job' then
     insert into public.jobs(id,title,kind,city,country,date,budget,text,level,status,scope)
     values(a->>'id',a->>'title',a->>'kind',a->>'city',a->>'country',coalesce(a->>'date','flexibel'),(a->>'budget')::int,coalesce(a->>'text',''),coalesce(a->>'level','alle'),coalesce(a->>'status','offen'),coalesce(a->>'scope','public'))
     on conflict(id) do update set title=excluded.title,kind=excluded.kind,city=excluded.city,country=excluded.country,date=excluded.date,budget=excluded.budget,text=excluded.text,level=excluded.level,status=excluded.status,scope=excluded.scope;
   elsif d='job_status' then update public.jobs set status=a->>'status' where id=a->>'id';
-  elsif d='application' then update public.applications set status=a->>'status' where ref=a->>'ref';
+  elsif d='application' then update public.applications set status=a->>'status',reason=a->>'reason' where ref=a->>'ref';
   elsif d='contract' then  -- text can change until it is released; after that a new version is needed
     insert into public.contracts(version,body,ready) values(a->>'version',a->'body',coalesce((a->>'ready')::boolean,false))
     on conflict(version) do update set body=excluded.body,ready=excluded.ready where not public.contracts.ready;
@@ -190,6 +215,16 @@ begin
     update oryx.payments set status='auszahlen',payout_amount=amount-fee where ref=a->>'application' and status='erledigt' and done_at<=now()-interval '3 days';
   elsif d='refund' then  -- 100: all back. 50: late cancellation, the other half goes to the photographer, nothing to ORYX. Not paid yet: the link closes.
     update oryx.payments set status=case when status='offen' then 'stornieren' else 'erstatten' end,refund=(a->>'percent')::int where ref=a->>'application' and status in('offen','bezahlt','erledigt','problem') and a->>'percent' in('50','100');
+  elsif d='requests' then return jsonb_build_object('ok',true,'requests',coalesce((select jsonb_agg(to_jsonb(x) order by x.created_at desc) from (select * from oryx.requests order by created_at desc limit 200) x),'[]'));
+  elsif d='request_done' then update oryx.requests set done_at=coalesce(done_at,now()) where ref=a->>'ref';
+  elsif d='requests_purge' then  -- days: how long requests are kept
+    if coalesce((a->>'days')::int,0)<30 then raise exception 'days must be 30 or more'; end if;
+    delete from oryx.requests where created_at<now()-make_interval(days=>(a->>'days')::int);
+    get diagnostics n=row_count; return jsonb_build_object('ok',true,'deleted',n);
+  elsif d='backup' then  -- everything but invitation codes and payment links; to be kept in a private place
+    return jsonb_build_object('at',now(),'contracts',(select jsonb_agg(to_jsonb(x)) from public.contracts x),'photographers',(select jsonb_agg(to_jsonb(x)-'code_hash'-'code_until') from public.photographers x),
+    'jobs',(select jsonb_agg(to_jsonb(x)) from public.jobs x),'applications',(select jsonb_agg(to_jsonb(x)) from public.applications x),'payments',(select jsonb_agg(to_jsonb(x)-'token') from oryx.payments x),
+    'old_signatures',(select jsonb_agg(to_jsonb(x)) from oryx.old_signatures x),'requests',(select jsonb_agg(to_jsonb(x)) from oryx.requests x));
   elsif d='overview' then return jsonb_build_object(
     'contracts',coalesce((select jsonb_agg(jsonb_build_object('version',version,'ready',ready)) from public.contracts),'[]'),
     'photographers',coalesce((select jsonb_agg(jsonb_build_object('ref',ref,'status',status,'joined',user_id is not null,'contract',case when signed_at is null then null else contract_version end,'signed_at',signed_at,'signed_name',signed_name,'signed_address',signed_address,'payouts',case when stripe_ready then 'bereit' when stripe_account is null then 'fehlt' else 'offen' end)) from public.photographers),'[]'),

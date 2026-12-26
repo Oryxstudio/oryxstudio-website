@@ -55,6 +55,44 @@ run '{"do":"accept","ref":"P-AAAAAA","name":"Anna","email":"a@x.de","level":"tal
 is "back after a block: must sign again" "$(as authenticated $U1 'select (select count(*) from jobs),signed_at is null from photographers')" "2|t"
 is "old signature is kept" "$($P -c 'select signed_name from oryx.old_signatures')" "Anna Test"
 is "old signatures stay hidden" "$(as authenticated $U1 'select * from oryx.old_signatures')" "permission denied*"
+# samples and real people stay apart
+$P -c "insert into auth.users values('33333333-3333-3333-3333-333333333333','t@x.de');insert into photographers(ref,user_id,name,email,level,city,country) values('P-TESTAA','33333333-3333-3333-3333-333333333333','Lena','t@x.de','talent','Wien','AT')"
+T3=33333333-3333-3333-3333-333333333333
+run '{"do":"contract","version":"TEST-1","body":[["a","b"]],"ready":true}' >/dev/null
+run '{"do":"job","id":"S-TEST1","title":"sample","kind":"auto","city":"Köln","country":"DE","budget":200,"scope":"members"}' >/dev/null
+run '{"do":"job","id":"S-TEST2","title":"sample","kind":"auto","city":"Köln","country":"DE","budget":200}' >/dev/null
+is "real photographer sees only the real contract" "$(as authenticated $U1 "select string_agg(version,',') from contracts")" v1
+is "real photographer cannot sign the sample" "$(as authenticated $U1 "select sign_contract('TEST-1','Anna Test','Weg 1, 18055 Rostock')")" "contract not open"
+as authenticated $U1 "select sign_contract('v1','Anna Test','Weg 1, 18055 Rostock')" >/dev/null
+is "real photographer sees no sample jobs" "$(as authenticated $U1 'select count(*) from jobs')" 3
+is "visitor sees no sample jobs" "$(as anon '' 'select count(*) from jobs')" 2
+is "real photographer cannot take a sample job" "$(as authenticated $U1 "select apply_job('F-AAAAAD','S-TEST1',150,'')")" "job closed"
+is "sample photographer sees only the sample contract" "$(as authenticated $T3 "select string_agg(version,',') from contracts")" TEST-1
+is "sample photographer cannot sign the real one" "$(as authenticated $T3 "select sign_contract('v1','Lena Test','Weg 1, 18055 Rostock')")" "contract not open"
+as authenticated $T3 "select sign_contract('TEST-1','Lena Test','Weg 1, 18055 Rostock')" >/dev/null
+is "sample photographer cannot take a real job" "$(as authenticated $T3 "select apply_job('F-AAAAAE','S-OPEN01',150,'')")" "job closed"
+as authenticated $T3 "select apply_job('F-AAAAAE','S-TEST1',150,'')" >/dev/null
+is "sample photographer takes a sample job" "$(as authenticated $T3 'select job from applications')" S-TEST1
+run '{"do":"application","ref":"F-AAAAAE","status":"abgelehnt","reason":"other style"}' >/dev/null
+is "reason of a rejection is kept" "$($P -c "select reason from applications where ref='F-AAAAAE'")" "other style"
+# requests
+add(){ as service_role '' "select request_add('{\"ref\":\"$1\",\"tag\":\"PROJEKT-ANFRAGE\",\"mark\":\"PROJEKT\",\"name\":\"Eva\",\"email\":\"$2\",\"phone\":\"\",\"company\":\"\",\"rows\":{\"Budget\":\"offen\"},\"page\":\"/\",\"lang\":\"de\"}')"; }
+is "request kept" "$(add A-AAAAAA e@x.de)" ok
+is "same request twice" "$(add A-AAAAAA e@x.de)" ok
+is "kept once" "$($P -c 'select count(*) from oryx.requests')" 1
+for i in 1 2 3 4 5;do add A-BBBBB$i E@x.de >/dev/null;done
+is "seventh in an hour waits" "$(add A-CCCCCC e@x.de)" busy
+is "someone else still gets through" "$(add A-DDDDDD f@x.de)" ok
+is "visitor cannot add around the function" "$(as anon '' "select request_add('{}')")" "permission denied*"
+is "photographer cannot read requests" "$(as authenticated $U1 'select * from oryx.requests')" "permission denied*"
+is "requests for the dashboard" "$(run '{"do":"requests"}')" '{"ok": true, "requests": [[]{*"rows": {"Budget": "offen"}*'
+run '{"do":"request_done","ref":"A-AAAAAA"}' >/dev/null
+is "done, also twice" "$(run '{"do":"request_done","ref":"A-AAAAAA"}')" '{"ok": true}'
+$P -c "update oryx.requests set created_at=now()-interval '200 days' where ref='A-AAAAAA'"
+is "old requests go" "$(run '{"do":"requests_purge","days":180}')" '*"deleted": 1*'
+is "purge needs a period" "$(run '{"do":"requests_purge"}' 2>&1|head -1)" "*30 or more*"
+is "backup without codes" "$(run '{"do":"backup"}' | grep -c code_hash)" 0
+is "backup holds requests" "$(run '{"do":"backup"}')" '*A-DDDDDD*'
 is "unknown photographer is an error" "$(run '{"do":"block","ref":"P-ZZZZZZ"}' 2>&1|head -1)" "*nothing found*"
 is "job without a country is an error" "$(run '{"do":"job","id":"S-NOLAND","title":"x","kind":"auto","city":"Köln"}' 2>&1|head -1)" "*country*"
 exit $fail

@@ -34,7 +34,7 @@ async function checkout(p: Row, lang: string): Promise<string | null> {
   if (old?.status === 'open') return old.url;
   if (old && paid(old, p)) return null;
   const n = p.attempt + 1, home = back(lang, 'zahlung.html');
-  const s: Row = await stripe.checkout.sessions.create({mode: 'payment', locale: lang as 'en', client_reference_id: p.ref, metadata: {ref: p.ref}, allowed_payment_method_types: ['card'],
+  const s: Row = await stripe.checkout.sessions.create({mode: 'payment', locale: lang as 'en', client_reference_id: p.ref, metadata: {ref: p.ref}, allowed_payment_method_types: ['card'], adaptive_pricing: {enabled: false},
     line_items: [{quantity: 1, price_data: {currency: 'eur', unit_amount: p.amount, product_data: {name: p.title, description: p.photographer}}}],
     payment_intent_data: {description: `${p.ref} ${p.title}`, metadata: {ref: p.ref}, application_fee_amount: p.fee, transfer_data: {destination: p.account}},
     success_url: `${home}?paid=1#${p.token}`, cancel_url: `${home}#${p.token}`}, {idempotencyKey: `${p.token}-pay-${n}`});
