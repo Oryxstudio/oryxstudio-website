@@ -21,6 +21,7 @@ ORYX.add({
 "navSite": "Ücretsiz teklifler",
 "navWa": "WhatsApp asistanı",
 "navWeb": "Web sitesi fiyatları",
-"navLogo": "Logo ve kimlik"
+"navLogo": "Logo ve kimlik",
+"navGap": "Web sitesi araştırması 2026"
 }
 });

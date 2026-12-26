@@ -21,6 +21,7 @@ ORYX.add({
 "navSite": "Ofertas gratis",
 "navWa": "Agente de WhatsApp",
 "navWeb": "Precios de webs",
-"navLogo": "Logo e identidad"
+"navLogo": "Logo e identidad",
+"navGap": "Estudio de webs 2026"
 }
 });

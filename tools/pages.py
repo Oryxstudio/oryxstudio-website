@@ -8,9 +8,10 @@ SITE = 'https://oryxstudio.de/'
 SEARCH = True
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
-PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten']
+PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten', 'website-gap']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
 CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
+OG = {'website-gap': 'website-gap.jpg'} # eigenes Vorschaubild, sonst og.jpg
 esc = lambda s: html.escape(s, False)
 attr = lambda s: html.escape(s, True)
 url = lambda p, l: SITE + ('' if l == 'en' else l + '/') + ('' if p == 'index' else p + '.html')
@@ -22,9 +23,28 @@ def shoot_words():
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
 LINKS = [('leistungen', 'navServices'), ('preise', 'navPrices'), ('shootings', 'navShoots'), ('free-website', 'navSite')]
 MORE = LINKS + [('werkzeuge', 'navTools')]
-FOOT = MORE + [('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo')]
+FOOT = MORE + [('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo'), ('website-gap', 'navGap')]
 # Seiten zu einer Leistung: welche Leistung und wie viele ihrer Preise dort stehen
 ONE = {'whatsapp-agent': ('KI-Agent', 2), 'website-kosten': ('Website', 5), 'logo-kosten': ('Marke', 2)}
+
+# ---------- Studie website-gap: Zahlen aus tools/gap.json, Kartenformen aus tools/gap-map.json (Natural Earth, gemeinfrei) ----------
+GAP, SHAPES = json.load(open('tools/gap.json')), json.load(open('tools/gap-map.json'))
+STEPS = [30, 40, 50, 60, 70]  # Grenzen der sechs Farbstufen g0 bis g5
+step = lambda v: sum(v >= x for x in STEPS)
+def pct(v, l): r = int(v + .5); return f'%{r}' if l == 'tr' else f'{r}' + {'en': '%', 'it': '%', 'fr': '\u202f%'}.get(l, '\u00a0%')
+def num(n, l): return f'{n:,}'.replace(',', {'en': ',', 'fr': '\u202f', 'es': '\u202f'}.get(l, '.'))
+def gap(l, t):
+    tip = lambda x: f'{esc(x["name"][l])}: {pct(x["share"], l)}, {num(x["n"], l)} {t("ggCn")}'
+    row = lambda x, c='': f'<li{c}><span>{esc(x["name"][l])}</span><i style="--v:{x["share"]}"></i><b>{pct(x["share"], l)}</b></li>'
+    C = {x['code']: x for x in GAP['countries']}
+    land = ''.join(f'<path class="g{step(C[c]["share"])}" data-c="{c}" d="{d}"><title>{tip(C[c])}</title></path>' for c, d in SHAPES['c'].items() if d)
+    land += f'<circle class="g{step(C["MT"]["share"])}" data-c="MT" cx="{SHAPES["mt"][0]}" cy="{SHAPES["mt"][1]}" r="4"><title>{tip(C["MT"])}</title></circle>'
+    key = ''.join(f'<li><i class="g{i}"></i>{a}</li>' for i, a in enumerate(['&lt;\u202f30', '30–39', '40–49', '50–59', '60–69', '70\u202f+']))
+    return {'GAPMAP': f'<svg viewBox="0 0 {SHAPES["w"]} {SHAPES["h"]}" role="img" aria-label="{attr(t("ggMap"))}"><path class="no" d="{SHAPES["o"]}"/>{land}</svg><ul class="key" aria-hidden="true">{key}<li>%</li></ul>',
+            'GAPLAND': ''.join(row(x, f' data-c="{x["code"]}" title="{num(x["n"], l)} {attr(t("ggCn"))}"') for x in GAP['countries']),
+            'GAPKIND': ''.join(row(x) for x in GAP['kinds']),
+            'GAPCITY': ''.join(row(x) for x in GAP['cities']),
+            'GAPFIGS': ''.join(f'<li><b>{pct(v, l)}</b><span>{t(k)}</span></li>' for v, k in [(GAP['share'], 'ggN1'), (GAP['countries'][0]['share'], 'ggN2'), (GAP['countries'][-1]['share'], 'ggN3'), (GAP['gmail'], 'ggN4')])}
 
 def frame(p, l, t):
     """Kopf und Fuß. Den Eingang für Fotografen setzt assets/site.js dazu, solange er dort eingeschaltet ist."""
@@ -57,6 +77,8 @@ def data(p, l, t, meta, prices):
                 {'@type': 'WebSite', '@id': url(p, l) + '#site', 'name': 'ORYX Studio', 'url': url(p, l), 'inLanguage': l, 'publisher': org}]
     elif p in PUBLIC:
         out.append({'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': 'ORYX Studio', 'item': url('index', l)}, {'@type': 'ListItem', 'position': 2, 'name': meta[p][l][0].split(' | ')[0], 'item': url(p, l)}]})
+    if p == 'website-gap':
+        out.append({'@type': 'Dataset', 'name': 'Europe’s website gap 2026', 'description': meta[p][l][1], 'url': url(p, l), 'datePublished': '2026-12-26', 'inLanguage': l, 'isAccessibleForFree': True, 'creator': {'@type': 'Organization', **org, 'name': 'ORYX Studio', 'url': SITE}, 'spatialCoverage': 'Europe', 'variableMeasured': 'Share of independent businesses that list no website of their own, in percent', 'isBasedOn': 'https://overturemaps.org/', 'license': url(p, l) + '#nutzen', 'distribution': {'@type': 'DataDownload', 'encodingFormat': 'text/csv', 'contentUrl': SITE + 'assets/data/oryx-website-gap-2026.csv'}})
     if p == 'preise' or p in ONE:
         def offer(o):
             s = {'@type': 'UnitPriceSpecification', 'priceCurrency': 'EUR', ('minPrice' if o['from'] else 'price'): o['price']}
@@ -76,7 +98,7 @@ def head(p, l, t, meta, prices):
     if p in CLOSED: return h
     h += f'<link rel="canonical" href="{url(p, "en" if dupe else l)}">\n'
     if not dupe: h += ''.join(f'<link rel="alternate" hreflang="{x}" href="{url(p, x)}">\n' for x in of) + f'<link rel="alternate" hreflang="x-default" href="{url(p, "en")}">\n'
-    if desc: h += f'<meta property="og:title" content="{attr(title)}">\n<meta property="og:description" content="{attr(desc)}">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="ORYX Studio">\n<meta property="og:url" content="{url(p, l)}">\n<meta property="og:image" content="{SITE}assets/img/og.jpg">\n<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">\n'
+    if desc: h += f'<meta property="og:title" content="{attr(title)}">\n<meta property="og:description" content="{attr(desc)}">\n<meta property="og:type" content="website">\n<meta property="og:site_name" content="ORYX Studio">\n<meta property="og:url" content="{url(p, l)}">\n<meta property="og:image" content="{SITE}assets/img/{OG.get(p, "og.jpg")}">\n<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">\n'
     return h + data(p, l, t, meta, prices)
 
 def between(h, name, new):
@@ -103,6 +125,8 @@ def write(texts, prices):
             S = shoot[l]
             if p == 'shootings': h = between(h, 'FAQ', ''.join(f'<details><summary>{esc(q)}</summary><p>{esc(x)}</p></details>' for q, x in S['faq']))
             if p == 'fotografen': h = between(h, 'CRIT', ''.join(f'<div><h3>{esc(n)}</h3><p>{esc(d)}</p><ul class="dots">{"".join(f"<li>{esc(x)}</li>" for x in li)}</ul><p><b>{esc(S["critG"])}:</b> {esc(g)}</p></div>' for n, d, li, g in S['crit']) + f'<p>{esc(S["critN"])}</p>')
+            if p == 'website-gap':
+                for k, v in gap(l, t).items(): h = between(h, k, v)
             if l != 'en':  # Dateien liegen eine Ebene höher, Seiten im selben Ordner
                 h = re.sub(r'(\s(?:src|href|poster)=")(?!https?:|mailto:|tel:|data:|[#./])((?![\w-]+\.html)[^"]+")', r'\1../\2', h)
                 h = re.sub(r'<!-- /?[A-Z]+ -->', '', h)
