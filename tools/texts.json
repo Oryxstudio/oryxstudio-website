@@ -3455,6 +3455,38 @@
    "es": "Ver proyectos",
    "it": "Vedi i progetti",
    "tr": "Projeleri görün"
+  },
+  "pj_voeg_k": {
+   "en": "Concept for a table maker",
+   "de": "Konzept für eine Tischwerkstatt",
+   "fr": "Concept pour un fabricant de tables",
+   "es": "Concepto para un taller de mesas",
+   "it": "Concept per un laboratorio di tavoli",
+   "tr": "Bir masa atölyesi için konsept"
+  },
+  "pj_voeg": {
+   "en": "Design your own table in 3D: wood, length, edge and legs. The price changes as you go, and a plan shows whether it fits your room. In English.",
+   "de": "Den eigenen Tisch in 3D entwerfen: Holz, Länge, Kante und Beine. Der Preis ändert sich mit, und ein Plan zeigt, ob der Tisch in den Raum passt. Auf Englisch.",
+   "fr": "Dessinez votre table en 3D : bois, longueur, bord et pieds. Le prix change en direct, et un plan montre si elle tient dans la pièce. En anglais.",
+   "es": "Diseña tu mesa en 3D: madera, largo, canto y patas. El precio cambia al momento y un plano muestra si cabe en tu sala. En inglés.",
+   "it": "Progetta il tuo tavolo in 3D: legno, lunghezza, bordo e gambe. Il prezzo cambia subito e una pianta mostra se ci sta nella stanza. In inglese.",
+   "tr": "Kendi masanızı 3D olarak tasarlayın: ahşap, uzunluk, kenar ve ayaklar. Fiyat anında değişir, bir plan da masanın odanıza sığıp sığmadığını gösterir. İngilizce."
+  },
+  "pj_lokke_k": {
+   "en": "Concept for a hair colour studio",
+   "de": "Konzept für ein Haarfarben-Studio",
+   "fr": "Concept pour un studio de coloration",
+   "es": "Concepto para un estudio de coloración",
+   "it": "Concept per uno studio di colore per capelli",
+   "tr": "Bir saç boyama stüdyosu için konsept"
+  },
+  "pj_lokke": {
+   "en": "Pick a shade and watch it run through the hair. Change length and finish, see the time and the price, then book a chair. In English.",
+   "de": "Einen Farbton wählen und zusehen, wie er durchs Haar läuft. Länge und Finish ändern, Dauer und Preis sehen und einen Platz buchen. Auf Englisch.",
+   "fr": "Choisissez une teinte et regardez-la parcourir les cheveux. Changez la longueur et le style, voyez la durée et le prix, puis réservez. En anglais.",
+   "es": "Elige un tono y mira cómo recorre el pelo. Cambia el largo y el acabado, ve el tiempo y el precio, y reserva tu cita. En inglés.",
+   "it": "Scegli una tonalità e guardala scorrere nei capelli. Cambia lunghezza e finitura, vedi durata e prezzo, poi prenota. In inglese.",
+   "tr": "Bir ton seçin ve saçta nasıl ilerlediğini izleyin. Uzunluğu ve bitişi değiştirin, süreyi ve fiyatı görün, sonra randevu alın. İngilizce."
   }
  },
  "tools": {
