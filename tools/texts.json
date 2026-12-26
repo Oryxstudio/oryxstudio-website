@@ -3136,6 +3136,230 @@
    "it": "{Marke:1}",
    "tr": "{Marke:1}"
   },
+  "ggH": {
+   "en": "Europe’s website gap",
+   "de": "Europas Website-Lücke",
+   "fr": "Le retard web de l’Europe",
+   "es": "La Europa sin web",
+   "it": "L’Europa senza sito",
+   "tr": "Avrupa’nın web sitesi açığı"
+  },
+  "ggP": {
+   "en": "More than half of 1.18 million independent cafés, restaurants, bars, bakeries and salons in 30 countries list no website of their own. A count by ORYX Studio, December 2026.",
+   "de": "Mehr als die Hälfte von 1,18 Millionen unabhängigen Cafés, Restaurants, Bars, Bäckereien und Salons in 30 Ländern gibt keine eigene Website an. Eine Auszählung von ORYX Studio, Dezember 2026.",
+   "fr": "Plus de la moitié de 1,18 million de cafés, restaurants, bars, boulangeries et salons indépendants dans 30 pays n’indiquent aucun site web à eux. Un relevé d’ORYX Studio, décembre 2026.",
+   "es": "Más de la mitad de 1,18 millones de cafeterías, restaurantes, bares, panaderías y salones independientes de 30 países no indica una web propia. Un recuento de ORYX Studio, diciembre de 2026.",
+   "it": "Più della metà di 1,18 milioni di caffetterie, ristoranti, bar, panifici e saloni indipendenti in 30 paesi non indica un sito proprio. Un conteggio di ORYX Studio, dicembre 2026.",
+   "tr": "30 ülkedeki 1,18 milyon bağımsız kafe, restoran, bar, fırın ve salonun yarısından fazlası kendine ait bir web sitesi belirtmiyor. ORYX Studio’nun sayımı, Aralık 2026."
+  },
+  "ggN1": {
+   "en": "list no website of their own",
+   "de": "geben keine eigene Website an",
+   "fr": "n’indiquent aucun site à eux",
+   "es": "no indica una web propia",
+   "it": "non indica un sito proprio",
+   "tr": "kendi web sitesini belirtmiyor"
+  },
+  "ggN2": {
+   "en": "in Portugal, the highest share",
+   "de": "in Portugal, der höchste Anteil",
+   "fr": "au Portugal, la part la plus élevée",
+   "es": "en Portugal, la proporción más alta",
+   "it": "in Portogallo, la quota più alta",
+   "tr": "Portekiz’de, en yüksek oran"
+  },
+  "ggN3": {
+   "en": "in the Netherlands, the lowest share",
+   "de": "in den Niederlanden, der niedrigste Anteil",
+   "fr": "aux Pays-Bas, la part la plus basse",
+   "es": "en los Países Bajos, la proporción más baja",
+   "it": "nei Paesi Bassi, la quota più bassa",
+   "tr": "Hollanda’da, en düşük oran"
+  },
+  "ggN4": {
+   "en": "of those that list an email use a Gmail address",
+   "de": "derer, die eine E-Mail angeben, nutzen eine Gmail-Adresse",
+   "fr": "de ceux qui indiquent un e-mail utilisent une adresse Gmail",
+   "es": "de los que indican un correo usan una dirección de Gmail",
+   "it": "di chi indica un’email usa un indirizzo Gmail",
+   "tr": "e-posta belirtenler arasında Gmail adresi kullananlar"
+  },
+  "ggC": {
+   "en": "The gap is widest in the south and east.",
+   "de": "Am größten ist die Lücke im Süden und Osten.",
+   "fr": "Le retard est le plus grand au sud et à l’est.",
+   "es": "Donde más falta la web es en el sur y el este.",
+   "it": "Il divario è più grande a sud e a est.",
+   "tr": "Açık en çok güneyde ve doğuda."
+  },
+  "ggCp": {
+   "en": "Share of independent businesses that list no website of their own, by country.",
+   "de": "Anteil unabhängiger Betriebe ohne Angabe einer eigenen Website, nach Land.",
+   "fr": "Part des commerces indépendants qui n’indiquent aucun site à eux, par pays.",
+   "es": "Proporción de negocios independientes que no indican una web propia, por país.",
+   "it": "Quota di attività indipendenti che non indicano un sito proprio, per paese.",
+   "tr": "Kendi web sitesini belirtmeyen bağımsız işletmelerin ülkelere göre oranı."
+  },
+  "ggCn": {
+   "en": "businesses counted",
+   "de": "Betriebe gezählt",
+   "fr": "commerces comptés",
+   "es": "negocios contados",
+   "it": "attività contate",
+   "tr": "işletme sayıldı"
+  },
+  "ggMap": {
+   "en": "Map of Europe: share of businesses that list no website, by country. The same numbers are in the list.",
+   "de": "Europakarte: Anteil der Betriebe ohne Website-Angabe nach Land. Dieselben Zahlen stehen in der Liste.",
+   "fr": "Carte d’Europe : part des commerces sans site indiqué, par pays. Les mêmes chiffres figurent dans la liste.",
+   "es": "Mapa de Europa: proporción de negocios sin web indicada, por país. Las mismas cifras están en la lista.",
+   "it": "Mappa d’Europa: quota di attività senza sito indicato, per paese. Gli stessi numeri sono nell’elenco.",
+   "tr": "Avrupa haritası: web sitesi belirtmeyen işletmelerin ülkelere göre oranı. Aynı sayılar listede de var."
+  },
+  "ggK": {
+   "en": "By type of business",
+   "de": "Nach Art des Betriebs",
+   "fr": "Par type de commerce",
+   "es": "Por tipo de negocio",
+   "it": "Per tipo di attività",
+   "tr": "İşletme türüne göre"
+  },
+  "ggT": {
+   "en": "In 30 cities",
+   "de": "In 30 Städten",
+   "fr": "Dans 30 villes",
+   "es": "En 30 ciudades",
+   "it": "In 30 città",
+   "tr": "30 şehirde"
+  },
+  "ggTp": {
+   "en": "Counted within 8 km of the centre.",
+   "de": "Gezählt im Umkreis von 8 km um das Zentrum.",
+   "fr": "Compté dans un rayon de 8 km autour du centre.",
+   "es": "Contado en un radio de 8 km desde el centro.",
+   "it": "Contato entro 8 km dal centro.",
+   "tr": "Merkezden 8 km yarıçap içinde sayıldı."
+  },
+  "ggM": {
+   "en": "How we counted",
+   "de": "So haben wir gezählt",
+   "fr": "Comment nous avons compté",
+   "es": "Cómo contamos",
+   "it": "Come abbiamo contato",
+   "tr": "Nasıl saydık"
+  },
+  "ggM1": {
+   "en": "The source is the open place data of the Overture Maps Foundation, release of 16 December 2026.",
+   "de": "Quelle sind die offenen Ortsdaten der Overture Maps Foundation, Ausgabe vom 16. Dezember 2026.",
+   "fr": "La source : les données ouvertes de lieux de l’Overture Maps Foundation, version du 16 décembre 2026.",
+   "es": "La fuente son los datos abiertos de lugares de Overture Maps Foundation, versión del 16 de diciembre de 2026.",
+   "it": "La fonte sono i dati aperti sui luoghi della Overture Maps Foundation, versione del 16 dicembre 2026.",
+   "tr": "Kaynak, Overture Maps Foundation’ın açık yer verileri, 16 Aralık 2026 sürümü."
+  },
+  "ggM2": {
+   "en": "We counted independent businesses with a Facebook page that very likely exist. Chains were left out, and each business counts once.",
+   "de": "Gezählt sind unabhängige Betriebe mit Facebook-Seite, die sehr wahrscheinlich bestehen. Ketten sind nicht dabei, jeder Betrieb zählt einmal.",
+   "fr": "Nous avons compté les commerces indépendants qui ont une page Facebook et existent très probablement. Sans les chaînes, et chacun une seule fois.",
+   "es": "Contamos negocios independientes con página de Facebook que muy probablemente existen. Sin cadenas, y cada negocio una sola vez.",
+   "it": "Abbiamo contato attività indipendenti con una pagina Facebook che molto probabilmente esistono. Senza catene, e ognuna una sola volta.",
+   "tr": "Facebook sayfası olan ve büyük olasılıkla faaliyette olan bağımsız işletmeleri saydık. Zincirler dahil değil, her işletme bir kez sayıldı."
+  },
+  "ggM3": {
+   "en": "“No website of its own” means that the entry names no web address, or only a social media, booking, delivery or directory page.",
+   "de": "„Keine eigene Website“ heißt: Der Eintrag nennt keine Webadresse oder nur eine Seite bei Social Media, Buchungs-, Liefer- oder Verzeichnisdiensten.",
+   "fr": "« Aucun site à eux » signifie que la fiche n’indique aucune adresse web, ou seulement une page sur un réseau social, un service de réservation, de livraison ou un annuaire.",
+   "es": "«Sin web propia» significa que la ficha no indica ninguna dirección web, o solo una página en redes sociales, reservas, reparto o directorios.",
+   "it": "«Nessun sito proprio» significa che la scheda non indica un indirizzo web, o solo una pagina su social, prenotazioni, consegne o elenchi.",
+   "tr": "“Kendi web sitesi yok”, kayıtta web adresi bulunmaması ya da yalnızca sosyal medya, rezervasyon, teslimat veya rehber sayfası olması demektir."
+  },
+  "ggL": {
+   "en": "What the numbers cannot say",
+   "de": "Was die Zahlen nicht sagen können",
+   "fr": "Ce que les chiffres ne disent pas",
+   "es": "Lo que las cifras no dicen",
+   "it": "Che cosa i numeri non dicono",
+   "tr": "Sayıların söyleyemediği"
+  },
+  "ggL1": {
+   "en": "A business can have a website and not list it. 6% of those without one use an email address on a domain of their own. If all of them had a website, the share would still be 51%.",
+   "de": "Ein Betrieb kann eine Website haben und sie nicht angeben. 6 % derer ohne Angabe nutzen eine E-Mail-Adresse mit eigener Domain. Hätten sie alle eine Website, läge der Anteil immer noch bei 51 %.",
+   "fr": "Un commerce peut avoir un site sans l’indiquer. 6 % de ceux qui n’en indiquent pas utilisent un e-mail sur leur propre domaine. S’ils avaient tous un site, la part serait encore de 51 %.",
+   "es": "Un negocio puede tener web y no indicarla. El 6 % de los que no la indican usa un correo con dominio propio. Si todos ellos tuvieran web, la proporción seguiría siendo del 51 %.",
+   "it": "Un’attività può avere un sito e non indicarlo. Il 6% di chi non lo indica usa un’email con un dominio proprio. Se tutti questi avessero un sito, la quota sarebbe ancora del 51%.",
+   "tr": "Bir işletmenin sitesi olabilir ama bunu belirtmemiş olabilir. Belirtmeyenlerin %6’sı kendi alan adında bir e-posta kullanıyor. Hepsinin sitesi olsaydı oran yine %51 olurdu."
+  },
+  "ggL2": {
+   "en": "Businesses without a Facebook page are not counted.",
+   "de": "Betriebe ohne Facebook-Seite sind nicht gezählt.",
+   "fr": "Les commerces sans page Facebook ne sont pas comptés.",
+   "es": "Los negocios sin página de Facebook no se cuentan.",
+   "it": "Le attività senza pagina Facebook non sono contate.",
+   "tr": "Facebook sayfası olmayan işletmeler sayılmadı."
+  },
+  "ggL3": {
+   "en": "Countries use Facebook differently, so small differences between two countries mean little.",
+   "de": "Facebook wird je nach Land verschieden genutzt. Kleine Unterschiede zwischen zwei Ländern sagen deshalb wenig.",
+   "fr": "Facebook n’est pas utilisé partout de la même façon : un petit écart entre deux pays veut dire peu de chose.",
+   "es": "Facebook se usa de forma distinta en cada país, así que una diferencia pequeña entre dos países dice poco.",
+   "it": "Facebook si usa in modo diverso da paese a paese, quindi una piccola differenza tra due paesi dice poco.",
+   "tr": "Facebook her ülkede farklı kullanılıyor; bu yüzden iki ülke arasındaki küçük farklar pek bir şey ifade etmez."
+  },
+  "ggU": {
+   "en": "Use the numbers.",
+   "de": "Nutzen Sie die Zahlen.",
+   "fr": "Utilisez les chiffres.",
+   "es": "Usa las cifras.",
+   "it": "Usa i numeri.",
+   "tr": "Sayıları kullanın."
+  },
+  "ggUp": {
+   "en": "Newspapers, blogs and associations may use the numbers and the charts for free. Please name ORYX Studio and link to this page. The data by country and type is in the file.",
+   "de": "Zeitungen, Blogs und Verbände dürfen Zahlen und Grafiken kostenlos verwenden. Bitte nennen Sie ORYX Studio und verlinken Sie diese Seite. Die Daten nach Land und Art stehen in der Datei.",
+   "fr": "Journaux, blogs et associations peuvent utiliser les chiffres et les graphiques gratuitement. Merci de citer ORYX Studio avec un lien vers cette page. Les données par pays et par type sont dans le fichier.",
+   "es": "Periódicos, blogs y asociaciones pueden usar las cifras y los gráficos gratis. Cita a ORYX Studio y enlaza esta página. Los datos por país y tipo están en el archivo.",
+   "it": "Giornali, blog e associazioni possono usare numeri e grafici gratis. Cita ORYX Studio e metti un link a questa pagina. I dati per paese e tipo sono nel file.",
+   "tr": "Gazeteler, bloglar ve dernekler sayıları ve grafikleri ücretsiz kullanabilir. Lütfen ORYX Studio’yu belirtin ve bu sayfaya bağlantı verin. Ülke ve türe göre veriler dosyada."
+  },
+  "ggD": {
+   "en": "Download the data (CSV)",
+   "de": "Daten herunterladen (CSV)",
+   "fr": "Télécharger les données (CSV)",
+   "es": "Descargar los datos (CSV)",
+   "it": "Scarica i dati (CSV)",
+   "tr": "Verileri indir (CSV)"
+  },
+  "ggD2": {
+   "en": "Map as an image",
+   "de": "Karte als Bild",
+   "fr": "Carte en image",
+   "es": "Mapa como imagen",
+   "it": "Mappa come immagine",
+   "tr": "Harita görseli"
+  },
+  "ggQ": {
+   "en": "Questions from the press:",
+   "de": "Fragen der Presse:",
+   "fr": "Questions de la presse :",
+   "es": "Preguntas de prensa:",
+   "it": "Domande dalla stampa:",
+   "tr": "Basın soruları:"
+  },
+  "ggE": {
+   "en": "Is your shop one of them?",
+   "de": "Gehört Ihr Betrieb dazu?",
+   "fr": "Votre commerce en fait partie ?",
+   "es": "¿Tu negocio es uno de ellos?",
+   "it": "La tua attività è tra queste?",
+   "tr": "Sizin işletmeniz de bunlardan biri mi?"
+  },
+  "navGap": {
+   "en": "Website study 2026",
+   "de": "Website-Studie 2026",
+   "fr": "Étude sites web 2026",
+   "es": "Estudio de webs 2026",
+   "it": "Studio siti web 2026",
+   "tr": "Web sitesi araştırması 2026"
+  },
   "fwB5": {
    "en": "We agree the start date with each business.",
    "de": "Den Starttermin vereinbaren wir mit jedem Betrieb.",

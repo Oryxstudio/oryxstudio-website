@@ -1,0 +1,231 @@
+level,name,country_code,business_type,businesses_counted,share_without_own_website_percent
+total,Europe (30 countries),,all,1184382,54.2
+country,Portugal,PT,all,39634,79.1
+country,Greece,GR,all,40049,77.1
+country,Bulgaria,BG,all,9044,74.2
+country,Cyprus,CY,all,3542,70.5
+country,Croatia,HR,all,9561,69.0
+country,Spain,ES,all,136731,67.5
+country,Italy,IT,all,225847,67.3
+country,Romania,RO,all,13501,60.4
+country,Poland,PL,all,45844,58.9
+country,Lithuania,LT,all,2978,58.4
+country,Malta,MT,all,1595,58.4
+country,Hungary,HU,all,16053,57.0
+country,Ireland,IE,all,11965,56.4
+country,France,FR,all,143175,55.5
+country,Latvia,LV,all,2349,55.0
+country,Slovakia,SK,all,6093,49.0
+country,Slovenia,SI,all,3166,48.6
+country,Belgium,BE,all,33730,46.9
+country,United Kingdom,GB,all,156729,46.1
+country,Luxembourg,LU,all,1881,43.6
+country,Sweden,SE,all,22091,41.6
+country,Norway,NO,all,8717,41.4
+country,Finland,FI,all,12714,40.0
+country,Czechia,CZ,all,22425,39.6
+country,Estonia,EE,all,2433,38.8
+country,Germany,DE,all,126346,32.1
+country,Denmark,DK,all,12532,30.9
+country,Austria,AT,all,18850,30.1
+country,Switzerland,CH,all,21100,28.3
+country,Netherlands,NL,all,33707,23.1
+country and type,Austria,AT,Bakeries and ice cream,1162,31.4
+country and type,Austria,AT,Bars and pubs,2433,36.2
+country and type,Austria,AT,Beauty and nail salons,988,33.8
+country and type,Austria,AT,Cafés,2899,37.6
+country and type,Austria,AT,Hairdressers and barbers,1771,39.7
+country and type,Austria,AT,Restaurants,9597,23.9
+country and type,Belgium,BE,Bakeries and ice cream,2992,49.4
+country and type,Belgium,BE,Bars and pubs,4444,62.0
+country and type,Belgium,BE,Beauty and nail salons,3109,43.9
+country and type,Belgium,BE,Cafés,4660,60.3
+country and type,Belgium,BE,Hairdressers and barbers,3899,64.2
+country and type,Belgium,BE,Restaurants,14626,33.6
+country and type,Bulgaria,BG,Bakeries and ice cream,390,72.6
+country and type,Bulgaria,BG,Bars and pubs,1158,75.5
+country and type,Bulgaria,BG,Beauty and nail salons,1582,79.1
+country and type,Bulgaria,BG,Cafés,1184,83.1
+country and type,Bulgaria,BG,Hairdressers and barbers,404,77.2
+country and type,Bulgaria,BG,Restaurants,4326,69.5
+country and type,Switzerland,CH,Bakeries and ice cream,903,25.2
+country and type,Switzerland,CH,Bars and pubs,2500,35.5
+country and type,Switzerland,CH,Beauty and nail salons,1914,33.0
+country and type,Switzerland,CH,Cafés,1434,32.0
+country and type,Switzerland,CH,Hairdressers and barbers,2765,37.0
+country and type,Switzerland,CH,Restaurants,11584,23.7
+country and type,Cyprus,CY,Bars and pubs,475,71.4
+country and type,Cyprus,CY,Beauty and nail salons,264,71.2
+country and type,Cyprus,CY,Cafés,536,80.0
+country and type,Cyprus,CY,Hairdressers and barbers,343,78.7
+country and type,Cyprus,CY,Restaurants,1779,66.0
+country and type,Czechia,CZ,Bakeries and ice cream,1051,45.6
+country and type,Czechia,CZ,Bars and pubs,4377,55.4
+country and type,Czechia,CZ,Beauty and nail salons,1191,39.8
+country and type,Czechia,CZ,Cafés,3584,41.8
+country and type,Czechia,CZ,Hairdressers and barbers,1337,37.2
+country and type,Czechia,CZ,Restaurants,10885,32.2
+country and type,Germany,DE,Bakeries and ice cream,11837,35.8
+country and type,Germany,DE,Bars and pubs,11078,44.9
+country and type,Germany,DE,Beauty and nail salons,9250,40.4
+country and type,Germany,DE,Cafés,15027,32.0
+country and type,Germany,DE,Hairdressers and barbers,14968,39.8
+country and type,Germany,DE,Restaurants,64186,26.2
+country and type,Denmark,DK,Bakeries and ice cream,678,37.6
+country and type,Denmark,DK,Bars and pubs,1603,50.7
+country and type,Denmark,DK,Beauty and nail salons,1248,23.6
+country and type,Denmark,DK,Cafés,1743,33.1
+country and type,Denmark,DK,Hairdressers and barbers,2553,30.0
+country and type,Denmark,DK,Restaurants,4707,24.8
+country and type,Estonia,EE,Bars and pubs,320,47.2
+country and type,Estonia,EE,Beauty and nail salons,619,39.9
+country and type,Estonia,EE,Cafés,343,43.4
+country and type,Estonia,EE,Restaurants,990,33.8
+country and type,Spain,ES,Bakeries and ice cream,9439,67.8
+country and type,Spain,ES,Bars and pubs,35200,82.2
+country and type,Spain,ES,Beauty and nail salons,7043,68.2
+country and type,Spain,ES,Cafés,12749,78.3
+country and type,Spain,ES,Hairdressers and barbers,12187,77.0
+country and type,Spain,ES,Restaurants,60113,54.5
+country and type,Finland,FI,Bakeries and ice cream,561,33.5
+country and type,Finland,FI,Bars and pubs,1410,44.1
+country and type,Finland,FI,Beauty and nail salons,1676,42.4
+country and type,Finland,FI,Cafés,2067,43.0
+country and type,Finland,FI,Hairdressers and barbers,2257,47.1
+country and type,Finland,FI,Restaurants,4743,33.9
+country and type,France,FR,Bakeries and ice cream,14568,65.9
+country and type,France,FR,Bars and pubs,17262,68.6
+country and type,France,FR,Beauty and nail salons,10231,63.0
+country and type,France,FR,Cafés,7290,57.8
+country and type,France,FR,Hairdressers and barbers,16589,73.4
+country and type,France,FR,Restaurants,77235,45.5
+country and type,United Kingdom,GB,Bakeries and ice cream,4909,40.3
+country and type,United Kingdom,GB,Bars and pubs,31195,39.3
+country and type,United Kingdom,GB,Beauty and nail salons,20854,53.8
+country and type,United Kingdom,GB,Cafés,24512,50.7
+country and type,United Kingdom,GB,Hairdressers and barbers,28043,63.6
+country and type,United Kingdom,GB,Restaurants,47216,35.0
+country and type,Greece,GR,Bakeries and ice cream,2553,74.9
+country and type,Greece,GR,Bars and pubs,4585,78.3
+country and type,Greece,GR,Beauty and nail salons,2052,69.4
+country and type,Greece,GR,Cafés,10324,85.3
+country and type,Greece,GR,Hairdressers and barbers,2806,77.4
+country and type,Greece,GR,Restaurants,17729,73.2
+country and type,Croatia,HR,Bakeries and ice cream,299,72.2
+country and type,Croatia,HR,Bars and pubs,1782,80.0
+country and type,Croatia,HR,Beauty and nail salons,572,66.1
+country and type,Croatia,HR,Cafés,2035,87.2
+country and type,Croatia,HR,Hairdressers and barbers,642,80.4
+country and type,Croatia,HR,Restaurants,4231,54.1
+country and type,Hungary,HU,Bakeries and ice cream,1722,63.1
+country and type,Hungary,HU,Bars and pubs,1886,67.1
+country and type,Hungary,HU,Beauty and nail salons,3085,62.8
+country and type,Hungary,HU,Cafés,1355,59.2
+country and type,Hungary,HU,Hairdressers and barbers,1112,58.5
+country and type,Hungary,HU,Restaurants,6893,49.6
+country and type,Ireland,IE,Bakeries and ice cream,315,48.9
+country and type,Ireland,IE,Bars and pubs,2246,68.9
+country and type,Ireland,IE,Beauty and nail salons,1716,58.9
+country and type,Ireland,IE,Cafés,1766,59.3
+country and type,Ireland,IE,Hairdressers and barbers,2278,71.0
+country and type,Ireland,IE,Restaurants,3644,37.6
+country and type,Italy,IT,Bakeries and ice cream,19849,69.6
+country and type,Italy,IT,Bars and pubs,44675,80.6
+country and type,Italy,IT,Beauty and nail salons,16712,75.2
+country and type,Italy,IT,Cafés,20286,79.0
+country and type,Italy,IT,Hairdressers and barbers,23511,80.8
+country and type,Italy,IT,Restaurants,100814,54.3
+country and type,Lithuania,LT,Bars and pubs,329,66.6
+country and type,Lithuania,LT,Beauty and nail salons,782,66.9
+country and type,Lithuania,LT,Cafés,302,62.6
+country and type,Lithuania,LT,Restaurants,1362,50.9
+country and type,Luxembourg,LU,Cafés,237,72.2
+country and type,Luxembourg,LU,Restaurants,1152,33.0
+country and type,Latvia,LV,Bars and pubs,256,58.6
+country and type,Latvia,LV,Beauty and nail salons,507,57.0
+country and type,Latvia,LV,Cafés,561,63.1
+country and type,Latvia,LV,Restaurants,826,47.5
+country and type,Malta,MT,Bars and pubs,305,70.2
+country and type,Malta,MT,Restaurants,808,47.4
+country and type,Netherlands,NL,Bakeries and ice cream,2395,24.7
+country and type,Netherlands,NL,Bars and pubs,2722,27.4
+country and type,Netherlands,NL,Beauty and nail salons,4746,28.6
+country and type,Netherlands,NL,Cafés,4496,26.7
+country and type,Netherlands,NL,Hairdressers and barbers,3538,27.4
+country and type,Netherlands,NL,Restaurants,15810,18.5
+country and type,Norway,NO,Bakeries and ice cream,503,32.6
+country and type,Norway,NO,Bars and pubs,1154,49.2
+country and type,Norway,NO,Beauty and nail salons,946,45.7
+country and type,Norway,NO,Cafés,1297,44.9
+country and type,Norway,NO,Hairdressers and barbers,1677,52.7
+country and type,Norway,NO,Restaurants,3140,31.3
+country and type,Poland,PL,Bakeries and ice cream,3339,66.2
+country and type,Poland,PL,Bars and pubs,4241,66.3
+country and type,Poland,PL,Beauty and nail salons,7478,69.1
+country and type,Poland,PL,Cafés,3404,63.1
+country and type,Poland,PL,Hairdressers and barbers,6756,82.1
+country and type,Poland,PL,Restaurants,20626,44.2
+country and type,Portugal,PT,Bakeries and ice cream,3038,81.7
+country and type,Portugal,PT,Bars and pubs,4196,81.2
+country and type,Portugal,PT,Beauty and nail salons,3004,87.3
+country and type,Portugal,PT,Cafés,5608,89.2
+country and type,Portugal,PT,Hairdressers and barbers,3514,88.0
+country and type,Portugal,PT,Restaurants,20274,72.8
+country and type,Romania,RO,Bakeries and ice cream,670,54.9
+country and type,Romania,RO,Bars and pubs,1024,66.5
+country and type,Romania,RO,Beauty and nail salons,3065,72.3
+country and type,Romania,RO,Cafés,1462,70.5
+country and type,Romania,RO,Hairdressers and barbers,1038,80.6
+country and type,Romania,RO,Restaurants,6242,48.3
+country and type,Sweden,SE,Bakeries and ice cream,1177,35.9
+country and type,Sweden,SE,Bars and pubs,1732,52.2
+country and type,Sweden,SE,Beauty and nail salons,2579,54.9
+country and type,Sweden,SE,Cafés,2959,43.8
+country and type,Sweden,SE,Hairdressers and barbers,3036,50.2
+country and type,Sweden,SE,Restaurants,10608,34.2
+country and type,Slovenia,SI,Bars and pubs,802,71.7
+country and type,Slovenia,SI,Beauty and nail salons,235,39.1
+country and type,Slovenia,SI,Cafés,484,60.3
+country and type,Slovenia,SI,Restaurants,1397,30.5
+country and type,Slovakia,SK,Bakeries and ice cream,326,59.8
+country and type,Slovakia,SK,Bars and pubs,1204,67.2
+country and type,Slovakia,SK,Beauty and nail salons,329,52.6
+country and type,Slovakia,SK,Cafés,1139,61.8
+country and type,Slovakia,SK,Hairdressers and barbers,354,57.3
+country and type,Slovakia,SK,Restaurants,2741,33.0
+type,Europe (30 countries),,Bars and pubs,186746,65.7
+type,Europe (30 countries),,Hairdressers and barbers,138063,65.1
+type,Europe (30 countries),,Cafés,135908,60.2
+type,Europe (30 countries),,Beauty and nail salons,108012,58.7
+type,Europe (30 countries),,Bakeries and ice cream,85369,58.0
+type,Europe (30 countries),,Restaurants,530284,44.2
+city (8 km around the centre),Naples,IT,all,4120,74.3
+city (8 km around the centre),Porto,PT,all,3202,72.5
+city (8 km around the centre),Athens,GR,all,7046,72.2
+city (8 km around the centre),Lisbon,PT,all,4652,68.8
+city (8 km around the centre),Sofia,BG,all,2266,61.6
+city (8 km around the centre),Zagreb,HR,all,1649,61.6
+city (8 km around the centre),Rome,IT,all,7942,59.2
+city (8 km around the centre),Barcelona,ES,all,6491,55.8
+city (8 km around the centre),Milan,IT,all,5743,51.6
+city (8 km around the centre),Brussels,BE,all,3294,50.5
+city (8 km around the centre),Warsaw,PL,all,3439,50.4
+city (8 km around the centre),Madrid,ES,all,5946,49.8
+city (8 km around the centre),Manchester,GB,all,2148,47.1
+city (8 km around the centre),Bucharest,RO,all,2356,46.1
+city (8 km around the centre),Budapest,HU,all,3997,45.9
+city (8 km around the centre),Paris,FR,all,13591,42.7
+city (8 km around the centre),Dublin,IE,all,2140,42.5
+city (8 km around the centre),Lyon,FR,all,2649,41.4
+city (8 km around the centre),Berlin,DE,all,6300,33.6
+city (8 km around the centre),Helsinki,FI,all,1947,31.7
+city (8 km around the centre),London,GB,all,8920,30.4
+city (8 km around the centre),Stockholm,SE,all,2989,29.0
+city (8 km around the centre),Vienna,AT,all,3774,28.2
+city (8 km around the centre),Prague,CZ,all,4292,27.8
+city (8 km around the centre),Oslo,NO,all,1323,26.2
+city (8 km around the centre),Copenhagen,DK,all,2866,25.4
+city (8 km around the centre),Hamburg,DE,all,2521,25.4
+city (8 km around the centre),Munich,DE,all,2914,24.3
+city (8 km around the centre),Amsterdam,NL,all,3004,24.1
+city (8 km around the centre),Zurich,CH,all,1824,17.1

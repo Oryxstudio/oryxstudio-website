@@ -1,0 +1,872 @@
+{
+ "source": "Overture Maps Foundation, places, release 2026-12-16.0",
+ "n": 1184382,
+ "none": 641896,
+ "share": 54.2,
+ "share_strict": 50.9,
+ "countries": [
+  {
+   "code": "PT",
+   "name": {
+    "en": "Portugal",
+    "de": "Portugal",
+    "fr": "Portugal",
+    "es": "Portugal",
+    "it": "Portogallo",
+    "tr": "Portekiz"
+   },
+   "n": 39634,
+   "share": 79.1
+  },
+  {
+   "code": "GR",
+   "name": {
+    "en": "Greece",
+    "de": "Griechenland",
+    "fr": "Grèce",
+    "es": "Grecia",
+    "it": "Grecia",
+    "tr": "Yunanistan"
+   },
+   "n": 40049,
+   "share": 77.1
+  },
+  {
+   "code": "BG",
+   "name": {
+    "en": "Bulgaria",
+    "de": "Bulgarien",
+    "fr": "Bulgarie",
+    "es": "Bulgaria",
+    "it": "Bulgaria",
+    "tr": "Bulgaristan"
+   },
+   "n": 9044,
+   "share": 74.2
+  },
+  {
+   "code": "CY",
+   "name": {
+    "en": "Cyprus",
+    "de": "Zypern",
+    "fr": "Chypre",
+    "es": "Chipre",
+    "it": "Cipro",
+    "tr": "Kıbrıs"
+   },
+   "n": 3542,
+   "share": 70.5
+  },
+  {
+   "code": "HR",
+   "name": {
+    "en": "Croatia",
+    "de": "Kroatien",
+    "fr": "Croatie",
+    "es": "Croacia",
+    "it": "Croazia",
+    "tr": "Hırvatistan"
+   },
+   "n": 9561,
+   "share": 69.0
+  },
+  {
+   "code": "ES",
+   "name": {
+    "en": "Spain",
+    "de": "Spanien",
+    "fr": "Espagne",
+    "es": "España",
+    "it": "Spagna",
+    "tr": "İspanya"
+   },
+   "n": 136731,
+   "share": 67.5
+  },
+  {
+   "code": "IT",
+   "name": {
+    "en": "Italy",
+    "de": "Italien",
+    "fr": "Italie",
+    "es": "Italia",
+    "it": "Italia",
+    "tr": "İtalya"
+   },
+   "n": 225847,
+   "share": 67.3
+  },
+  {
+   "code": "RO",
+   "name": {
+    "en": "Romania",
+    "de": "Rumänien",
+    "fr": "Roumanie",
+    "es": "Rumanía",
+    "it": "Romania",
+    "tr": "Romanya"
+   },
+   "n": 13501,
+   "share": 60.4
+  },
+  {
+   "code": "PL",
+   "name": {
+    "en": "Poland",
+    "de": "Polen",
+    "fr": "Pologne",
+    "es": "Polonia",
+    "it": "Polonia",
+    "tr": "Polonya"
+   },
+   "n": 45844,
+   "share": 58.9
+  },
+  {
+   "code": "LT",
+   "name": {
+    "en": "Lithuania",
+    "de": "Litauen",
+    "fr": "Lituanie",
+    "es": "Lituania",
+    "it": "Lituania",
+    "tr": "Litvanya"
+   },
+   "n": 2978,
+   "share": 58.4
+  },
+  {
+   "code": "MT",
+   "name": {
+    "en": "Malta",
+    "de": "Malta",
+    "fr": "Malte",
+    "es": "Malta",
+    "it": "Malta",
+    "tr": "Malta"
+   },
+   "n": 1595,
+   "share": 58.4
+  },
+  {
+   "code": "HU",
+   "name": {
+    "en": "Hungary",
+    "de": "Ungarn",
+    "fr": "Hongrie",
+    "es": "Hungría",
+    "it": "Ungheria",
+    "tr": "Macaristan"
+   },
+   "n": 16053,
+   "share": 57.0
+  },
+  {
+   "code": "IE",
+   "name": {
+    "en": "Ireland",
+    "de": "Irland",
+    "fr": "Irlande",
+    "es": "Irlanda",
+    "it": "Irlanda",
+    "tr": "İrlanda"
+   },
+   "n": 11965,
+   "share": 56.4
+  },
+  {
+   "code": "FR",
+   "name": {
+    "en": "France",
+    "de": "Frankreich",
+    "fr": "France",
+    "es": "Francia",
+    "it": "Francia",
+    "tr": "Fransa"
+   },
+   "n": 143175,
+   "share": 55.5
+  },
+  {
+   "code": "LV",
+   "name": {
+    "en": "Latvia",
+    "de": "Lettland",
+    "fr": "Lettonie",
+    "es": "Letonia",
+    "it": "Lettonia",
+    "tr": "Letonya"
+   },
+   "n": 2349,
+   "share": 55.0
+  },
+  {
+   "code": "SK",
+   "name": {
+    "en": "Slovakia",
+    "de": "Slowakei",
+    "fr": "Slovaquie",
+    "es": "Eslovaquia",
+    "it": "Slovacchia",
+    "tr": "Slovakya"
+   },
+   "n": 6093,
+   "share": 49.0
+  },
+  {
+   "code": "SI",
+   "name": {
+    "en": "Slovenia",
+    "de": "Slowenien",
+    "fr": "Slovénie",
+    "es": "Eslovenia",
+    "it": "Slovenia",
+    "tr": "Slovenya"
+   },
+   "n": 3166,
+   "share": 48.6
+  },
+  {
+   "code": "BE",
+   "name": {
+    "en": "Belgium",
+    "de": "Belgien",
+    "fr": "Belgique",
+    "es": "Bélgica",
+    "it": "Belgio",
+    "tr": "Belçika"
+   },
+   "n": 33730,
+   "share": 46.9
+  },
+  {
+   "code": "GB",
+   "name": {
+    "en": "United Kingdom",
+    "de": "Vereinigtes Königreich",
+    "fr": "Royaume-Uni",
+    "es": "Reino Unido",
+    "it": "Regno Unito",
+    "tr": "Birleşik Krallık"
+   },
+   "n": 156729,
+   "share": 46.1
+  },
+  {
+   "code": "LU",
+   "name": {
+    "en": "Luxembourg",
+    "de": "Luxemburg",
+    "fr": "Luxembourg",
+    "es": "Luxemburgo",
+    "it": "Lussemburgo",
+    "tr": "Lüksemburg"
+   },
+   "n": 1881,
+   "share": 43.6
+  },
+  {
+   "code": "SE",
+   "name": {
+    "en": "Sweden",
+    "de": "Schweden",
+    "fr": "Suède",
+    "es": "Suecia",
+    "it": "Svezia",
+    "tr": "İsveç"
+   },
+   "n": 22091,
+   "share": 41.6
+  },
+  {
+   "code": "NO",
+   "name": {
+    "en": "Norway",
+    "de": "Norwegen",
+    "fr": "Norvège",
+    "es": "Noruega",
+    "it": "Norvegia",
+    "tr": "Norveç"
+   },
+   "n": 8717,
+   "share": 41.4
+  },
+  {
+   "code": "FI",
+   "name": {
+    "en": "Finland",
+    "de": "Finnland",
+    "fr": "Finlande",
+    "es": "Finlandia",
+    "it": "Finlandia",
+    "tr": "Finlandiya"
+   },
+   "n": 12714,
+   "share": 40.0
+  },
+  {
+   "code": "CZ",
+   "name": {
+    "en": "Czechia",
+    "de": "Tschechien",
+    "fr": "Tchéquie",
+    "es": "Chequia",
+    "it": "Cechia",
+    "tr": "Çekya"
+   },
+   "n": 22425,
+   "share": 39.6
+  },
+  {
+   "code": "EE",
+   "name": {
+    "en": "Estonia",
+    "de": "Estland",
+    "fr": "Estonie",
+    "es": "Estonia",
+    "it": "Estonia",
+    "tr": "Estonya"
+   },
+   "n": 2433,
+   "share": 38.8
+  },
+  {
+   "code": "DE",
+   "name": {
+    "en": "Germany",
+    "de": "Deutschland",
+    "fr": "Allemagne",
+    "es": "Alemania",
+    "it": "Germania",
+    "tr": "Almanya"
+   },
+   "n": 126346,
+   "share": 32.1
+  },
+  {
+   "code": "DK",
+   "name": {
+    "en": "Denmark",
+    "de": "Dänemark",
+    "fr": "Danemark",
+    "es": "Dinamarca",
+    "it": "Danimarca",
+    "tr": "Danimarka"
+   },
+   "n": 12532,
+   "share": 30.9
+  },
+  {
+   "code": "AT",
+   "name": {
+    "en": "Austria",
+    "de": "Österreich",
+    "fr": "Autriche",
+    "es": "Austria",
+    "it": "Austria",
+    "tr": "Avusturya"
+   },
+   "n": 18850,
+   "share": 30.1
+  },
+  {
+   "code": "CH",
+   "name": {
+    "en": "Switzerland",
+    "de": "Schweiz",
+    "fr": "Suisse",
+    "es": "Suiza",
+    "it": "Svizzera",
+    "tr": "İsviçre"
+   },
+   "n": 21100,
+   "share": 28.3
+  },
+  {
+   "code": "NL",
+   "name": {
+    "en": "Netherlands",
+    "de": "Niederlande",
+    "fr": "Pays-Bas",
+    "es": "Países Bajos",
+    "it": "Paesi Bassi",
+    "tr": "Hollanda"
+   },
+   "n": 33707,
+   "share": 23.1
+  }
+ ],
+ "cities": [
+  {
+   "name": {
+    "en": "Naples",
+    "de": "Neapel",
+    "fr": "Naples",
+    "es": "Nápoles",
+    "it": "Napoli",
+    "tr": "Napoli"
+   },
+   "country": "IT",
+   "n": 4120,
+   "share": 74.3
+  },
+  {
+   "name": {
+    "en": "Porto",
+    "de": "Porto",
+    "fr": "Porto",
+    "es": "Oporto",
+    "it": "Porto",
+    "tr": "Porto"
+   },
+   "country": "PT",
+   "n": 3202,
+   "share": 72.5
+  },
+  {
+   "name": {
+    "en": "Athens",
+    "de": "Athen",
+    "fr": "Athènes",
+    "es": "Atenas",
+    "it": "Atene",
+    "tr": "Atina"
+   },
+   "country": "GR",
+   "n": 7046,
+   "share": 72.2
+  },
+  {
+   "name": {
+    "en": "Lisbon",
+    "de": "Lissabon",
+    "fr": "Lisbonne",
+    "es": "Lisboa",
+    "it": "Lisbona",
+    "tr": "Lizbon"
+   },
+   "country": "PT",
+   "n": 4652,
+   "share": 68.8
+  },
+  {
+   "name": {
+    "en": "Sofia",
+    "de": "Sofia",
+    "fr": "Sofia",
+    "es": "Sofía",
+    "it": "Sofia",
+    "tr": "Sofya"
+   },
+   "country": "BG",
+   "n": 2266,
+   "share": 61.6
+  },
+  {
+   "name": {
+    "en": "Zagreb",
+    "de": "Zagreb",
+    "fr": "Zagreb",
+    "es": "Zagreb",
+    "it": "Zagabria",
+    "tr": "Zagreb"
+   },
+   "country": "HR",
+   "n": 1649,
+   "share": 61.6
+  },
+  {
+   "name": {
+    "en": "Rome",
+    "de": "Rom",
+    "fr": "Rome",
+    "es": "Roma",
+    "it": "Roma",
+    "tr": "Roma"
+   },
+   "country": "IT",
+   "n": 7942,
+   "share": 59.2
+  },
+  {
+   "name": {
+    "en": "Barcelona",
+    "de": "Barcelona",
+    "fr": "Barcelone",
+    "es": "Barcelona",
+    "it": "Barcellona",
+    "tr": "Barselona"
+   },
+   "country": "ES",
+   "n": 6491,
+   "share": 55.8
+  },
+  {
+   "name": {
+    "en": "Milan",
+    "de": "Mailand",
+    "fr": "Milan",
+    "es": "Milán",
+    "it": "Milano",
+    "tr": "Milano"
+   },
+   "country": "IT",
+   "n": 5743,
+   "share": 51.6
+  },
+  {
+   "name": {
+    "en": "Brussels",
+    "de": "Brüssel",
+    "fr": "Bruxelles",
+    "es": "Bruselas",
+    "it": "Bruxelles",
+    "tr": "Brüksel"
+   },
+   "country": "BE",
+   "n": 3294,
+   "share": 50.5
+  },
+  {
+   "name": {
+    "en": "Warsaw",
+    "de": "Warschau",
+    "fr": "Varsovie",
+    "es": "Varsovia",
+    "it": "Varsavia",
+    "tr": "Varşova"
+   },
+   "country": "PL",
+   "n": 3439,
+   "share": 50.4
+  },
+  {
+   "name": {
+    "en": "Madrid",
+    "de": "Madrid",
+    "fr": "Madrid",
+    "es": "Madrid",
+    "it": "Madrid",
+    "tr": "Madrid"
+   },
+   "country": "ES",
+   "n": 5946,
+   "share": 49.8
+  },
+  {
+   "name": {
+    "en": "Manchester",
+    "de": "Manchester",
+    "fr": "Manchester",
+    "es": "Mánchester",
+    "it": "Manchester",
+    "tr": "Manchester"
+   },
+   "country": "GB",
+   "n": 2148,
+   "share": 47.1
+  },
+  {
+   "name": {
+    "en": "Bucharest",
+    "de": "Bukarest",
+    "fr": "Bucarest",
+    "es": "Bucarest",
+    "it": "Bucarest",
+    "tr": "Bükreş"
+   },
+   "country": "RO",
+   "n": 2356,
+   "share": 46.1
+  },
+  {
+   "name": {
+    "en": "Budapest",
+    "de": "Budapest",
+    "fr": "Budapest",
+    "es": "Budapest",
+    "it": "Budapest",
+    "tr": "Budapeşte"
+   },
+   "country": "HU",
+   "n": 3997,
+   "share": 45.9
+  },
+  {
+   "name": {
+    "en": "Paris",
+    "de": "Paris",
+    "fr": "Paris",
+    "es": "París",
+    "it": "Parigi",
+    "tr": "Paris"
+   },
+   "country": "FR",
+   "n": 13591,
+   "share": 42.7
+  },
+  {
+   "name": {
+    "en": "Dublin",
+    "de": "Dublin",
+    "fr": "Dublin",
+    "es": "Dublín",
+    "it": "Dublino",
+    "tr": "Dublin"
+   },
+   "country": "IE",
+   "n": 2140,
+   "share": 42.5
+  },
+  {
+   "name": {
+    "en": "Lyon",
+    "de": "Lyon",
+    "fr": "Lyon",
+    "es": "Lyon",
+    "it": "Lione",
+    "tr": "Lyon"
+   },
+   "country": "FR",
+   "n": 2649,
+   "share": 41.4
+  },
+  {
+   "name": {
+    "en": "Berlin",
+    "de": "Berlin",
+    "fr": "Berlin",
+    "es": "Berlín",
+    "it": "Berlino",
+    "tr": "Berlin"
+   },
+   "country": "DE",
+   "n": 6300,
+   "share": 33.6
+  },
+  {
+   "name": {
+    "en": "Helsinki",
+    "de": "Helsinki",
+    "fr": "Helsinki",
+    "es": "Helsinki",
+    "it": "Helsinki",
+    "tr": "Helsinki"
+   },
+   "country": "FI",
+   "n": 1947,
+   "share": 31.7
+  },
+  {
+   "name": {
+    "en": "London",
+    "de": "London",
+    "fr": "Londres",
+    "es": "Londres",
+    "it": "Londra",
+    "tr": "Londra"
+   },
+   "country": "GB",
+   "n": 8920,
+   "share": 30.4
+  },
+  {
+   "name": {
+    "en": "Stockholm",
+    "de": "Stockholm",
+    "fr": "Stockholm",
+    "es": "Estocolmo",
+    "it": "Stoccolma",
+    "tr": "Stokholm"
+   },
+   "country": "SE",
+   "n": 2989,
+   "share": 29.0
+  },
+  {
+   "name": {
+    "en": "Vienna",
+    "de": "Wien",
+    "fr": "Vienne",
+    "es": "Viena",
+    "it": "Vienna",
+    "tr": "Viyana"
+   },
+   "country": "AT",
+   "n": 3774,
+   "share": 28.2
+  },
+  {
+   "name": {
+    "en": "Prague",
+    "de": "Prag",
+    "fr": "Prague",
+    "es": "Praga",
+    "it": "Praga",
+    "tr": "Prag"
+   },
+   "country": "CZ",
+   "n": 4292,
+   "share": 27.8
+  },
+  {
+   "name": {
+    "en": "Oslo",
+    "de": "Oslo",
+    "fr": "Oslo",
+    "es": "Oslo",
+    "it": "Oslo",
+    "tr": "Oslo"
+   },
+   "country": "NO",
+   "n": 1323,
+   "share": 26.2
+  },
+  {
+   "name": {
+    "en": "Copenhagen",
+    "de": "Kopenhagen",
+    "fr": "Copenhague",
+    "es": "Copenhague",
+    "it": "Copenaghen",
+    "tr": "Kopenhag"
+   },
+   "country": "DK",
+   "n": 2866,
+   "share": 25.4
+  },
+  {
+   "name": {
+    "en": "Hamburg",
+    "de": "Hamburg",
+    "fr": "Hambourg",
+    "es": "Hamburgo",
+    "it": "Amburgo",
+    "tr": "Hamburg"
+   },
+   "country": "DE",
+   "n": 2521,
+   "share": 25.4
+  },
+  {
+   "name": {
+    "en": "Munich",
+    "de": "München",
+    "fr": "Munich",
+    "es": "Múnich",
+    "it": "Monaco di Baviera",
+    "tr": "Münih"
+   },
+   "country": "DE",
+   "n": 2914,
+   "share": 24.3
+  },
+  {
+   "name": {
+    "en": "Amsterdam",
+    "de": "Amsterdam",
+    "fr": "Amsterdam",
+    "es": "Ámsterdam",
+    "it": "Amsterdam",
+    "tr": "Amsterdam"
+   },
+   "country": "NL",
+   "n": 3004,
+   "share": 24.1
+  },
+  {
+   "name": {
+    "en": "Zurich",
+    "de": "Zürich",
+    "fr": "Zurich",
+    "es": "Zúrich",
+    "it": "Zurigo",
+    "tr": "Zürih"
+   },
+   "country": "CH",
+   "n": 1824,
+   "share": 17.1
+  }
+ ],
+ "kinds": [
+  {
+   "key": "bar",
+   "name": {
+    "en": "Bars and pubs",
+    "de": "Bars und Kneipen",
+    "fr": "Bars et pubs",
+    "es": "Bares y pubs",
+    "it": "Bar e pub",
+    "tr": "Barlar ve publar"
+   },
+   "n": 186746,
+   "share": 65.7
+  },
+  {
+   "key": "hair",
+   "name": {
+    "en": "Hairdressers and barbers",
+    "de": "Friseure und Barbiere",
+    "fr": "Coiffeurs et barbiers",
+    "es": "Peluquerías y barberías",
+    "it": "Parrucchieri e barbieri",
+    "tr": "Kuaförler ve berberler"
+   },
+   "n": 138063,
+   "share": 65.1
+  },
+  {
+   "key": "cafe",
+   "name": {
+    "en": "Cafés",
+    "de": "Cafés",
+    "fr": "Cafés",
+    "es": "Cafeterías",
+    "it": "Caffetterie",
+    "tr": "Kafeler"
+   },
+   "n": 135908,
+   "share": 60.2
+  },
+  {
+   "key": "beauty",
+   "name": {
+    "en": "Beauty and nail salons",
+    "de": "Kosmetik- und Nagelstudios",
+    "fr": "Instituts de beauté et ongleries",
+    "es": "Centros de belleza y uñas",
+    "it": "Centri estetici e nail bar",
+    "tr": "Güzellik ve tırnak salonları"
+   },
+   "n": 108012,
+   "share": 58.7
+  },
+  {
+   "key": "bakery",
+   "name": {
+    "en": "Bakeries and ice cream",
+    "de": "Bäckereien und Eisdielen",
+    "fr": "Boulangeries et glaciers",
+    "es": "Panaderías y heladerías",
+    "it": "Panifici e gelaterie",
+    "tr": "Fırınlar ve dondurmacılar"
+   },
+   "n": 85369,
+   "share": 58.0
+  },
+  {
+   "key": "restaurant",
+   "name": {
+    "en": "Restaurants",
+    "de": "Restaurants",
+    "fr": "Restaurants",
+    "es": "Restaurantes",
+    "it": "Ristoranti",
+    "tr": "Restoranlar"
+   },
+   "n": 530284,
+   "share": 44.2
+  }
+ ],
+ "gmail": 39.6
+}
