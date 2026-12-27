@@ -1,0 +1,20 @@
+// Checks the thank-you email and when it is sent, without a database or a mail service. Usage: node --experimental-strip-types db/test-mail.mjs
+let handler, calls = [], claim = true, resend = 200, mailKey = 're_x', wait = [], bad = 0;
+globalThis.EdgeRuntime = {waitUntil: p => wait.push(p)};
+globalThis.Deno = {env: {get: n => ({SUPABASE_URL: 'http://db', SUPABASE_SECRET_KEYS: '{"default":"sb_secret_x"}', RESEND_KEY: mailKey})[n]}, serve: h => handler = h};
+globalThis.fetch = async (u, o) => { calls.push([u, JSON.parse(o.body), o.headers]); if (u.includes('request_add')) return Response.json('ok'); if (u.includes('mail_claim')) return Response.json(claim); if (resend === 0) throw Error('down'); return new Response('{}', {status: resend}); };
+console.error = () => {};
+await import('./request.ts'); const {thanks} = await import('./mail.ts');
+const is = (n, g, w) => { const ok = JSON.stringify(g) === JSON.stringify(w); if (!ok) bad++; console.log(ok ? 'ok  ' : 'FAIL', n, ok ? '' : JSON.stringify(g)); };
+const ask = async (tag = 'PROJEKT-ANFRAGE', mark = 'PROJEKT', name = 'Eva Berg') => { calls = []; wait = []; const r = await handler(new Request('http://x', {method: 'POST', headers: {origin: 'https://oryxstudio.de'}, body: JSON.stringify({tag, mark, ref: 'A-ABC234', who: {name, email: 'e@x.de'}, rows: {a: '1'}, lang: 'de'})})); await Promise.all(wait); return [r.status, calls.map(c => c[0].split('/').pop())]; };
+is('request, claim, email', await ask(), [200, ['request_add', 'mail_claim', 'emails']]);
+const m = calls[2][1]; is('email', [m.from, m.to, m.reply_to, m.subject, calls[2][2]['Idempotency-Key']], ['ORYX Studio <hallo@oryxstudio.de>', ['e@x.de'], 'hallo@oryxstudio.de', 'Vielen Dank, alles ist angekommen (A-ABC234)', 'thanks-A-ABC234']);
+claim = false; is('claimed before or over the limit', await ask(), [200, ['request_add', 'mail_claim']]); claim = true;
+is('no thank-you for contracts', await ask('FOTOGRAF-VERTRAG'), [200, ['request_add']]); is('nor for reports', await ask('MELDUNG'), [200, ['request_add']]);
+mailKey = ''; is('no key, no email', await ask(), [200, ['request_add']]); mailKey = 're_x';
+resend = 500; is('mail service fails, request is kept', (await ask())[0], 200); resend = 0; is('mail service down, request is kept', (await ask())[0], 200);
+const hi = name => thanks({tag: 'PROJEKT-ANFRAGE', mark: '', ref: 'A-ABC234', name, lang: 'en'}).text.split('\n')[0];
+is('names', ['José María', 'O’Neil', 'Visit http://x', '<b>x', 'win.com', ''].map(hi), ['Thank you, José', 'Thank you, O’Neil', ...Array(4).fill('Thank you')]);
+const kinds = [['PROJEKT-ANFRAGE', 'PROJEKT', 'project'], ['PROJEKT-ANFRAGE', 'FREE5', 'shop'], ['PROJEKT-ANFRAGE', 'FREE2', 'shop'], ['SHOOTING-ANFRAGE', '', 'shoot'], ['FOTOGRAF-PROFIL', '', 'photo'], ['FOTOGRAF-BEWERBUNG', '', 'photo']];
+for (const lang of ['en', 'de', 'fr', 'es', 'it', 'tr']) is('all kinds in ' + lang, kinds.map(([tag, mark, pic]) => { const {html, text} = thanks({tag, mark, ref: 'A-ABC234', name: 'Eva', lang}); return html.includes(`/${pic}.gif`) && !/undefined/.test(html + text) && html.length < 100000; }), Array(6).fill(true));
+process.exitCode = bad ? 1 : 0;
