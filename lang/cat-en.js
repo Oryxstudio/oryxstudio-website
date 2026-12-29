@@ -42,7 +42,7 @@ true
 ],
 [
 "Website up to 6 pages",
-1790,
+1990,
 false,
 true
 ],

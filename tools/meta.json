@@ -1,28 +1,28 @@
 {
  "index": {
   "en": [
-   "ORYX Studio | Branding, websites, apps and AI agents",
-   "Logo, website, app, WhatsApp AI agent, photos, video and ads from one studio. Fixed price before we start. Working across Europe."
+   "ORYX Studio | Websites and automation for businesses",
+   "Professional websites, business automation and monthly marketing for small businesses across Europe. Fixed price before we start. Book a free call."
   ],
   "de": [
-   "ORYX Studio | Marke, Website, App und KI-Agent",
-   "Logo, Website, App, KI-Agent für WhatsApp, Fotos, Video und Werbung aus einem Studio. Festpreis vor dem Start. Für ganz Europa."
+   "ORYX Studio | Websites und Automation für Betriebe",
+   "Professionelle Websites, Automation und monatliches Marketing für kleine Betriebe in ganz Europa. Festpreis vor dem Start. Gratis-Gespräch buchen."
   ],
   "fr": [
-   "ORYX Studio | Marque, site web, application et agent IA",
-   "Logo, site web, application, agent IA pour WhatsApp, photo, vidéo et publicité dans un seul studio. Prix fixe avant de commencer. Partout en Europe."
+   "ORYX Studio | Sites web et automatisation pour entreprises",
+   "Sites professionnels, automatisation et marketing mensuel pour les petites entreprises en Europe. Prix fixe avant le début. Appel gratuit."
   ],
   "es": [
-   "ORYX Studio | Marca, web, app y agentes de IA",
-   "Logo, web, app, agente de IA para WhatsApp, fotos, vídeo y anuncios en un solo estudio. Precio fijo antes de empezar. Para toda Europa."
+   "ORYX Studio | Webs y automatización para negocios",
+   "Webs profesionales, automatización y marketing mensual para pequeños negocios de toda Europa. Precio fijo antes de empezar. Llamada gratis."
   ],
   "it": [
-   "ORYX Studio | Marchio, sito web, app e agenti IA",
-   "Logo, sito web, app, agente IA per WhatsApp, foto, video e pubblicità da un unico studio. Prezzo fisso prima di iniziare. In tutta Europa."
+   "ORYX Studio | Siti web e automazione per attività",
+   "Siti professionali, automazione e marketing mensile per piccole attività in tutta Europa. Prezzo fisso prima di iniziare. Chiamata gratis."
   ],
   "tr": [
-   "ORYX Studio | Marka, web sitesi, uygulama ve yapay zekâ",
-   "Logo, web sitesi, uygulama, WhatsApp için yapay zekâ asistanı, fotoğraf, video ve reklam tek stüdyodan. Başlamadan önce sabit fiyat. Tüm Avrupa için."
+   "ORYX Studio | İşletmeler için web sitesi ve otomasyon",
+   "Avrupa’daki küçük işletmeler için profesyonel site, iş otomasyonu ve aylık pazarlama. Başlamadan önce sabit fiyat. Ücretsiz görüşme."
   ]
  },
  "leistungen": {
@@ -287,28 +287,28 @@
  },
  "free-website": {
   "en": [
-   "Free website or WhatsApp agent for the first businesses | ORYX Studio",
-   "ORYX builds 5 one-page websites and 2 WhatsApp agents for free, for the first businesses in Europe that sign up. See the terms and sign up."
+   "Free website for five businesses: apply | ORYX Studio",
+   "ORYX selects five businesses in Europe and builds each a one-page website for free. Read how we choose, what you pay yourself, and apply."
   ],
   "de": [
-   "Gratis-Website oder WhatsApp-Agent für die ersten Betriebe | ORYX Studio",
-   "ORYX baut 5 One-Page-Websites und 2 WhatsApp-Agenten kostenlos, für die ersten Betriebe in Europa, die sich anmelden. Bedingungen und Anmeldung."
+   "Gratis-Website für fünf Betriebe: bewerben | ORYX Studio",
+   "ORYX wählt fünf Betriebe in Europa aus und baut jedem kostenlos eine One-Page-Website. Kriterien, eigene Kosten und Bewerbung."
   ],
   "fr": [
-   "Site web ou agent WhatsApp gratuit pour les premières entreprises | ORYX Studio",
-   "ORYX crée gratuitement 5 sites d’une page et 2 agents WhatsApp pour les premières entreprises d’Europe qui s’inscrivent. Conditions et inscription."
+   "Site web gratuit pour cinq entreprises | ORYX Studio",
+   "ORYX choisit cinq entreprises en Europe et crée gratuitement un site d’une page pour chacune. Critères, frais à votre charge et candidature."
   ],
   "es": [
-   "Web o agente de WhatsApp gratis para los primeros negocios | ORYX Studio",
-   "ORYX crea gratis 5 webs de una página y 2 agentes de WhatsApp para los primeros negocios de Europa que se apunten. Condiciones e inscripción."
+   "Web gratis para cinco negocios: solicítala | ORYX Studio",
+   "ORYX elige cinco negocios de Europa y crea gratis una web de una página para cada uno. Criterios, qué pagas tú y solicitud."
   ],
   "it": [
-   "Sito web o agente WhatsApp gratis per le prime attività | ORYX Studio",
-   "ORYX realizza gratis 5 siti di una pagina e 2 agenti WhatsApp per le prime attività in Europa che si iscrivono. Condizioni e iscrizione."
+   "Sito gratis per cinque attività: candidati | ORYX Studio",
+   "ORYX sceglie cinque attività in Europa e realizza gratis un sito di una pagina per ognuna. Criteri, costi a tuo carico e candidatura."
   ],
   "tr": [
-   "İlk işletmelere ücretsiz web sitesi veya WhatsApp asistanı | ORYX Studio",
-   "ORYX, Avrupa’da ilk kaydolan işletmelere 5 tek sayfalık site ve 2 WhatsApp asistanını ücretsiz yapıyor. Koşullar ve kayıt."
+   "Beş işletmeye ücretsiz web sitesi: başvurun | ORYX Studio",
+   "ORYX Avrupa’dan beş işletme seçiyor ve her birine ücretsiz tek sayfalık site yapıyor. Ölçütler, sizin ödeyecekleriniz ve başvuru."
   ]
  },
  "whatsapp-agent": {
@@ -439,6 +439,32 @@
   "tr": [
    "Web sitesi projeleri ve konseptleri | ORYX Studio",
    "ORYX Studio’dan çalışan dört web sitesi konsepti: künefe dükkânı, saç boyama stüdyosu, masa atölyesi ve fırın. Sipariş verin, tasarlayın, randevu alın."
+  ]
+ },
+ "kontakt": {
+  "en": [
+   "Contact and free discovery call | ORYX Studio",
+   "Request a free call of 15 to 25 minutes about your website, automation or marketing, ask for a quote, or write to ORYX."
+  ],
+  "de": [
+   "Kontakt und kostenloses Gespräch | ORYX Studio",
+   "Kostenloses Gespräch von 15 bis 25 Minuten über Website, Automation oder Marketing anfragen, Angebot anfordern oder ORYX schreiben."
+  ],
+  "fr": [
+   "Contact et appel gratuit | ORYX Studio",
+   "Demandez un appel gratuit de 15 à 25 minutes sur votre site, l’automatisation ou le marketing, un devis, ou écrivez à ORYX."
+  ],
+  "es": [
+   "Contacto y llamada gratis | ORYX Studio",
+   "Pide una llamada gratis de 15 a 25 minutos sobre tu web, automatización o marketing, un presupuesto, o escribe a ORYX."
+  ],
+  "it": [
+   "Contatti e chiamata gratis | ORYX Studio",
+   "Richiedi una chiamata gratis di 15-25 minuti su sito, automazione o marketing, un preventivo, oppure scrivi a ORYX."
+  ],
+  "tr": [
+   "İletişim ve ücretsiz görüşme | ORYX Studio",
+   "Web sitesi, otomasyon veya pazarlama için 15-25 dakikalık ücretsiz görüşme veya teklif isteyin ya da ORYX’e yazın."
   ]
  }
 }

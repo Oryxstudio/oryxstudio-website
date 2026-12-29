@@ -18,11 +18,13 @@ ORYX.add({
 "a_lang": "Dil",
 "a_nav": "Ana menü",
 "a_home": "ORYX, ana sayfa",
-"navSite": "Ücretsiz teklifler",
+"navSite": "Ücretsiz site",
 "navWa": "WhatsApp asistanı",
 "navWeb": "Web sitesi fiyatları",
 "navLogo": "Logo ve kimlik",
 "navGap": "Web sitesi araştırması 2026",
-"navWork": "Projeler"
+"navWork": "Projeler",
+"navCall": "Ücretsiz görüşme ayarla",
+"navContact": "İletişim"
 }
 });

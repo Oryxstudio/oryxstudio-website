@@ -8,7 +8,7 @@ SITE = 'https://oryxstudio.de/'
 SEARCH = True
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
-PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten', 'website-gap', 'projekte']
+PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'kontakt', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten', 'website-gap', 'projekte']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
 CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
 OG = {'website-gap': 'website-gap.jpg'} # eigenes Vorschaubild, sonst og.jpg
@@ -21,9 +21,10 @@ def shoot_words():
     return json.loads(subprocess.run(['node', '-e', js], check=True, capture_output=True, text=True).stdout)
 
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
-LINKS = [('leistungen', 'navServices'), ('projekte', 'navWork'), ('preise', 'navPrices'), ('shootings', 'navShoots'), ('free-website', 'navSite')]
-MORE = LINKS + [('werkzeuge', 'navTools')]
-FOOT = MORE + [('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo'), ('website-gap', 'navGap')]
+LINKS = [('leistungen', 'navServices'), ('projekte', 'navWork'), ('preise', 'navPrices'), ('free-website', 'navSite')]
+MORE = LINKS + [('werkzeuge', 'navTools'), ('kontakt', 'navContact')]
+# Shootings stehen nur im Fuß: die Seite bleibt erreichbar, das Menü zeigt die Hauptangebote
+FOOT = LINKS + [('shootings', 'navShoots'), ('werkzeuge', 'navTools'), ('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo'), ('website-gap', 'navGap')]
 # Seiten zu einer Leistung: welche Leistung und wie viele ihrer Preise dort stehen
 ONE = {'whatsapp-agent': ('KI-Agent', 2), 'website-kosten': ('Website', 5), 'logo-kosten': ('Marke', 2)}
 
@@ -53,7 +54,7 @@ def frame(p, l, t):
     to = lambda x: ('./' if x == l else up if x == 'en' else f'{up}{x}/') + ('' if p == 'index' else p + '.html') or './'
     langs = f'<div class="langs" role="group" aria-label="{attr(t("a_lang"))}" data-ta="lang">{GLOBE}' + ''.join(f'<a href="{to(x)}" hreflang="{x}" lang="{x}" data-lang="{x}"' + (' aria-current="true"' if x == l else '') + f'>{n}</a>' for x, n in NAMES.items()) + '</div>'
     pick = f'<label class="pick">{GLOBE}<span class="long">{NAMES[l]}</span><span class="short">{l.upper()}</span><i></i><select aria-label="{attr(t("a_lang"))}" data-ta="lang">' + ''.join(f'<option value="{x}" lang="{x}"' + (' selected' if x == l else '') + f'>{n}</option>' for x, n in NAMES.items()) + '</select></label>'
-    cta = lambda c='': f'<a{c} href="anfrage.html" data-t="navCta">{t("navCta")}</a>'
+    cta = lambda c='': f'<a{c} href="kontakt.html" data-t="navCall">{t("navCall")}</a>'
     head = f'''<a class="skip" href="#main" data-t="skip">{t("skip")}</a>
 <header class="nav"><div class="in"><a class="logo" href="{"#top" if p == "index" else "./"}" aria-label="{attr(t("a_home"))}" data-ta="home"><img src="assets/logo/oryx-lockup-on-dark.svg" alt="" width="113" height="50"></a>
 <nav aria-label="{attr(t("a_nav"))}" data-ta="nav"><ul>{"".join(f"<li>{item(*x)}</li>" for x in LINKS)}</ul></nav>{pick}
@@ -63,7 +64,7 @@ def frame(p, l, t):
     foot = f'''<footer class="foot"><div class="wrap"><div class="cols">
 <div><img src="assets/logo/oryx-lockup-on-dark.svg" alt="ORYX" width="253" height="112" loading="lazy"><p data-t="footAbout">{t("footAbout")}</p></div>
 <div><h2 data-t="footPages">{t("footPages")}</h2><ul>{"".join(f"<li>{item(*x)}</li>" for x in FOOT)}</ul></div>
-<div><h2 data-t="footContact">{t("footContact")}</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li>{cta()}</li></ul></div>
+<div><h2 data-t="footContact">{t("footContact")}</h2><ul><li><a href="mailto:hallo@oryxstudio.de">hallo@oryxstudio.de</a></li><li>{item("kontakt", "navCall")}</li><li>{item("anfrage", "navCta")}</li></ul></div>
 <div><h2 data-t="footLegal">{t("footLegal")}</h2><ul><li>{item("impressum", "imprint")}</li><li>{item("datenschutz", "privacy")}</li></ul></div>
 </div><div class="end"><span>© 2026 ORYX Studio</span>{langs}</div></div></footer>'''
     return head, foot

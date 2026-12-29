@@ -18,11 +18,13 @@ ORYX.add({
 "a_lang": "Language",
 "a_nav": "Main navigation",
 "a_home": "ORYX, home page",
-"navSite": "Free offers",
+"navSite": "Free website",
 "navWa": "WhatsApp agent",
 "navWeb": "Website prices",
 "navLogo": "Logo and identity",
 "navGap": "Website study 2026",
-"navWork": "Projects"
+"navWork": "Projects",
+"navCall": "Book a free call",
+"navContact": "Contact"
 }
 });

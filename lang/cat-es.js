@@ -42,7 +42,7 @@ true
 ],
 [
 "Web de hasta 6 páginas",
-1790,
+1990,
 false,
 true
 ],

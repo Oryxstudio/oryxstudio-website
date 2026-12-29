@@ -42,7 +42,7 @@ true
 ],
 [
 "6 sayfaya kadar web sitesi",
-1790,
+1990,
 false,
 true
 ],
