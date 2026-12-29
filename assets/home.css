@@ -60,6 +60,7 @@
 .counts{display:grid;gap:6px}.offer+#bedingungen{margin-top:clamp(48px,6vw,88px)}
 .terms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px clamp(28px,4vw,64px);margin-top:28px}.terms h3{font-size:1.125rem}.terms .dots{display:grid;gap:12px;margin-top:14px}
 .sh-pick input:disabled+span{opacity:.45;cursor:not-allowed}.sh-pick small{margin-inline-start:6px}
+.offer h2+p{margin-top:14px;max-width:62ch}
 .offer .dots{display:grid;gap:12px;margin-top:22px;max-width:62ch}
 @media(max-width:819px){.gift .wrap,.offer,.offer.duo,.terms{grid-template-columns:minmax(0,1fr)}}
 
@@ -89,16 +90,11 @@
 @media(max-width:900px){.agent{grid-template-columns:1fr}.phone{justify-self:stretch;max-width:none;height:560px}}
 
 
-/* Shootings */
-.shoots{position:relative;overflow:hidden;padding-block:clamp(90px,9vw,150px)}
-.shoots canvas{position:absolute;inset:0;width:100%;height:100%}
-.shoots .wrap{text-shadow:0 1px 14px rgb(20 26 14/.6)}.shoots .btn{text-shadow:none}
-@media(max-width:819px){.shoots{padding-top:330px}}
-.shoots .wrap{position:relative;display:grid;gap:clamp(36px,4vw,64px);justify-items:start}
-.shoots h2{max-width:10em}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px clamp(32px,5vw,88px);max-width:680px}
 .two h3{color:var(--gold);margin-bottom:8px}
 
+/* Hauptangebote: drei gleich breite Karten */
+.plans.even{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,24px)}.plans.even article{margin:0;grid-template-rows:auto auto auto 1fr auto auto}.plans.even .dots{align-content:start}.not{font-size:.94rem}
 /* Pakete */
 .plans{display:grid;grid-template-columns:1fr 1.2fr 1fr;align-items:stretch}
 .plans article{background:var(--milk);padding:clamp(28px,3vw,48px);display:grid;gap:16px;justify-items:start;align-content:start;margin-block:32px}
@@ -108,7 +104,7 @@
 .amt b{display:inline-block;direction:ltr;font:700 clamp(2.1rem,2.8vw,2.8rem)/1.1 var(--display)}
 .plans .dots{display:grid;gap:8px}
 .fine{margin-top:28px;font-size:.94rem;max-width:80ch}
-@media(max-width:900px){.plans{grid-template-columns:1fr}.plans article{margin:0}}
+@media(max-width:900px){.plans,.plans.even{grid-template-columns:1fr}.plans article{margin:0}}
 
 /* Formulare neben Text */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px clamp(40px,7vw,120px);align-items:start}

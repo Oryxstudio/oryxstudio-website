@@ -1,7 +1,186 @@
 {
  "status": "current",
  "currency": "EUR",
- "updated": "2026-12-25",
+ "updated": "2026-12-29",
+ "products": [
+  {
+   "key": "Digital Presence",
+   "service": "Website",
+   "option": 1,
+   "for": {
+    "en": "For businesses that want a professional website of their own",
+    "de": "Für Betriebe, die eine eigene professionelle Website wollen",
+    "fr": "Pour les entreprises qui veulent leur propre site professionnel",
+    "es": "Para negocios que quieren su propia web profesional",
+    "it": "Per attività che vogliono un proprio sito professionale",
+    "tr": "Kendi profesyonel sitesini isteyen işletmeler için"
+   },
+   "points": {
+    "en": [
+     "Up to six agreed pages with their own design",
+     "Made for the phone first, with contact form and map",
+     "The basics for Google",
+     "Two rounds of changes and help with the launch"
+    ],
+    "de": [
+     "Bis zu sechs vereinbarte Seiten mit eigenem Design",
+     "Zuerst fürs Handy gemacht, mit Kontaktformular und Karte",
+     "Die Grundlagen für Google",
+     "Zwei Korrekturrunden und Hilfe beim Start"
+    ],
+    "fr": [
+     "Jusqu’à six pages convenues, au design sur mesure",
+     "Pensé d’abord pour le téléphone, avec formulaire et plan",
+     "Les bases pour Google",
+     "Deux séries de modifications et aide au lancement"
+    ],
+    "es": [
+     "Hasta seis páginas acordadas con diseño propio",
+     "Pensada primero para el móvil, con formulario y mapa",
+     "Lo básico para Google",
+     "Dos rondas de cambios y ayuda con el lanzamiento"
+    ],
+    "it": [
+     "Fino a sei pagine concordate con design su misura",
+     "Pensato prima per il telefono, con modulo e mappa",
+     "Le basi per Google",
+     "Due giri di modifiche e aiuto al lancio"
+    ],
+    "tr": [
+     "Size özel tasarımlı, anlaşılan altı sayfaya kadar",
+     "Önce telefon için tasarlanır, form ve haritayla",
+     "Google için temel ayarlar",
+     "İki düzeltme turu ve yayın desteği"
+    ]
+   },
+   "not": {
+    "en": "Booking or payment system, photography, legal texts, domain and hosting.",
+    "de": "Buchungs- oder Zahlungssystem, Fotografie, Rechtstexte, Domain und Hosting.",
+    "fr": "Système de réservation ou de paiement, photos, textes juridiques, domaine et hébergement.",
+    "es": "Sistema de reservas o pagos, fotografía, textos legales, dominio y alojamiento.",
+    "it": "Sistema di prenotazione o pagamento, fotografie, testi legali, dominio e hosting.",
+    "tr": "Rezervasyon veya ödeme sistemi, fotoğraf, hukuki metinler, alan adı ve barındırma."
+   }
+  },
+  {
+   "key": "Business Automation",
+   "service": "KI-Agent",
+   "option": 0,
+   "for": {
+    "en": "For businesses that answer the same messages every day",
+    "de": "Für Betriebe, die täglich dieselben Nachrichten beantworten",
+    "fr": "Pour les entreprises qui répondent chaque jour aux mêmes messages",
+    "es": "Para negocios que responden cada día a los mismos mensajes",
+    "it": "Per attività che rispondono ogni giorno agli stessi messaggi",
+    "tr": "Her gün aynı mesajları yanıtlayan işletmeler için"
+   },
+   "points": {
+    "en": [
+     "A WhatsApp assistant, or several agreed workflows",
+     "A clear rule for when a person takes over",
+     "Tested with you before it goes live, with short instructions",
+     "Running it {KI-Agent:3}, WhatsApp {KI-Agent:1}"
+    ],
+    "de": [
+     "Ein WhatsApp-Assistent oder mehrere vereinbarte Abläufe",
+     "Eine klare Regel, wann ein Mensch übernimmt",
+     "Vor dem Start mit Ihnen getestet, mit kurzer Anleitung",
+     "Betrieb {KI-Agent:3}, WhatsApp {KI-Agent:1}"
+    ],
+    "fr": [
+     "Un assistant WhatsApp ou plusieurs processus convenus",
+     "Une règle claire pour passer la main à une personne",
+     "Testé avec vous avant le lancement, avec un court mode d’emploi",
+     "Fonctionnement {KI-Agent:3}, WhatsApp {KI-Agent:1}"
+    ],
+    "es": [
+     "Un asistente de WhatsApp o varios procesos acordados",
+     "Una regla clara para que tome el relevo una persona",
+     "Probado contigo antes de activarlo, con instrucciones breves",
+     "Funcionamiento {KI-Agent:3}, WhatsApp {KI-Agent:1}"
+    ],
+    "it": [
+     "Un assistente WhatsApp o più flussi concordati",
+     "Una regola chiara su quando subentra una persona",
+     "Testato con te prima del lancio, con brevi istruzioni",
+     "Gestione {KI-Agent:3}, WhatsApp {KI-Agent:1}"
+    ],
+    "tr": [
+     "Bir WhatsApp asistanı veya anlaşılan birkaç iş akışı",
+     "İnsanın ne zaman devralacağına dair net kural",
+     "Yayından önce sizinle test edilir, kısa kullanım bilgisiyle",
+     "Kullanım ayda {=KI-Agent:3}’dan, WhatsApp ayda {=KI-Agent:1}’dan"
+    ]
+   },
+   "not": {
+    "en": "Fees of WhatsApp and other providers, and connections to a till or booking system unless agreed.",
+    "de": "Gebühren von WhatsApp und anderen Anbietern sowie Anbindungen an Kasse oder Buchungssystem, wenn nicht vereinbart.",
+    "fr": "Frais de WhatsApp et d’autres fournisseurs, connexions à une caisse ou à un système de réservation sauf accord.",
+    "es": "Tarifas de WhatsApp y otros proveedores, y conexiones con caja o sistema de reservas salvo acuerdo.",
+    "it": "Costi di WhatsApp e altri fornitori, collegamenti a cassa o sistema di prenotazione se non concordati.",
+    "tr": "WhatsApp ve diğer sağlayıcıların ücretleri, anlaşılmadıkça kasa veya rezervasyon sistemi bağlantısı."
+   }
+  },
+  {
+   "key": "Growth Partner",
+   "service": "Marketing",
+   "option": 0,
+   "for": {
+    "en": "For businesses that want to stay visible every month",
+    "de": "Für Betriebe, die jeden Monat sichtbar bleiben wollen",
+    "fr": "Pour les entreprises qui veulent rester visibles chaque mois",
+    "es": "Para negocios que quieren seguir visibles cada mes",
+    "it": "Per attività che vogliono restare visibili ogni mese",
+    "tr": "Her ay görünür kalmak isteyen işletmeler için"
+   },
+   "points": {
+    "en": [
+     "Content calendar for your approval",
+     "4 short videos and 4 posts a month",
+     "Small website updates within an agreed limit",
+     "Monthly report and one review call"
+    ],
+    "de": [
+     "Redaktionsplan zur Freigabe",
+     "4 kurze Videos und 4 Posts im Monat",
+     "Kleine Website-Änderungen im vereinbarten Rahmen",
+     "Monatsbericht und ein Gespräch dazu"
+    ],
+    "fr": [
+     "Calendrier éditorial soumis à votre accord",
+     "4 vidéos courtes et 4 posts par mois",
+     "Petites mises à jour du site dans une limite convenue",
+     "Rapport mensuel et un appel de bilan"
+    ],
+    "es": [
+     "Calendario de contenidos para tu aprobación",
+     "4 vídeos cortos y 4 publicaciones al mes",
+     "Pequeños cambios en la web dentro de un límite acordado",
+     "Informe mensual y una llamada de revisión"
+    ],
+    "it": [
+     "Calendario editoriale da approvare",
+     "4 video brevi e 4 post al mese",
+     "Piccoli aggiornamenti del sito entro un limite concordato",
+     "Report mensile e una chiamata di verifica"
+    ],
+    "tr": [
+     "Onayınıza sunulan içerik takvimi",
+     "Ayda 4 kısa video ve 4 gönderi",
+     "Anlaşılan sınır içinde küçük site güncellemeleri",
+     "Aylık rapor ve bir değerlendirme görüşmesi"
+    ]
+   },
+   "not": {
+    "en": "Ad budget, filming on site, and more posts, changes or calls than agreed.",
+    "de": "Werbebudget, Dreh vor Ort und mehr Posts, Änderungen oder Gespräche als vereinbart.",
+    "fr": "Budget publicitaire, tournage sur place et plus de posts, de modifications ou d’appels que convenu.",
+    "es": "Presupuesto de anuncios, grabación en tu local y más publicaciones, cambios o llamadas de lo acordado.",
+    "it": "Budget pubblicitario, riprese da te e più post, modifiche o chiamate di quanto concordato.",
+    "tr": "Reklam bütçesi, yerinde çekim ve anlaşılandan fazla gönderi, değişiklik veya görüşme."
+   }
+  }
+ ],
  "packages": [
   {
    "key": "Start",
@@ -347,7 +526,7 @@
       "it": "Sito fino a 6 pagine",
       "tr": "6 sayfaya kadar web sitesi"
      },
-     "price": 1790,
+     "price": 1990,
      "from": true,
      "per": "once"
     },

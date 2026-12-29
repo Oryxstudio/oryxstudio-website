@@ -18,11 +18,13 @@ ORYX.add({
 "a_lang": "Lingua",
 "a_nav": "Navigazione principale",
 "a_home": "ORYX, pagina iniziale",
-"navSite": "Offerte gratis",
+"navSite": "Sito gratis",
 "navWa": "Agente WhatsApp",
 "navWeb": "Prezzi dei siti web",
 "navLogo": "Logo e identità",
 "navGap": "Studio siti web 2026",
-"navWork": "Progetti"
+"navWork": "Progetti",
+"navCall": "Prenota una chiamata gratis",
+"navContact": "Contatti"
 }
 });

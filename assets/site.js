@@ -34,7 +34,7 @@ const login = () => {
 
 /* Freie Plätze der Gratis-Angebote, die einzige Stelle dafür: nach jeder Bestätigung im Dashboard hier von Hand senken.
    data-places="site" zeigt die Zahl. Sind alle vergeben, verschwindet data-open und data-full erscheint. */
-const PLACES = {site: {total: 5, free: 5}, agent: {total: 2, free: 2}};
+const PLACES = {site: {total: 5, free: 5}};
 const places = () => { $$('[data-places]').forEach(e => { const {total, free} = PLACES[e.dataset.places]; e.querySelector('[data-left]').textContent = free; e.querySelector('.marks').innerHTML = Array.from({length: total}, (_, i) => `<i${i < free ? '' : ' class="t"'}></i>`).join(''); });
   if (Object.values(PLACES).every(p => p.free < 1)) { $$('[data-open]').forEach(x => x.hidden = true); $$('[data-full]').forEach(x => x.hidden = false); } };
 

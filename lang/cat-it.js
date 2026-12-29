@@ -42,7 +42,7 @@ true
 ],
 [
 "Sito fino a 6 pagine",
-1790,
+1990,
 false,
 true
 ],
