@@ -414,5 +414,31 @@
    "Web sitesi projeleri ve konseptleri | ORYX Studio",
    "ORYX Studio’dan çalışan dört web sitesi konsepti: künefe dükkânı, saç boyama stüdyosu, masa atölyesi ve fırın. Sipariş verin, tasarlayın, randevu alın."
   ]
+ },
+ "free-website": {
+  "en": [
+   "The free offer is closed | ORYX Studio",
+   ""
+  ],
+  "de": [
+   "Das Gratis-Angebot ist beendet | ORYX Studio",
+   ""
+  ],
+  "fr": [
+   "L’offre gratuite est terminée | ORYX Studio",
+   ""
+  ],
+  "es": [
+   "La oferta gratuita ha terminado | ORYX Studio",
+   ""
+  ],
+  "it": [
+   "L’offerta gratuita è chiusa | ORYX Studio",
+   ""
+  ],
+  "tr": [
+   "Ücretsiz teklif sona erdi | ORYX Studio",
+   ""
+  ]
  }
 }

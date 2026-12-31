@@ -8,6 +8,7 @@
 .hero .lead{max-width:37ch;font-weight:400}
 .hero .acts{margin-top:6px}
 .hero .btn{text-shadow:none}
+.hero .closed{font-size:.875rem}.anim .hero .closed{animation:show 1s var(--out) .55s both}
 .anim .hero .rise{display:block;overflow:clip;overflow-clip-margin:.12em}
 .anim .hero .rise>span{display:block;animation:rise 1.1s var(--out) both;animation-delay:calc(var(--i)*70ms + 150ms)}
 .anim .hero :is(.lead,.acts){animation:show 1s var(--out) .55s both}

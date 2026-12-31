@@ -3111,6 +3111,38 @@
    "es": "Elige un tono y mira cómo recorre el pelo. Cambia el largo y el acabado, ve el tiempo y el precio, y reserva tu cita. En inglés.",
    "it": "Scegli una tonalità e guardala scorrere nei capelli. Cambia lunghezza e finitura, vedi durata e prezzo, poi prenota. In inglese.",
    "tr": "Bir ton seçin ve saçta nasıl ilerlediğini izleyin. Uzunluğu ve bitişi değiştirin, süreyi ve fiyatı görün, sonra randevu alın. İngilizce."
+  },
+  "foH": {
+   "en": "The free offer is closed.",
+   "de": "Das Gratis-Angebot ist beendet.",
+   "fr": "L’offre gratuite est terminée.",
+   "es": "La oferta gratuita ha terminado.",
+   "it": "L’offerta gratuita è chiusa.",
+   "tr": "Ücretsiz teklif sona erdi."
+  },
+  "foP": {
+   "en": "Sign-ups for the free websites and free WhatsApp agents are closed. You can still book both at our normal prices.",
+   "de": "Für die kostenlosen Websites und WhatsApp-Agenten kann man sich nicht mehr anmelden. Beides gibt es weiterhin zu unseren normalen Preisen.",
+   "fr": "Les inscriptions pour les sites web et les agents WhatsApp gratuits sont closes. Les deux restent disponibles à nos prix habituels.",
+   "es": "Las inscripciones para las webs y los agentes de WhatsApp gratuitos están cerradas. Puedes contratar ambos a nuestros precios normales.",
+   "it": "Le iscrizioni per i siti web e gli agenti WhatsApp gratuiti sono chiuse. Entrambi restano disponibili ai nostri prezzi normali.",
+   "tr": "Ücretsiz web siteleri ve WhatsApp asistanları için kayıtlar kapandı. İkisini de normal fiyatlarımızla alabilirsiniz."
+  },
+  "foW": {
+   "en": "What you can book now",
+   "de": "Das können Sie jetzt buchen",
+   "fr": "Ce que vous pouvez commander",
+   "es": "Lo que puedes contratar ahora",
+   "it": "Cosa puoi richiedere ora",
+   "tr": "Şimdi alabilecekleriniz"
+  },
+  "foN": {
+   "en": "The free website and WhatsApp agent offer is closed.",
+   "de": "Das Angebot für kostenlose Websites und WhatsApp-Agenten ist beendet.",
+   "fr": "L’offre de sites web et d’agents WhatsApp gratuits est terminée.",
+   "es": "La oferta de webs y agentes de WhatsApp gratuitos ha terminado.",
+   "it": "L’offerta di siti web e agenti WhatsApp gratuiti è chiusa.",
+   "tr": "Ücretsiz web sitesi ve WhatsApp asistanı teklifi sona erdi."
   }
  },
  "tools": {
