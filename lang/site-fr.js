@@ -18,7 +18,6 @@ ORYX.add({
 "a_lang": "Langue",
 "a_nav": "Navigation principale",
 "a_home": "ORYX, page d’accueil",
-"navSite": "Offres gratuites",
 "navWa": "Agent WhatsApp",
 "navWeb": "Prix d’un site web",
 "navLogo": "Logo et identité",

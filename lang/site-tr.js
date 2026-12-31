@@ -18,7 +18,6 @@ ORYX.add({
 "a_lang": "Dil",
 "a_nav": "Ana menü",
 "a_home": "ORYX, ana sayfa",
-"navSite": "Ücretsiz teklifler",
 "navWa": "WhatsApp asistanı",
 "navWeb": "Web sitesi fiyatları",
 "navLogo": "Logo ve kimlik",

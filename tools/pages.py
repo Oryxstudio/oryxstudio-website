@@ -8,7 +8,7 @@ SITE = 'https://oryxstudio.de/'
 SEARCH = True
 NAMES = {'en': 'English', 'de': 'Deutsch', 'fr': 'Français', 'es': 'Español', 'it': 'Italiano', 'tr': 'Türkçe'}
 LANGS = list(NAMES)
-PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'free-website', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten', 'website-gap', 'projekte']
+PUBLIC = ['index', 'leistungen', 'preise', 'anfrage', 'shootings', 'shooting-anfragen', 'fotografen', 'werkzeuge', 'whatsapp-agent', 'website-kosten', 'logo-kosten', 'website-gap', 'projekte']
 LEGAL = ['impressum', 'datenschutz']  # verbindlich nur auf Deutsch und Englisch
 CLOSED = ['fotografen-bereich']       # nie in Suchmaschinen
 OG = {'website-gap': 'website-gap.jpg'} # eigenes Vorschaubild, sonst og.jpg
@@ -21,7 +21,7 @@ def shoot_words():
     return json.loads(subprocess.run(['node', '-e', js], check=True, capture_output=True, text=True).stdout)
 
 GLOBE = '<svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="10" cy="10" r="7.6"/><path d="M2.4 10h15.2M10 2.4c5 4.6 5 10.6 0 15.2M10 2.4c-5 4.6-5 10.6 0 15.2"/></svg>'
-LINKS = [('leistungen', 'navServices'), ('projekte', 'navWork'), ('preise', 'navPrices'), ('shootings', 'navShoots'), ('free-website', 'navSite')]
+LINKS = [('leistungen', 'navServices'), ('projekte', 'navWork'), ('preise', 'navPrices'), ('shootings', 'navShoots')]
 MORE = LINKS + [('werkzeuge', 'navTools')]
 FOOT = MORE + [('whatsapp-agent', 'navWa'), ('website-kosten', 'navWeb'), ('logo-kosten', 'navLogo'), ('website-gap', 'navGap')]
 # Seiten zu einer Leistung: welche Leistung und wie viele ihrer Preise dort stehen
@@ -132,6 +132,10 @@ def write(texts, prices):
                 h = re.sub(r'<!-- /?[A-Z]+ -->', '', h)
                 h = re.sub(r'<!DOCTYPE html>\n', f'<!DOCTYPE html>\n<!-- erzeugt von tools/pages.py aus ../{p}.html -->\n', h, count=1)
             open(('' if l == 'en' else l + '/') + p + '.html', 'w').write(h)
+    # Das Gratis-Angebot ist beendet. Alte Links und Suchtreffer landen bei den Website-Preisen
+    for l in LANGS:
+        to = url('website-kosten', l)
+        open(('' if l == 'en' else l + '/') + 'free-website.html', 'w').write(f'<!DOCTYPE html>\n<html lang="{l}"><head><meta charset="utf-8"><title>ORYX Studio</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=website-kosten.html"><link rel="canonical" href="{to}"></head><body><a href="website-kosten.html">{texts[l]["navWeb"]}</a></body></html>\n')
     alt = lambda p: ''.join(f'<xhtml:link rel="alternate" hreflang="{x}" href="{url(p, x)}"/>' for x in LANGS) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{url(p, "en")}"/>'
     open('sitemap.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + ''.join(f'<url><loc>{url(p, l)}</loc>{alt(p)}</url>\n' for p in PUBLIC for l in LANGS) + '</urlset>\n')
     open('robots.txt', 'w').write(f'User-agent: *\nAllow: /\n\nSitemap: {SITE}sitemap.xml\n' if SEARCH else 'User-agent: *\nDisallow: /\n')
