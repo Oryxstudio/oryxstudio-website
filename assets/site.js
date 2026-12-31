@@ -32,12 +32,6 @@ const login = () => {
   const a = `<a href="${LOGIN}" data-t="navLoginL"${location.pathname.endsWith('/' + LOGIN) ? ' aria-current="page"' : ''}></a>`;
   $('#sheet > div').insertAdjacentHTML('beforeend', a); $('.foot ul').insertAdjacentHTML('beforeend', `<li>${a}</li>`); };
 
-/* Freie Plätze der Gratis-Angebote, die einzige Stelle dafür: nach jeder Bestätigung im Dashboard hier von Hand senken.
-   data-places="site" zeigt die Zahl. Sind alle vergeben, verschwindet data-open und data-full erscheint. */
-const PLACES = {site: {total: 5, free: 5}, agent: {total: 2, free: 2}};
-const places = () => { $$('[data-places]').forEach(e => { const {total, free} = PLACES[e.dataset.places]; e.querySelector('[data-left]').textContent = free; e.querySelector('.marks').innerHTML = Array.from({length: total}, (_, i) => `<i${i < free ? '' : ' class="t"'}></i>`).join(''); });
-  if (Object.values(PLACES).every(p => p.free < 1)) { $$('[data-open]').forEach(x => x.hidden = true); $$('[data-full]').forEach(x => x.hidden = false); } };
-
 /* Wer eine andere Sprache liest, bekommt einen Hinweis statt einer Weiterleitung. Nach der Wahl kommt er nicht wieder */
 const HINT = {en: ['This page is also available in English.', 'Read in English', 'Close'], de: ['Diese Seite gibt es auch auf Deutsch.', 'Auf Deutsch lesen', 'Schließen'], fr: ['Cette page existe aussi en français.', 'Lire en français', 'Fermer'], es: ['Esta página también está en español.', 'Leer en español', 'Cerrar'], it: ['Questa pagina è disponibile anche in italiano.', 'Leggi in italiano', 'Chiudi'], tr: ['Bu sayfanın Türkçesi de var.', 'Türkçe oku', 'Kapat']};
 const hint = () => { if (store('hint') || /bot|crawl|spider|slurp/i.test(navigator.userAgent)) return;
@@ -57,7 +51,7 @@ let lenis = null; const frame = [];
 const go = (h, now) => { const el = h === '#top' ? document.body : document.getElementById(h.slice(1)); if (!el) return false; if (el.tagName === 'DETAILS') el.open = true; if (lenis) lenis.scrollTo(el, {offset: h === '#top' ? 0 : -(+getComputedStyle(root).getPropertyValue('--nav').replace('px', '')) + 2, duration: 1.3, immediate: !!now}); else el.scrollIntoView(); return true; };
 
 addEventListener('DOMContentLoaded', () => {
-  login(); places(); paint(); hint();
+  login(); paint(); hint();
   document.addEventListener('click', e => {
     const b = e.target.closest('a[data-lang]'); if (b && !(e.metaKey || e.ctrlKey || e.shiftKey)) { e.preventDefault(); return setLang(b.dataset.lang); }
     const a = e.target.closest('a[href^="#"]'); if (a) { const id = a.getAttribute('href'); if (id.length > 1) { setMenu(false); if (go(id)) { e.preventDefault(); if (id === '#main') $('#main').focus(); else history.replaceState(null, '', id === '#top' ? location.pathname + location.search : id); } } }
@@ -87,5 +81,5 @@ addEventListener('DOMContentLoaded', () => {
   const vio = new IntersectionObserver(es => es.forEach(({target: v, isIntersecting: s}) => { if (s && !reduce) { if (v.preload === 'none') v.preload = 'auto'; v.play().catch(() => {}); } else v.pause(); }), {threshold: .25});
   $$('video[data-auto]').forEach(v => vio.observe(v));
 });
-window.ORYX = {add, places: PLACES, t, langs: LANGS, texts: T, lang: L, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
+window.ORYX = {add, t, langs: LANGS, texts: T, lang: L, setLang, reduce, onFrame: fn => frame.push(fn), go, store, save, get lenis() { return lenis; }, base};
 })();
