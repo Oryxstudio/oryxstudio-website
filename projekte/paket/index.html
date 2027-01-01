@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One booking, three places</title>
+<meta name="claude:search" content="A working example of what ORYX Studio builds for small businesses: a website, a WhatsApp agent and an owner's dashboard that share one booking calendar. The visitor books as a customer of an invented hair studio or restaurant and watches the booking land in the dashboard, then changes prices or moves bookings as the owner. Dark green and gold frame, English and German. Also a booking system demo or product tour.">
+<meta name="description" content="Website, WhatsApp agent and dashboard in one package. Book as a customer and watch it arrive at the owner. A working example by ORYX Studio.">
+<meta name="theme-color" content="#1c2313"><meta name="robots" content="noindex">
+<link rel="icon" href="img/oryx.svg" type="image/svg+xml">
+<link rel="preload" href="f/alexandria.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header><a href="https://oryxstudio.de/" aria-label="ORYX Studio"><img src="img/oryx.svg" alt="ORYX" width="97" height="43"></a>
+<div class="seg" id="biz" role="group" aria-label="Example"></div>
+<div class="seg small" id="lang" role="group" aria-label="Language"><button data-l="0">EN</button><button data-l="1">DE</button></div></header>
+<main>
+<div class="intro"><h1 id="h1"></h1><div><p id="lead"></p><button class="gold" id="play"></button></div></div>
+<nav class="tabs" id="tabs" role="tablist"></nav>
+<div class="stage" id="stage" data-tab="chat">
+<section class="pane site" id="p-site"><div class="bar"><i></i><i></i><i></i><span id="url"></span><button class="ex" data-ex="site"></button></div><div class="scroll" id="site" tabindex="0"></div></section>
+<section class="pane chat" id="p-chat"><div class="ctop"><span class="face" id="face"></span><div><b id="cname"></b><small id="csub"></small></div></div><div id="log" tabindex="0" role="log" aria-live="polite"></div><div id="chips"></div><form id="say"><input id="msg" autocomplete="off" maxlength="220"><button id="send"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></form></section>
+<section class="pane dash" id="p-dash"><div class="dtop"><b id="dname"></b><div class="dnav" id="dnav" role="tablist"></div><button class="ex" data-ex="dash"></button></div><div class="dbody" id="dash"></div></section>
+<div id="toast" role="status"></div>
+</div>
+<p class="fine" id="fine"></p>
+<section class="pack" id="pack"></section>
+</main>
+<footer id="foot"></footer>
+<script src="data.js"></script><script src="core.js"></script><script src="app.js"></script>
+</body></html>

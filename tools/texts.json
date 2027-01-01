@@ -3143,6 +3143,94 @@
    "es": "Las 5 webs gratuitas ya están asignadas.",
    "it": "I 5 siti web gratuiti sono tutti assegnati.",
    "tr": "5 ücretsiz web sitesinin hepsi verildi."
+  },
+  "exH": {
+   "en": "From message to booking.",
+   "de": "Von der Nachricht zur Buchung.",
+   "fr": "Du message à la réservation.",
+   "es": "Del mensaje a la reserva.",
+   "it": "Dal messaggio alla prenotazione.",
+   "tr": "Mesajdan rezervasyona."
+  },
+  "exP": {
+   "en": "Two working examples. On one side the customer writes on WhatsApp, on the other the booking appears in the owner’s calendar. Open one and try it from both sides.",
+   "de": "Zwei funktionierende Beispiele. Auf der einen Seite schreibt der Kunde auf WhatsApp, auf der anderen erscheint die Buchung im Kalender des Betriebs. Öffnen Sie eines und probieren Sie beide Seiten aus.",
+   "fr": "Deux exemples qui fonctionnent. D’un côté, le client écrit sur WhatsApp ; de l’autre, la réservation apparaît dans l’agenda du commerce. Ouvrez-en un et essayez les deux côtés. En anglais et en allemand.",
+   "es": "Dos ejemplos que funcionan. A un lado, el cliente escribe por WhatsApp; al otro, la reserva aparece en la agenda del negocio. Abre uno y pruébalo desde los dos lados. En inglés y alemán.",
+   "it": "Due esempi funzionanti. Da una parte il cliente scrive su WhatsApp, dall’altra la prenotazione compare nell’agenda dell’attività. Aprine uno e provalo da entrambi i lati. In inglese e tedesco.",
+   "tr": "Çalışan iki örnek. Bir tarafta müşteri WhatsApp’tan yazıyor, diğer tarafta rezervasyon işletmenin takviminde beliriyor. Birini açın ve iki taraftan da deneyin. İngilizce ve Almanca."
+  },
+  "exS": {
+   "en": "A hair salon",
+   "de": "Ein Friseursalon",
+   "fr": "Un salon de coiffure",
+   "es": "Una peluquería",
+   "it": "Un salone di parrucchieri",
+   "tr": "Bir kuaför"
+  },
+  "exSp": {
+   "en": "A customer asks for a balayage after closing time. The agent knows who is free and how long it takes, and puts it into the right stylist’s day.",
+   "de": "Eine Kundin fragt nach Ladenschluss nach einem Balayage. Der Agent weiß, wer frei ist und wie lange es dauert, und trägt den Termin bei der richtigen Stylistin ein.",
+   "fr": "Une cliente demande un balayage après la fermeture. L’agent sait qui est libre et combien de temps il faut, puis inscrit le rendez-vous chez la bonne coiffeuse.",
+   "es": "Una clienta pide un balayage después del cierre. El agente sabe quién está libre y cuánto se tarda, y apunta la cita con la estilista adecuada.",
+   "it": "Una cliente chiede un balayage dopo la chiusura. L’agente sa chi è libero e quanto tempo serve, e inserisce l’appuntamento con la stilista giusta.",
+   "tr": "Bir müşteri kapanıştan sonra balyaj soruyor. Asistan kimin boş olduğunu ve işlemin ne kadar sürdüğünü biliyor, randevuyu doğru kuaförün gününe yazıyor."
+  },
+  "exF": {
+   "en": "A restaurant",
+   "de": "Ein Restaurant",
+   "fr": "Un restaurant",
+   "es": "Un restaurante",
+   "it": "Un ristorante",
+   "tr": "Bir restoran"
+  },
+  "exFp": {
+   "en": "A table for four on Sunday. The agent offers only times that are really free, and the table turns red on the floor plan. Allergies and complaints go to the owner.",
+   "de": "Ein Tisch für vier am Sonntag. Der Agent bietet nur Zeiten an, die wirklich frei sind, und der Tisch färbt sich im Tischplan rot. Allergien und Beschwerden gehen an den Inhaber.",
+   "fr": "Une table pour quatre dimanche. L’agent ne propose que les heures vraiment libres, et la table passe au rouge sur le plan de salle. Allergies et réclamations vont au propriétaire.",
+   "es": "Una mesa para cuatro el domingo. El agente solo ofrece horas realmente libres, y la mesa se pone roja en el plano. Las alergias y las quejas pasan al dueño.",
+   "it": "Un tavolo per quattro domenica. L’agente propone solo orari davvero liberi e il tavolo diventa rosso sulla piantina. Allergie e reclami passano al titolare.",
+   "tr": "Pazar günü dört kişilik bir masa. Asistan yalnızca gerçekten boş saatleri öneriyor ve masa planda kırmızıya dönüyor. Alerjiler ve şikâyetler işletme sahibine gidiyor."
+  },
+  "exO": {
+   "en": "Try this example",
+   "de": "Beispiel ausprobieren",
+   "fr": "Essayer cet exemple",
+   "es": "Probar este ejemplo",
+   "it": "Prova questo esempio",
+   "tr": "Bu örneği deneyin"
+  },
+  "exN": {
+   "en": "Both businesses are invented. The examples follow fixed rules and send nothing.",
+   "de": "Beide Betriebe sind erfunden. Die Beispiele folgen festen Regeln und verschicken nichts.",
+   "fr": "Les deux établissements sont inventés. Les exemples suivent des règles fixes et n’envoient rien.",
+   "es": "Los dos negocios son inventados. Los ejemplos siguen reglas fijas y no envían nada.",
+   "it": "Entrambe le attività sono inventate. Gli esempi seguono regole fisse e non inviano nulla.",
+   "tr": "İki işletme de kurgu. Örnekler sabit kurallarla çalışır ve hiçbir şey göndermez."
+  },
+  "pj_paket_h": {
+   "en": "One booking, three places",
+   "de": "Eine Buchung, drei Orte",
+   "fr": "Une réservation, trois endroits",
+   "es": "Una reserva, tres lugares",
+   "it": "Una prenotazione, tre posti",
+   "tr": "Bir rezervasyon, üç yer"
+  },
+  "pj_paket_k": {
+   "en": "Website, WhatsApp agent and dashboard together",
+   "de": "Website, WhatsApp-Agent und Dashboard zusammen",
+   "fr": "Site, agent WhatsApp et tableau de bord réunis",
+   "es": "Web, agente de WhatsApp y panel juntos",
+   "it": "Sito, agente WhatsApp e pannello insieme",
+   "tr": "Web sitesi, WhatsApp asistanı ve panel bir arada"
+  },
+  "pj_paket": {
+   "en": "Book on the website or write to the agent, and watch it arrive in the owner’s calendar. Then change a price there and see it on the website. For a salon and a restaurant, in English and German.",
+   "de": "Auf der Website buchen oder dem Agenten schreiben und zusehen, wie es im Kalender des Betriebs ankommt. Dort einen Preis ändern, und er steht auf der Website. Für Friseur und Restaurant, auf Deutsch und Englisch.",
+   "fr": "Réservez sur le site ou écrivez à l’agent, et voyez la réservation arriver dans l’agenda du commerce. Changez-y un prix, il change aussi sur le site. Pour un salon et un restaurant, en anglais et en allemand.",
+   "es": "Reserva en la web o escribe al agente, y mira cómo llega a la agenda del negocio. Cambia allí un precio y cambiará en la web. Para una peluquería y un restaurante, en inglés y alemán.",
+   "it": "Prenota sul sito o scrivi all’agente e guarda la prenotazione arrivare nell’agenda dell’attività. Cambia lì un prezzo e cambia anche sul sito. Per un salone e un ristorante, in inglese e tedesco.",
+   "tr": "Siteden rezervasyon yapın ya da asistana yazın ve işletmenin takvimine nasıl düştüğünü izleyin. Orada bir fiyatı değiştirin, sitede de değişsin. Bir kuaför ve bir restoran için, İngilizce ve Almanca."
   }
  },
  "tools": {

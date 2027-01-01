@@ -127,6 +127,9 @@ def write(texts, prices):
             if p == 'fotografen': h = between(h, 'CRIT', ''.join(f'<div><h3>{esc(n)}</h3><p>{esc(d)}</p><ul class="dots">{"".join(f"<li>{esc(x)}</li>" for x in li)}</ul><p><b>{esc(S["critG"])}:</b> {esc(g)}</p></div>' for n, d, li, g in S['crit']) + f'<p>{esc(S["critN"])}</p>')
             if p == 'website-gap':
                 for k, v in gap(l, t).items(): h = between(h, k, v)
+            if l == 'de':  # Paket-Beispiel und seine Filme gibt es auch auf Deutsch
+                h = re.sub(r'(paket/index\.html#\w+)"', r'\1-de"', h)
+                h = re.sub(r'(img/work/agent-[\w-]+)\.(webp|mp4)', r'\1-de.\2', h)
             if l != 'en':  # Dateien liegen eine Ebene höher, Seiten im selben Ordner
                 h = re.sub(r'(\s(?:src|href|poster)=")(?!https?:|mailto:|tel:|data:|[#./])((?![\w-]+\.html)[^"]+")', r'\1../\2', h)
                 h = re.sub(r'<!-- /?[A-Z]+ -->', '', h)
