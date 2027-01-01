@@ -240,5 +240,8 @@
 .kind{font-weight:600;color:var(--bronze)}
 .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,3vw,48px)}
 .pair .work{text-decoration:none}.pair .cap{display:flex;flex-wrap:wrap;gap:2px 16px;align-items:baseline;padding-top:14px}.pair b{font-size:1.2rem}
+/* Filme aus dem Paket-Beispiel: quer am Rechner, hochkant am Handy, damit die Schrift lesbar bleibt */
+.shot.fit{border-radius:20px}.shot .tall{display:none}.night .kind{color:var(--gold)}#beispiele .works{gap:clamp(44px,5vw,88px)}#beispiele .fine{margin-top:36px}
+@media(max-width:600px){.shot.fit{aspect-ratio:4/5}.shot .wide{display:none}.shot .tall{display:block}}
 .more{margin-top:28px}
 @media(max-width:819px){.works .work.work{grid-template-columns:minmax(0,1fr);gap:16px}.works .work.work .shot{order:0}.pair{grid-template-columns:minmax(0,1fr)}}
